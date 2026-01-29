@@ -1,0 +1,2815 @@
+
+===== 0.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 1.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 87  
+Ki-67 Index = (13 / (13 + 87)) x 100 = (13 / 100) x 100 = 13.00%  
+
+Ki-67 Index: 13.00%
+
+===== 10.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 38)) x 100  
+
+Ki-67 Index: 32.14%
+
+===== 100.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 38)) x 100 = (65 / 103) x 100  
+
+Ki-67 Index: 63.11%
+
+===== 101.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 7  
+Ki-67 Index = (65 / (65 + 7)) x 100 = (65 / 72) x 100 = 90.28%  
+
+Ki-67 Index: 90.28%
+
+===== 102.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 7)) x 100  
+
+Ki-67 Index: 87.27%
+
+===== 103.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 19)) x 100  
+
+Ki-67 Index: 71.64%
+
+===== 104.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 7)) x 100  
+
+Ki-67 Index: 90.28%
+
+===== 105.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Ki-67 Index = (48 / (48 + 7)) x 100 = (48 / 55) x 100 = 87.27%  
+
+Ki-67 Index: 87.27%
+
+===== 106.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 7  
+Ki-67 Index = (34 / (34 + 7)) x 100 = (34 / 41) x 100 = 82.93%  
+
+Ki-67 Index: 82.93%
+
+===== 107.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 19)) x 100 = (48 / 67) x 100  
+
+Ki-67 Index: 71.64%
+
+===== 108.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Ki-67 Index = (48 / (48 + 19)) x 100 = (48 / 67) x 100 = 71.64%  
+
+Ki-67 Index: 71.64%
+
+===== 109.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 19)) x 100  
+
+Ki-67 Index: 71.64%
+
+===== 11.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 38  
+Ki-67 Index = (18 / (18 + 38)) x 100 = (18 / 56) x 100 = 32.14%  
+
+Ki-67 Index: 32.14%
+
+===== 110.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 26  
+Ki-67 Index = (34 / (34 + 26)) x 100 = (34 / 60) x 100 = 56.67%  
+
+Ki-67 Index: 56.67%
+
+===== 111.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (77 / (77 + 7)) x 100  
+
+Ki-67 Index: 91.67%
+
+===== 112.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 59)) x 100  
+
+Ki-67 Index: 44.86%
+
+===== 113.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 38)) x 100  
+
+Ki-67 Index: 63.11%
+
+===== 114.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 115.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 26  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 26)) x 100  
+
+Ki-67 Index: 56.67%
+
+===== 116.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Ki-67 Index = (18 / (18 + 82)) x 100 = (18 / 100) x 100 = 18.00%  
+
+Ki-67 Index: 18.00%
+
+===== 117.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 118.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 119.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 59)) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 12.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 38)) x 100  
+
+Ki-67 Index: 47.22%
+
+===== 120.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 96)) x 100  
+
+Ki-67 Index: 20.00%
+
+===== 121.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 96)) x 100  
+
+Ki-67 Index: 20.00%
+
+===== 122.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 123.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 35  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 35)) x 100  
+
+Ki-67 Index: 65.00%
+
+===== 124.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 52)) x 100  
+
+Ki-67 Index: 48.00%
+
+===== 125.jpg =====
+Immunopositive cells: 69  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (69 / (69 + 38)) x 100  
+
+Ki-67 Index: 64.49%
+
+===== 126.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Ki-67 Index = (48 / (48 + 52)) x 100 = (48 / 100) x 100 = 48.00%  
+
+Ki-67 Index: 48.00%
+
+===== 127.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 52)) x 100 = (48 / 100) x 100 = 48.00  
+
+Ki-67 Index: 48.00%
+
+===== 128.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 7)) x 100  
+
+Ki-67 Index: 87.27%
+
+===== 129.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 13.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 46  
+Ki-67 Index = (34 / (34 + 46)) x 100 = (34 / 80) x 100 = 42.50%  
+
+Ki-67 Index: 42.50%
+
+===== 130.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 131.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 7)) x 100 = 77.42  
+
+Ki-67 Index: 77.42%
+
+===== 132.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 79)) x 100  
+
+Ki-67 Index: 30.09%
+
+===== 133.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 82)) x 100 = 18.00  
+
+Ki-67 Index: 18.00%
+
+===== 134.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 135.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 136.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 59)) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 137.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 95)) x 100  
+
+Ki-67 Index: 12.04%
+
+===== 138.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 128)) x 100  
+
+Ki-67 Index: 12.33%
+
+===== 139.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 116  
+Ki-67 Index = (34 / (34 + 116)) x 100 = (34 / 150) x 100 = 22.67%  
+
+Ki-67 Index: 22.67%
+
+===== 14.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 140.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 85  
+Ki-67 Index = (65 / (65 + 85)) x 100 = (65 / 150) x 100 = 43.33%  
+
+Ki-67 Index: 43.33%
+
+===== 141.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 38)) x 100  
+
+Ki-67 Index: 63.11%
+
+===== 142.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 38)) x 100  
+
+Ki-67 Index: 55.81%
+
+===== 143.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Ki-67 Index = (34 / (34 + 19)) x 100 = (34 / 53) x 100 = 64.15%  
+
+Ki-67 Index: 64.15%
+
+===== 144.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 59)) x 100  
+
+Ki-67 Index: 44.86%
+
+===== 145.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 128)) x 100 = 27.27  
+
+Ki-67 Index: 27.27%
+
+===== 146.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Ki-67 Index = (48 / (48 + 52)) x 100 = (48 / 100) x 100 = 48.00%  
+
+Ki-67 Index: 48.00%
+
+===== 147.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 79)) x 100  
+
+Ki-67 Index: 37.80%
+
+===== 148.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 38)) x 100  
+
+Ki-67 Index: 63.11%
+
+===== 149.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 128)) x 100  
+
+Ki-67 Index: 27.27%
+
+===== 15.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 59)) x 100  
+
+Ki-67 Index: 44.86%
+
+===== 150.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 59)) x 100  
+
+Ki-67 Index: 44.86%
+
+===== 151.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 152.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 128)) x 100  
+
+Ki-67 Index: 20.99%
+
+===== 153.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 64  
+Ki-67 Index = (13 / (13 + 64)) x 100 = (13 / 77) x 100 = 16.88%  
+
+Ki-67 Index: 16.88%
+
+===== 154.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100 = 24.00  
+
+Ki-67 Index: 24.00%
+
+===== 155.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 64  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 64)) x 100 = (18 / 82) x 100  
+
+Ki-67 Index: 21.95%
+
+===== 156.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 59  
+Ki-67 Index = (14 / (14 + 59)) x 100 = (14 / 73) x 100 = 19.18%  
+
+Ki-67 Index: 19.18%
+
+===== 157.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Ki-67 Index = (34 / (34 + 38)) x 100 = (34 / 72) x 100 = 47.22%  
+
+Ki-67 Index: 47.22%
+
+===== 158.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 19)) x 100  
+
+Ki-67 Index: 64.15%
+
+===== 159.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Ki-67 Index = (65 / (65 + 38)) x 100 = (65 / 103) x 100 = 63.11%  
+
+Ki-67 Index: 63.11%
+
+===== 16.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 7)) x 100 = (34 / 41) x 100 = 82.93  
+
+Ki-67 Index: 82.93%
+
+===== 160.jpg =====
+Immunopositive cells: 69  
+Immunonegative cells: 41  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (69 / (69 + 41)) x 100  
+
+Ki-67 Index: 62.73%
+
+===== 161.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Ki-67 Index = (34 / (34 + 66)) x 100 = (34 / 100) x 100 = 34.00%  
+
+Ki-67 Index: 34.00%
+
+===== 162.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 38)) x 100  
+
+Ki-67 Index: 63.11%
+
+===== 163.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 7)) x 100  
+
+Ki-67 Index: 82.93%
+
+===== 164.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 128  
+Ki-67 Index = (18 / (18 + 128)) x 100 = (18 / 146) x 100 = 12.33%  
+
+Ki-67 Index: 12.33%
+
+===== 165.jpg =====
+Immunopositive cells: 4  
+Immunonegative cells: 19  
+Ki-67 Index = (4 / (4 + 19)) x 100 = (4 / 23) x 100 = 17.39%  
+
+Ki-67 Index: 17.39%
+
+===== 166.jpg =====
+Immunopositive cells: 6  
+Immunonegative cells: 44  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (6 / (6 + 44)) x 100  
+
+Ki-67 Index: 12.00%
+
+===== 167.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 92  
+Show the equation for calculous of Ki-67 with the real view values on the image: (8 / (8 + 92)) x 100  
+
+Ki-67 Index: 8.00%
+
+===== 168.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 128  
+Show the [equation for calculous of Ki-67 with the real view values on the image]  
+Ki-67 Index = (13 / (13 + 128)) x 100 = (13 / 141) x 100 = 9.22%  
+
+Ki-67 Index: 9.22%
+
+===== 169.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 141)) x 100  
+
+Ki-67 Index: 9.03%
+
+===== 17.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 38)) x 100  
+
+Ki-67 Index: 38.71%
+
+===== 170.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 128)) x 100 = 27.27  
+
+Ki-67 Index: 27.27%
+
+===== 171.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 38)) x 100  
+
+Ki-67 Index: 38.71%
+
+===== 172.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 96  
+Ki-67 Index = (34 / (34 + 96)) x 100 = (34 / 130) x 100 = 26.15%  
+
+Ki-67 Index: 26.15%
+
+===== 173.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 128)) x 100  
+
+Ki-67 Index: 27.27%
+
+===== 174.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 38  
+Ki-67 Index = (14 / (14 + 38)) x 100 = (14 / 52) x 100 = 26.92%  
+
+Ki-67 Index: 26.92%
+
+===== 175.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 176)) x 100  
+
+Ki-67 Index: 12.00%
+
+===== 176.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 141)) x 100  
+
+Ki-67 Index: 19.43%
+
+===== 177.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 38)) x 100  
+
+Ki-67 Index: 38.71%
+
+===== 178.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 7)) x 100  
+
+Ki-67 Index: 77.42%
+
+===== 179.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 18.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 7  
+Ki-67 Index = (24 / (24 + 7)) x 100 = (24 / 31) x 100 = 77.42%  
+
+Ki-67 Index: 77.42%
+
+===== 180.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 59)) x 100 = (24 / 83) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 181.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 19)) x 100  
+
+Ki-67 Index: 64.15%
+
+===== 182.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 128)) x 100 = (24 / 152) x 100 = 15.79  
+
+Ki-67 Index: 15.79%
+
+===== 183.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 141)) x 100  
+
+Ki-67 Index: 14.55%
+
+===== 184.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 128  
+Ki-67 Index = (24 / (24 + 128)) × 100 = (24 / 152) × 100 = 15.79%  
+
+Ki-67 Index: 15.79%
+
+===== 185.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 182  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 182)) x 100  
+
+Ki-67 Index: 9.00%
+
+===== 186.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 19  
+Ki-67 Index = (65 / (65 + 19)) x 100 = (65 / 84) x 100 = 77.38%  
+
+Ki-67 Index: 77.38%
+
+===== 187.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 141)) x 100  
+
+Ki-67 Index: 14.55%
+
+===== 188.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 116  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 116)) x 100  
+
+Ki-67 Index: 22.67%
+
+===== 189.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 82)) x 100  
+
+Ki-67 Index: 18.00%
+
+===== 19.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 19  
+Ki-67 Index = (24 / (24 + 19)) x 100 = (24 / 43) x 100 = 55.81%  
+
+Ki-67 Index: 55.81%
+
+===== 190.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Ki-67 Index = (18 / (18 + 82)) x 100 = (18 / 100) x 100 = 18.00%  
+
+Ki-67 Index: 18.00%
+
+===== 191.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 79)) x 100  
+
+Ki-67 Index: 30.09%
+
+===== 192.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 193.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 194.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 195.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 116  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 116)) x 100  
+
+Ki-67 Index: 22.67%
+
+===== 196.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 128)) x 100 = 27.27  
+
+Ki-67 Index: 27.27%
+
+===== 197.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 198.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Ki-67 Index = (65 / (65 + 59)) x 100 = (65 / 124) x 100 = 52.42%  
+
+Ki-67 Index: 52.42%
+
+===== 199.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 96)) x 100  
+
+Ki-67 Index: 26.15%
+
+===== 2.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 19)) x 100  
+
+Ki-67 Index: 64.15%
+
+===== 20.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 200.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 96)) x 100 = (24 / 120) x 100 = 20.00  
+
+Ki-67 Index: 20.00%
+
+===== 201.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 202.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 95)) x 100  
+
+Ki-67 Index: 12.04%
+
+===== 203.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 116  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 116)) x 100  
+
+Ki-67 Index: 22.67%
+
+===== 204.jpg =====
+Immunopositive cells: 118  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (118 / (118 + 38)) x 100  
+
+Ki-67 Index: 75.64%
+
+===== 205.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (77 / (77 + 38)) x 100  
+
+Ki-67 Index: 66.96%
+
+===== 206.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 116  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 116)) x 100  
+
+Ki-67 Index: 22.67%
+
+===== 207.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 59  
+Ki-67 Index = (34 / (34 + 59)) x 100 = (34 / 93) x 100 = 36.56%  
+
+Ki-67 Index: 36.56%
+
+===== 208.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 7  
+Ki-67 Index = (77 / (77 + 7)) x 100 = (77 / 84) x 100 = 91.67%  
+
+Ki-67 Index: 91.67%
+
+===== 209.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 23  
+Ki-67 Index = (77 / (77 + 23)) x 100 = (77 / 100) x 100 = 77.00%  
+
+Ki-67 Index: 77.00%
+
+===== 21.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 79  
+Ki-67 Index = (14 / (14 + 79)) x 100 = (14 / 93) x 100 = 15.05%  
+
+Ki-67 Index: 15.05%
+
+===== 210.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 72  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 72)) x 100  
+
+Ki-67 Index: 40.00%
+
+===== 211.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 38)) x 100  
+
+Ki-67 Index: 55.81%
+
+===== 212.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 52)) x 100  
+
+Ki-67 Index: 48.00%
+
+===== 213.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 38)) x 100 = (48 / 86) x 100  
+
+Ki-67 Index: 55.81%
+
+===== 214.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Ki-67 Index = (48 / (48 + 52)) x 100 = (48 / 100) x 100 = 48.00%  
+
+Ki-67 Index: 48.00%
+
+===== 215.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100 = 24.00  
+
+Ki-67 Index: 24.00%
+
+===== 216.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 141)) x 100  
+
+Ki-67 Index: 19.43%
+
+===== 217.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 218.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 58  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 58)) x 100  
+
+Ki-67 Index: 29.27%
+
+===== 219.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 22.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 7)) x 100  
+
+Ki-67 Index: 82.93%
+
+===== 220.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 221.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 19  
+Ki-67 Index = (24 / (24 + 19)) x 100 = (24 / 43) x 100 = 55.81%  
+
+Ki-67 Index: 55.81%
+
+===== 222.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 38  
+Ki-67 Index = (13 / (13 + 38)) x 100 = (13 / 51) x 100 = 25.49%  
+
+Ki-67 Index: 25.49%
+
+===== 223.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 7  
+Ki-67 Index = (77 / (77 + 7)) x 100 = (77 / 84) x 100 = 91.67%  
+
+Ki-67 Index: 91.67%
+
+===== 224.jpg =====
+Immunopositive cells: 86  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (86 / (86 + 7)) x 100  
+
+Ki-67 Index: 92.47%
+
+===== 225.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (77 / (77 + 7)) x 100  
+
+Ki-67 Index: 91.67%
+
+===== 226.jpg =====
+Immunopositive cells: 86  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (86 / (86 + 7)) x 100 = (86 / 93) x 100 = 92.47  
+
+Ki-67 Index: 92.47%
+
+===== 227.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 7  
+Ki-67 Index = (65 / (65 + 7)) x 100 = (65 / 72) x 100 = 90.28%  
+
+Ki-67 Index: 90.28%
+
+===== 228.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 7)) x 100  
+
+Ki-67 Index: 87.27%
+
+===== 229.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 59)) x 100  
+
+Ki-67 Index: 44.86%
+
+===== 23.jpg =====
+Immunopositive cells: 16  
+Immunonegative cells: 84  
+Ki-67 Index = (16 / (16 + 84)) x 100 = (16 / 100) x 100 = 16.00%  
+
+Ki-67 Index: 16.00%
+
+===== 230.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 231.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 79  
+Ki-67 Index = (48 / (48 + 79)) x 100 = (48 / 127) x 100 = 37.80%  
+
+Ki-67 Index: 37.80%
+
+===== 232.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 38)) x 100  
+
+Ki-67 Index: 47.22%
+
+===== 233.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 38)) x 100  
+
+Ki-67 Index: 47.22%
+
+===== 234.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 38)) x 100 = 55.81  
+
+Ki-67 Index: 55.81%
+
+===== 235.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Ki-67 Index = (34 / (34 + 38)) x 100 = (34 / 72) x 100 = 47.22%  
+
+Ki-67 Index: 47.22%
+
+===== 236.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 46  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 46)) x 100  
+
+Ki-67 Index: 42.50%
+
+===== 237.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 59)) x 100  
+
+Ki-67 Index: 36.56%
+
+===== 238.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Ki-67 Index = (48 / (48 + 52)) x 100 = (48 / 100) x 100 = 48.00%  
+
+Ki-67 Index: 48.00%
+
+===== 239.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 19)) x 100  
+
+Ki-67 Index: 64.15%
+
+===== 24.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 240.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 82)) x 100  
+
+Ki-67 Index: 18.00%
+
+===== 241.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 59)) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 242.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Ki-67 Index = (48 / (48 + 19)) x 100 = (48 / 67) x 100 = 71.64%  
+
+Ki-67 Index: 71.64%
+
+===== 243.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 19)) x 100  
+
+Ki-67 Index: 71.64%
+
+===== 244.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (77 / (77 + 19)) x 100  
+
+Ki-67 Index: 80.21%
+
+===== 245.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Ki-67 Index = (34 / (34 + 66)) x 100 = (34 / 100) x 100 = 34.00%  
+
+Ki-67 Index: 34.00%
+
+===== 246.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 247.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 52)) x 100  
+
+Ki-67 Index: 48.00%
+
+===== 248.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Ki-67 Index = (24 / (24 + 59)) x 100 = (24 / 83) x 100 = 28.92%  
+
+Ki-67 Index: 28.92%
+
+===== 249.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 79)) x 100  
+
+Ki-67 Index: 30.09%
+
+===== 25.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 7  
+Ki-67 Index = (18 / (18 + 7)) x 100 = (18 / 25) x 100 = 72.00%  
+
+Ki-67 Index: 72.00%
+
+===== 250.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 96)) x 100  
+
+Ki-67 Index: 20.00%
+
+===== 251.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 79  
+Ki-67 Index = (34 / (34 + 79)) x 100 = (34 / 113) x 100 = 30.09%  
+
+Ki-67 Index: 30.09%
+
+===== 252.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 96)) x 100  
+
+Ki-67 Index: 26.15%
+
+===== 253.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 59  
+Ki-67 Index = (77 / (77 + 59)) x 100 = (77 / 136) x 100 = 56.62%  
+
+Ki-67 Index: 56.62%
+
+===== 254.jpg =====
+Immunopositive cells: 118  
+Immunonegative cells: 82  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (118 / (118 + 82)) x 100 = (118 / 200) x 100  
+
+Ki-67 Index: 59.00%
+
+===== 255.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 72  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 72)) x 100  
+
+Ki-67 Index: 40.00%
+
+===== 256.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Ki-67 Index = (65 / (65 + 59)) x 100 = (65 / 124) x 100 = 52.42%  
+
+Ki-67 Index: 52.42%
+
+===== 257.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Ki-67 Index = (65 / (65 + 38)) x 100 = (65 / 103) x 100 = 63.11%  
+
+Ki-67 Index: 63.11%
+
+===== 258.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 59)) x 100  
+
+Ki-67 Index: 52.42%
+
+===== 259.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 38)) x 100  
+
+Ki-67 Index: 38.71%
+
+===== 26.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 260.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 59)) x 100  
+
+Ki-67 Index: 36.56%
+
+===== 261.jpg =====
+Immunopositive cells: 158  
+Immunonegative cells: 42  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (158 / (158 + 42)) x 100  
+
+Ki-67 Index: 79.00%
+
+===== 262.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 87  
+Ki-67 Index = (13 / (13 + 87)) x 100 = (13 / 100) x 100 = 13.00%  
+
+Ki-67 Index: 13.00%
+
+===== 263.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 79  
+Ki-67 Index = (13 / (13 + 79)) × 100 = (13 / 92) × 100 = 14.13%  
+
+Ki-67 Index: 14.13%
+
+===== 264.jpg =====
+Immunopositive cells: 10  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (10 / (10 + 79)) x 100  
+
+Ki-67 Index: 11.24%
+
+===== 265.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 128  
+Ki-67 Index = (13 / (13 + 128)) x 100 = (13 / 141) x 100 = 9.22%  
+
+Ki-67 Index: 9.22%
+
+===== 266.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (13 / (13 + 128)) x 100  
+
+Ki-67 Index: 9.22%
+
+===== 267.jpg =====
+Immunopositive cells: 12  
+Immunonegative cells: 88  
+Ki-67 Index = (12 / (12 + 88)) x 100 = (12 / 100) x 100 = 12.00%  
+
+Ki-67 Index: 12.00%
+
+===== 268.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: (13 / (13 + 95)) x 100  
+
+Ki-67 Index: 12.04%
+
+===== 269.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 59)) x 100  
+
+Ki-67 Index: 19.18%
+
+===== 27.jpg =====
+Immunopositive cells: 16  
+Immunonegative cells: 38  
+Ki-67 Index = (16 / (16 + 38)) x 100 = (16 / 54) x 100 = 29.63%  
+
+Ki-67 Index: 29.63%
+
+===== 270.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 64  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 64)) x 100 = (14 / 78) x 100 = 17.95  
+
+Ki-67 Index: 17.95%
+
+===== 271.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 92  
+Show the equation for calculous of Ki-67 with the real view values on the image: (8 / (8 + 92)) x 100  
+
+Ki-67 Index: 8.00%
+
+===== 272.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 59)) x 100 = (14 / 73) x 100  
+
+Ki-67 Index: 19.18%
+
+===== 273.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 64  
+Ki-67 Index = (18 / (18 + 64)) x 100 = (18 / 82) x 100 = 21.95%  
+
+Ki-67 Index: 21.95%
+
+===== 274.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 275.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100 = 24.00  
+
+Ki-67 Index: 24.00%
+
+===== 276.jpg =====
+Immunopositive cells: 11  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (11 / (11 + 95)) x 100 = (11 / 106) x 100  
+
+Ki-67 Index: 10.38%
+
+===== 277.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 128  
+Ki-67 Index = (8 / (8 + 128)) x 100 = (8 / 136) x 100 = 5.88%  
+
+Ki-67 Index: 5.88%
+
+===== 278.jpg =====
+Immunopositive cells: 6  
+Immunonegative cells: 94  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (6 / (6 + 94)) x 100  
+
+Ki-67 Index: 6.00%
+
+===== 279.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 96)) x 100  
+
+Ki-67 Index: 12.73%
+
+===== 28.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 19)) x 100  
+
+Ki-67 Index: 64.15%
+
+===== 280.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: (13 / (13 + 79)) x 100  
+
+Ki-67 Index: 14.13%
+
+===== 281.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 64  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 64)) x 100 = (14 / 78) x 100  
+
+Ki-67 Index: 17.95%
+
+===== 282.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Ki-67 Index = (18 / (18 + 82)) x 100 = (18 / 100) x 100 = 18.00%  
+
+Ki-67 Index: 18.00%
+
+===== 283.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 92  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (8 / (8 + 92)) x 100  
+
+Ki-67 Index: 8.00%
+
+===== 284.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Ki-67 Index = (18 / (18 + 82)) x 100 = (18 / 100) x 100 = 18.00%  
+
+Ki-67 Index: 18.00%
+
+===== 285.jpg =====
+Immunopositive cells: 12  
+Immunonegative cells: 88  
+Ki-67 Index = (12 / (12 + 88)) x 100 = (12 / 100) x 100 = 12.00%  
+
+Ki-67 Index: 12.00%
+
+===== 286.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 96)) x 100  
+
+Ki-67 Index: 12.73%
+
+===== 287.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Ki-67 Index = (18 / (18 + 82)) x 100 = (18 / 100) x 100 = 18.00%  
+
+Ki-67 Index: 18.00%
+
+===== 288.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 59  
+Ki-67 Index = (34 / (34 + 59)) x 100 = (34 / 93) x 100 = 36.56%  
+
+Ki-67 Index: 36.56%
+
+===== 289.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 79  
+Ki-67 Index = (24 / (24 + 79)) x 100 = (24 / 103) x 100 = 23.30%  
+
+Ki-67 Index: 23.30%
+
+===== 29.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 128  
+Ki-67 Index = (8 / (8 + 128)) x 100 = (8 / 136) x 100 = 5.88%  
+
+Ki-67 Index: 5.88%
+
+===== 290.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 128)) x 100 = (18 / 146) x 100  
+
+Ki-67 Index: 12.33%
+
+===== 291.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (8 / (8 + 79)) x 100  
+
+Ki-67 Index: 9.20%
+
+===== 292.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 79  
+Ki-67 Index = (8 / (8 + 79)) x 100 = (8 / 87) x 100 = 9.20%  
+
+Ki-67 Index: 9.20%
+
+===== 293.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Ki-67 Index = (24 / (24 + 59)) x 100 = (24 / 83) x 100 = 28.92%  
+
+Ki-67 Index: 28.92%
+
+===== 294.jpg =====
+Immunopositive cells: 10  
+Immunonegative cells: 90  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (10 / (10 + 90)) x 100  
+
+Ki-67 Index: 10.00%
+
+===== 295.jpg =====
+Immunopositive cells: 10  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (10 / (10 + 79)) x 100 = (10 / 89) x 100  
+
+Ki-67 Index: 11.24%
+
+===== 296.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: (14 / (14 + 96)) x 100  
+
+Ki-67 Index: 12.73%
+
+===== 297.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 79)) x 100  
+
+Ki-67 Index: 14.13%
+
+===== 298.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 59)) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 299.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 128  
+Ki-67 Index = (13 / (13 + 128)) × 100 = (13 / 141) × 100 = 9.22%  
+
+Ki-67 Index: 9.22%
+
+===== 3.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 19)) x 100  
+
+Ki-67 Index: 40.63%
+
+===== 30.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 7)) x 100 = (48 / 55) x 100  
+
+Ki-67 Index: 87.27%
+
+===== 300.jpg =====
+Immunopositive cells: 10  
+Immunonegative cells: 79  
+Ki-67 Index = (10 / (10 + 79)) x 100 = (10 / 89) x 100 = 11.24%  
+
+Ki-67 Index: 11.24%
+
+===== 301.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 95)) x 100  
+
+Ki-67 Index: 12.04%
+
+===== 302.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 95)) x 100  
+
+Ki-67 Index: 12.04%
+
+===== 303.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 128)) x 100 = (14 / 142) x 100  
+
+Ki-67 Index: 9.86%
+
+===== 304.jpg =====
+Immunopositive cells: 11  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (11 / (11 + 79)) x 100  
+
+Ki-67 Index: 12.22%
+
+===== 305.jpg =====
+Immunopositive cells: 105  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (105 / (105 + 95)) x 100  
+
+Ki-67 Index: 52.50%
+
+===== 306.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 59)) x 100  
+
+Ki-67 Index: 52.42%
+
+===== 307.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 59)) x 100  
+
+Ki-67 Index: 52.42%
+
+===== 308.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (77 / (77 + 59)) x 100 = (77 / 136) x 100  
+
+Ki-67 Index: 56.62%
+
+===== 309.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 182  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 182)) x 100 = (18 / 200) x 100 = 9.00  
+
+Ki-67 Index: 9.00%
+
+===== 31.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Ki-67 Index = (48 / (48 + 52)) x 100 = (48 / 100) x 100 = 48.00%  
+
+Ki-67 Index: 48.00%
+
+===== 310.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 141)) x 100  
+
+Ki-67 Index: 11.32%
+
+===== 311.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Ki-67 Index = (48 / (48 + 38)) x 100 = (48 / 86) x 100 = 55.81%  
+
+Ki-67 Index: 55.81%
+
+===== 312.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 38)) x 100  
+
+Ki-67 Index: 47.22%
+
+===== 313.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 59)) x 100 = (48 / 107) x 100 = 44.86  
+
+Ki-67 Index: 44.86%
+
+===== 314.jpg =====
+Immunopositive cells: 27  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (27 / (27 + 59)) x 100  
+
+Ki-67 Index: 31.40%
+
+===== 315.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 96)) x 100  
+
+Ki-67 Index: 20.00%
+
+===== 316.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100 = 24.00  
+
+Ki-67 Index: 24.00%
+
+===== 317.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 318.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 64  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 64)) x 100  
+
+Ki-67 Index: 17.95%
+
+===== 319.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 79  
+Ki-67 Index = (34 / (34 + 79)) x 100 = (34 / 113) x 100 = 30.09%  
+
+Ki-67 Index: 30.09%
+
+===== 32.jpg =====
+Immunopositive cells: 57  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (57 / (57 + 59)) x 100  
+
+Ki-67 Index: 49.14%
+
+===== 320.jpg =====
+Immunopositive cells: 12  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (12 / (12 + 128)) x 100 = (12 / 140) x 100 = 8.57  
+
+Ki-67 Index: 8.57%
+
+===== 321.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Ki-67 Index = (18 / (18 + 82)) x 100 = (18 / 100) x 100 = 18.00%  
+
+Ki-67 Index: 18.00%
+
+===== 322.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 128)) x 100  
+
+Ki-67 Index: 20.99%
+
+===== 323.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 128)) x 100 = (18 / 146) x 100  
+
+Ki-67 Index: 12.33%
+
+===== 324.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 96)) x 100  
+
+Ki-67 Index: 12.73%
+
+===== 325.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Ki-67 Index = (24 / (24 + 96)) x 100 = (24 / 120) x 100 = 20.00%  
+
+Ki-67 Index: 20.00%
+
+===== 326.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 116  
+Ki-67 Index = (34 / (34 + 116)) x 100 = (34 / 150) x 100 = 22.67%  
+
+Ki-67 Index: 22.67%
+
+===== 327.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 82  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 82)) x 100 = (48 / 130) x 100  
+
+Ki-67 Index: 36.92%
+
+===== 328.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Ki-67 Index = (34 / (34 + 66)) x 100 = (34 / 100) x 100 = 34.00%  
+
+Ki-67 Index: 34.00%
+
+===== 329.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Ki-67 Index = (48 / (48 + 52)) × 100 = (48 / 100) × 100 = 48.00%  
+
+Ki-67 Index: 48.00%
+
+===== 33.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Ki-67 Index = (34 / (34 + 38)) x 100 = (34 / 72) x 100 = 47.22%  
+
+Ki-67 Index: 47.22%
+
+===== 330.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 96)) x 100  
+
+Ki-67 Index: 26.15%
+
+===== 331.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 59)) x 100  
+
+Ki-67 Index: 36.56%
+
+===== 332.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 96)) x 100 = (24 / 120) x 100 = 20.00  
+
+Ki-67 Index: 20.00%
+
+===== 333.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 96  
+Ki-67 Index = (14 / (14 + 96)) x 100 = (14 / 110) x 100 = 12.73%  
+
+Ki-67 Index: 12.73%
+
+===== 334.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 141)) x 100  
+
+Ki-67 Index: 8.44%
+
+===== 335.jpg =====
+Immunopositive cells: 10  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (10 / (10 + 128)) x 100  
+
+Ki-67 Index: 7.25%
+
+===== 336.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 82)) x 100  
+
+Ki-67 Index: 18.00%
+
+===== 337.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 64  
+Ki-67 Index = (18 / (18 + 64)) x 100 = (18 / 82) x 100 = 21.95%  
+
+Ki-67 Index: 21.95%
+
+===== 338.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 59)) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 339.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Ki-67 Index = (65 / (65 + 59)) x 100 = (65 / 124) x 100 = 52.42%  
+
+Ki-67 Index: 52.42%
+
+===== 34.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Ki-67 Index = (34 / (34 + 66)) x 100 = (34 / 100) x 100 = 34.00%  
+
+Ki-67 Index: 34.00%
+
+===== 340.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (77 / (77 + 38)) x 100  
+
+Ki-67 Index: 66.96%
+
+===== 341.jpg =====
+Immunopositive cells: 1  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (1 / (1 + 128)) x 100  
+
+Ki-67 Index: 0.78%
+
+===== 342.jpg =====
+Immunopositive cells: 6  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (6 / (6 + 128)) x 100  
+
+Ki-67 Index: 4.48%
+
+===== 343.jpg =====
+Immunopositive cells: 5  
+Immunonegative cells: 95  
+Ki-67 Index = (5 / (5 + 95)) x 100 = (5 / 100) x 100 = 5.00%  
+
+Ki-67 Index: 5.00%
+
+===== 344.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (13 / (13 + 128)) x 100  
+
+Ki-67 Index: 9.22%
+
+===== 345.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (8 / (8 + 128)) x 100 = (8 / 136) x 100  
+
+Ki-67 Index: 5.88%
+
+===== 346.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 128  
+Ki-67 Index = (8 / (8 + 128)) x 100 = (8 / 136) x 100 = 5.88%  
+
+Ki-67 Index: 5.88%
+
+===== 347.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 92  
+Show the equation for calculous of Ki-67 with the real view values on the image: (8 / (8 + 92)) x 100  
+
+Ki-67 Index: 8.00%
+
+===== 348.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 95  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 95)) x 100 = (13 / 108) x 100  
+
+Ki-67 Index: 12.04%
+
+===== 349.jpg =====
+Immunopositive cells: 12  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (12 / (12 + 128)) x 100 = (12 / 140) x 100 = 8.57  
+
+Ki-67 Index: 8.57%
+
+===== 35.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 350.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 128)) x 100  
+
+Ki-67 Index: 9.86%
+
+===== 351.jpg =====
+Immunopositive cells: 10  
+Immunonegative cells: 95  
+Ki-67 Index = (10 / (10 + 95)) x 100 = (10 / 105) x 100 = 9.52%  
+
+Ki-67 Index: 9.52%
+
+===== 352.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 82  
+Ki-67 Index = (18 / (18 + 82)) x 100 = (18 / 100) x 100 = 18.00%  
+
+Ki-67 Index: 18.00%
+
+===== 353.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 354.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Ki-67 Index = (24 / (24 + 59)) x 100 = (24 / 83) x 100 = 28.92%  
+
+Ki-67 Index: 28.92%
+
+===== 355.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 59  
+Ki-67 Index = (34 / (34 + 59)) x 100 = (34 / 93) x 100 = 36.56%  
+
+Ki-67 Index: 36.56%
+
+===== 356.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 79  
+Ki-67 Index = (13 / (13 + 79)) x 100 = (13 / 92) x 100 = 14.13%  
+
+Ki-67 Index: 14.13%
+
+===== 357.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 79  
+Ki-67 Index = (14 / (14 + 79)) x 100 = (14 / 93) x 100 = 15.05%  
+
+Ki-67 Index: 15.05%
+
+===== 358.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 79)) x 100 = (34 / 113) x 100  
+
+Ki-67 Index: 30.09%
+
+===== 359.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 36.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 152  
+Ki-67 Index = (48 / (48 + 152)) x 100 = (48 / 200) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 360.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 59)) x 100 = (48 / 107) x 100  
+
+Ki-67 Index: 44.86%
+
+===== 361.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 128  
+Ki-67 Index = (18 / (18 + 128)) x 100 = (18 / 146) x 100 = 12.33%  
+
+Ki-67 Index: 12.33%
+
+===== 362.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 64  
+Ki-67 Index = (14 / (14 + 64)) x 100 = (14 / 78) x 100 = 17.95%  
+
+Ki-67 Index: 17.95%
+
+===== 363.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (13 / (13 + 128)) x 100  
+
+Ki-67 Index: 9.22%
+
+===== 364.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 79  
+Show the equation for calculous of Ki-67 with the real view values on the image: (13 / (13 + 79)) x 100  
+
+Ki-67 Index: 14.13%
+
+===== 365.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 116  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 116)) x 100  
+
+Ki-67 Index: 13.43%
+
+===== 366.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Ki-67 Index = (24 / (24 + 96)) x 100 = (24 / 120) x 100 = 20.00%  
+
+Ki-67 Index: 20.00%
+
+===== 367.jpg =====
+Immunopositive cells: 0  
+Immunonegative cells: 206  
+Ki-67 Index = (0 / (0 + 206)) x 100 = 0.00%  
+
+Ki-67 Index: 0.00%
+
+===== 368.jpg =====
+Immunopositive cells: 13  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (13 / (13 + 128)) x 100  
+
+Ki-67 Index: 9.22%
+
+===== 369.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 116  
+Show the equation for calculous of Ki-67 with the real view values on the image: (14 / (14 + 116)) x 100  
+
+Ki-67 Index: 10.77%
+
+===== 37.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 152  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 152)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 370.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (8 / (8 + 128)) x 100  
+
+Ki-67 Index: 5.88%
+
+===== 371.jpg =====
+Immunopositive cells: 10  
+Immunonegative cells: 90  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (10 / (10 + 90)) x 100  
+
+Ki-67 Index: 10.00%
+
+===== 372.jpg =====
+Immunopositive cells: 2  
+Immunonegative cells: 158  
+Ki-67 Index = (2 / (2 + 158)) x 100 = (2 / 160) x 100 = 1.25%  
+
+Ki-67 Index: 1.25%
+
+===== 373.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 182  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 182)) x 100  
+
+Ki-67 Index: 9.00%
+
+===== 374.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 182  
+Ki-67 Index = (18 / (18 + 182)) x 100 = (18 / 200) x 100 = 9.00%  
+
+Ki-67 Index: 9.00%
+
+===== 375.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 128)) x 100  
+
+Ki-67 Index: 9.86%
+
+===== 376.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 92  
+Ki-67 Index = (8 / (8 + 92)) x 100 = (8 / 100) x 100 = 8.00%  
+
+Ki-67 Index: 8.00%
+
+===== 377.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (8 / (8 + 128)) x 100 = (8 / 136) x 100  
+
+Ki-67 Index: 5.88%
+
+===== 378.jpg =====
+Immunopositive cells: 2  
+Immunonegative cells: 158  
+Ki-67 Index = (2 / (2 + 158)) x 100 = (2 / 160) x 100 = 1.25%  
+
+Ki-67 Index: 1.25%
+
+===== 379.jpg =====
+Immunopositive cells: 1  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (1 / (1 + 128)) x 100  
+
+Ki-67 Index: 0.78%
+
+===== 38.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 59)) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 380.jpg =====
+Immunopositive cells: 2  
+Immunonegative cells: 128  
+Ki-67 Index = (2 / (2 + 128)) x 100 = (2 / 130) x 100 = 1.54%  
+
+Ki-67 Index: 1.54%
+
+===== 381.jpg =====
+Immunopositive cells: 1  
+Immunonegative cells: 158  
+Ki-67 Index = (1 / (1 + 158)) x 100 = (1 / 159) x 100 = 0.63%  
+
+Ki-67 Index: 0.63%
+
+===== 382.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (8 / (8 + 128)) x 100  
+
+Ki-67 Index: 5.88%
+
+===== 383.jpg =====
+Immunopositive cells: 4  
+Immunonegative cells: 128  
+Ki-67 Index = (4 / (4 + 128)) x 100 = (4 / 132) x 100 = 3.03%  
+
+Ki-67 Index: 3.03%
+
+===== 384.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 141  
+Ki-67 Index = (8 / (8 + 141)) x 100 = (8 / 149) x 100 = 5.37%  
+
+Ki-67 Index: 5.37%
+
+===== 385.jpg =====
+Immunopositive cells: 4  
+Immunonegative cells: 116  
+Ki-67 Index = (4 / (4 + 116)) x 100 = (4 / 120) x 100 = 3.33%  
+
+Ki-67 Index: 3.33%
+
+===== 386.jpg =====
+Immunopositive cells: 8  
+Immunonegative cells: 192  
+Ki-67 Index = (8 / (8 + 192)) x 100 = (8 / 200) x 100 = 4.00%  
+
+Ki-67 Index: 4.00%
+
+===== 387.jpg =====
+Immunopositive cells: 3  
+Immunonegative cells: 95  
+Ki-67 Index = (3 / (3 + 95)) x 100 = (3 / 98) x 100 = 3.06%  
+
+Ki-67 Index: 3.06%
+
+===== 388.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 176)) x 100  
+
+Ki-67 Index: 12.00%
+
+===== 389.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 176)) x 100  
+
+Ki-67 Index: 12.00%
+
+===== 39.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 59  
+Ki-67 Index = (14 / (14 + 59)) x 100 = (14 / 73) x 100 = 19.18%  
+
+Ki-67 Index: 19.18%
+
+===== 390.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 96)) x 100 = 20.00  
+
+Ki-67 Index: 20.00%
+
+===== 391.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 182  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 182)) x 100  
+
+Ki-67 Index: 9.00%
+
+===== 392.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 128)) x 100 = (34 / 162) x 100  
+
+Ki-67 Index: 20.99%
+
+===== 393.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Ki-67 Index = (24 / (24 + 176)) x 100 = (24 / 200) x 100 = 12.00%  
+
+Ki-67 Index: 12.00%
+
+===== 394.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 206  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 206)) x 100  
+
+Ki-67 Index: 6.36%
+
+===== 395.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 141)) × 100 = (14 / 155) × 100  
+
+Ki-67 Index: 9.03%
+
+===== 396.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 176)) x 100  
+
+Ki-67 Index: 12.00%
+
+===== 397.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 141)) x 100  
+
+Ki-67 Index: 19.43%
+
+===== 398.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 206  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 206)) x 100  
+
+Ki-67 Index: 14.17%
+
+===== 399.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 176)) x 100  
+
+Ki-67 Index: 12.00%
+
+===== 4.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 7)) x 100  
+
+Ki-67 Index: 87.27%
+
+===== 40.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 141  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 141)) x 100  
+
+Ki-67 Index: 19.43%
+
+===== 400.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 176  
+Show the equation for calculous of Ki-67 with the real view values on the image: (14 / (14 + 176)) x 100  
+
+Ki-67 Index: 7.37%
+
+===== 401.jpg =====
+Immunopositive cells: 12  
+Immunonegative cells: 188  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (12 / (12 + 188)) x 100 = (12 / 200) x 100 = 6.00  
+
+Ki-67 Index: 6.00%
+
+===== 41.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Ki-67 Index = (24 / (24 + 176)) x 100 = (24 / 200) x 100 = 12.00%  
+
+Ki-67 Index: 12.00%
+
+===== 42.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Ki-67 Index = (24 / (24 + 176)) x 100 = (24 / 200) x 100 = 12.00%  
+
+Ki-67 Index: 12.00%
+
+===== 43.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 176  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 176)) x 100  
+
+Ki-67 Index: 12.00%
+
+===== 44.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 45.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 46.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 52)) x 100  
+
+Ki-67 Index: 48.00%
+
+===== 47.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 66)) x 100  
+
+Ki-67 Index: 34.00%
+
+===== 48.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 76)) x 100 = 24.00  
+
+Ki-67 Index: 24.00%
+
+===== 49.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 59)) x 100 = (48 / 107) x 100  
+
+Ki-67 Index: 44.86%
+
+===== 5.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 7  
+Ki-67 Index = (34 / (34 + 7)) x 100 = (34 / 41) x 100 = 82.93%  
+
+Ki-67 Index: 82.93%
+
+===== 50.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 38)) x 100  
+
+Ki-67 Index: 63.11%
+
+===== 51.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 38  
+Ki-67 Index = (65 / (65 + 38)) x 100 = (65 / 103) x 100 = 63.11%  
+
+Ki-67 Index: 63.11%
+
+===== 52.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 15  
+Ki-67 Index = (65 / (65 + 15)) x 100 = (65 / 80) x 100 = 81.25%  
+
+Ki-67 Index: 81.25%
+
+===== 53.jpg =====
+Immunopositive cells: 69  
+Immunonegative cells: 31  
+Ki-67 Index = (69 / (69 + 31)) x 100 = (69 / 100) x 100 = 69.00%  
+
+Ki-67 Index: 69.00%
+
+===== 54.jpg =====
+Immunopositive cells: 105  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (105 / (105 + 38)) x 100  
+
+Ki-67 Index: 73.43%
+
+===== 55.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 19  
+Ki-67 Index = (24 / (24 + 19)) x 100 = (24 / 43) x 100 = 55.81%  
+
+Ki-67 Index: 55.81%
+
+===== 56.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 46  
+Ki-67 Index = (34 / (34 + 46)) x 100 = (34 / 80) x 100 = 42.50%  
+
+Ki-67 Index: 42.50%
+
+===== 57.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Ki-67 Index = (48 / (48 + 7)) x 100 = (48 / 55) x 100 = 87.27%  
+
+Ki-67 Index: 87.27%
+
+===== 58.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 38)) x 100  
+
+Ki-67 Index: 55.81%
+
+===== 59.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 52  
+Ki-67 Index = (48 / (48 + 52)) x 100 = (48 / 100) x 100 = 48.00%  
+
+Ki-67 Index: 48.00%
+
+===== 6.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 7)) x 100  
+
+Ki-67 Index: 87.27%
+
+===== 60.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 59  
+Ki-67 Index = (48 / (48 + 59)) x 100 = (48 / 107) x 100 = 44.86%  
+
+Ki-67 Index: 44.86%
+
+===== 61.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Ki-67 Index = (65 / (65 + 59)) x 100 = (65 / 124) x 100 = 52.42%  
+
+Ki-67 Index: 52.42%
+
+===== 62.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 38)) x 100  
+
+Ki-67 Index: 55.81%
+
+===== 63.jpg =====
+Immunopositive cells: 69  
+Immunonegative cells: 7  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (69 / (69 + 7)) x 100 = (69 / 76) x 100  
+
+Ki-67 Index: 90.79%
+
+===== 64.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 72  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 72)) x 100 = (48 / 120) x 100 = 40.00  
+
+Ki-67 Index: 40.00%
+
+===== 65.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 128)) x 100 = (24 / 152) x 100 = 15.79  
+
+Ki-67 Index: 15.79%
+
+===== 66.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 96  
+Show the equation for calculous of Ki-67 with the real view values on the image: (24 / (24 + 96)) x 100 = 20.00  
+
+Ki-67 Index: 20.00%
+
+===== 67.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 128)) x 100 = (48 / 176) x 100  
+
+Ki-67 Index: 27.27%
+
+===== 68.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 46  
+Ki-67 Index = (24 / (24 + 46)) x 100 = (24 / 70) x 100 = 34.29%  
+
+Ki-67 Index: 34.29%
+
+===== 69.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: (18 / (18 + 128)) x 100  
+
+Ki-67 Index: 12.33%
+
+===== 7.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 19)) x 100  
+
+Ki-67 Index: 71.64%
+
+===== 70.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 66  
+Ki-67 Index = (34 / (34 + 66)) x 100 = (34 / 100) x 100 = 34.00%  
+
+Ki-67 Index: 34.00%
+
+===== 71.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 42  
+Ki-67 Index = (18 / (18 + 42)) x 100 = (18 / 60) x 100 = 30.00%  
+
+Ki-67 Index: 30.00%
+
+===== 72.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 7  
+Ki-67 Index = (34 / (34 + 7)) x 100 = (34 / 41) x 100 = 82.93%  
+
+Ki-67 Index: 82.93%
+
+===== 73.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Ki-67 Index = (24 / (24 + 38)) x 100 = (24 / 62) x 100 = 38.71%  
+
+Ki-67 Index: 38.71%
+
+===== 74.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 59)) x 100  
+
+Ki-67 Index: 52.42%
+
+===== 75.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 38)) x 100 = (48 / 86) x 100  
+
+Ki-67 Index: 55.81%
+
+===== 76.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 83  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 83)) x 100  
+
+Ki-67 Index: 36.64%
+
+===== 77.jpg =====
+Immunopositive cells: 86  
+Immunonegative cells: 128  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (86 / (86 + 128)) x 100  
+
+Ki-67 Index: 40.19%
+
+===== 78.jpg =====
+Immunopositive cells: 77  
+Immunonegative cells: 59  
+Ki-67 Index = (77 / (77 + 59)) × 100 = (77 / 136) × 100 = 56.62%  
+
+Ki-67 Index: 56.62%
+
+===== 79.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 59)) x 100  
+
+Ki-67 Index: 28.92%
+
+===== 8.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (65 / (65 + 19)) x 100 = (65 / 84) x 100  
+
+Ki-67 Index: 77.38%
+
+===== 80.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 59  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 59)) x 100  
+
+Ki-67 Index: 23.38%
+
+===== 81.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 38)) x 100  
+
+Ki-67 Index: 38.71%
+
+===== 82.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 83.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00  
+
+Ki-67 Index: 24.00%
+
+===== 84.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 85.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Ki-67 Index = (24 / (24 + 76)) x 100 = (24 / 100) x 100 = 24.00%  
+
+Ki-67 Index: 24.00%
+
+===== 86.jpg =====
+Immunopositive cells: 24  
+Immunonegative cells: 76  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (24 / (24 + 76)) x 100  
+
+Ki-67 Index: 24.00%
+
+===== 87.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 38  
+Ki-67 Index = (14 / (14 + 38)) x 100 = (14 / 52) x 100 = 26.92%  
+
+Ki-67 Index: 26.92%
+
+===== 88.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 19)) x 100  
+
+Ki-67 Index: 71.64%
+
+===== 89.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: (34 / (34 + 19)) x 100  
+
+Ki-67 Index: 64.15%
+
+===== 9.jpg =====
+Immunopositive cells: 14  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (14 / (14 + 38)) x 100 = (14 / 52) x 100 = 26.92  
+
+Ki-67 Index: 26.92%
+
+===== 90.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: (48 / (48 + 19)) x 100  
+
+Ki-67 Index: 71.64%
+
+===== 91.jpg =====
+Immunopositive cells: 18  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (18 / (18 + 19)) x 100  
+
+Ki-67 Index: 48.65%
+
+===== 92.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Ki-67 Index = (34 / (34 + 38)) x 100 = (34 / 72) x 100 = 47.22%  
+
+Ki-67 Index: 47.22%
+
+===== 93.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Ki-67 Index = (48 / (48 + 38)) x 100 = (48 / 86) x 100 = 55.81%  
+
+Ki-67 Index: 55.81%
+
+===== 94.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 38)) x 100  
+
+Ki-67 Index: 47.22%
+
+===== 95.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Ki-67 Index = (34 / (34 + 19)) x 100 = (34 / 53) x 100 = 64.15%  
+
+Ki-67 Index: 64.15%
+
+===== 96.jpg =====
+Immunopositive cells: 34  
+Immunonegative cells: 19  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (34 / (34 + 19)) x 100  
+
+Ki-67 Index: 64.15%
+
+===== 97.jpg =====
+Immunopositive cells: 65  
+Immunonegative cells: 19  
+Ki-67 Index = (65 / (65 + 19)) x 100 = (65 / 84) x 100 = 77.38%  
+
+Ki-67 Index: 77.38%
+
+===== 98.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 38  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 38)) x 100  
+
+Ki-67 Index: 55.81%
+
+===== 99.jpg =====
+Immunopositive cells: 48  
+Immunonegative cells: 72  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (48 / (48 + 72)) x 100  
+
+Ki-67 Index: 40.00%
