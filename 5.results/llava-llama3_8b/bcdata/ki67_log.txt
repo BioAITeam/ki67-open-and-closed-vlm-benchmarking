@@ -18,7 +18,7 @@ image:112.jpg, predicted:70.16, true:56.40, time:7.19s
 image:113.jpg, predicted:0.89, true:66.08, time:6.55s
 image:114.jpg, predicted:60.20, true:41.80, time:5.86s
 image:115.jpg, predicted:90.10, true:50.00, time:4.05s
-image:116.jpg, predicted:0.00, true:37.10, time:5.76s
+image:116.jpg, predicted:15.00, true:37.10, time:5.76s
 image:117.jpg, predicted:70.77, true:31.55, time:8.46s
 image:118.jpg, predicted:100.00, true:30.46, time:5.39s
 image:119.jpg, predicted:60.20, true:34.94, time:7.16s

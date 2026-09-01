@@ -1,0 +1,12 @@
+{
+  "state": "completed",
+  "updated_utc": "2026-08-25T10:37:39.335955+00:00",
+  "dataset": "shid",
+  "completed": 700,
+  "expected": 700,
+  "progress_percent": 100.0,
+  "seconds_per_image_this_run": 17.1027735682364,
+  "eta_seconds": 0.0,
+  "fallback_count": 0,
+  "batch_size_requested": 1
+}

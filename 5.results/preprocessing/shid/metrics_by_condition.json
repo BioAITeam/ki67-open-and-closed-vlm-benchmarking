@@ -1,0 +1,224 @@
+{
+  "benchmark_instruction1": {
+    "accuracy": 0.6171428571428571,
+    "bias_predicted_minus_true": -10.669100000000002,
+    "completion_tokens": 65842,
+    "confusion_matrix": [
+      [
+        170,
+        15,
+        2
+      ],
+      [
+        88,
+        61,
+        19
+      ],
+      [
+        49,
+        95,
+        201
+      ]
+    ],
+    "macro_f1": 0.5857119414020516,
+    "macro_precision": 0.6052921599809994,
+    "macro_recall": 0.6182649476127736,
+    "mae": 13.83044285714286,
+    "mean_response_time_sec": 99.19359442857142,
+    "median_absolute_error": 9.565,
+    "mse": 405.92330557142856,
+    "n": 700,
+    "prompt_tokens": 480200,
+    "r2": 0.34930677015519207,
+    "retry_count": 0,
+    "rmse": 20.14753844943418,
+    "total_attempts": 700,
+    "total_response_time_sec": 69435.5161,
+    "total_tokens": 546042
+  },
+  "clahe_lab": {
+    "accuracy": 0.65,
+    "bias_predicted_minus_true": -4.272685714285714,
+    "completion_tokens": 66867,
+    "confusion_matrix": [
+      [
+        130,
+        37,
+        20
+      ],
+      [
+        54,
+        68,
+        46
+      ],
+      [
+        26,
+        62,
+        257
+      ]
+    ],
+    "macro_f1": 0.6101143552963249,
+    "macro_precision": 0.6072996274883522,
+    "macro_recall": 0.6149588689230633,
+    "mae": 13.826885714285714,
+    "mean_response_time_sec": 6.46748225,
+    "median_absolute_error": 9.235,
+    "mse": 387.8106088571428,
+    "n": 700,
+    "prompt_tokens": 480200,
+    "r2": 0.37834134137703135,
+    "retry_count": 0,
+    "rmse": 19.69290757753011,
+    "total_attempts": 700,
+    "total_response_time_sec": 4527.237575,
+    "total_tokens": 547067
+  },
+  "gray_world": {
+    "accuracy": 0.66,
+    "bias_predicted_minus_true": -8.237157142857143,
+    "completion_tokens": 65991,
+    "confusion_matrix": [
+      [
+        168,
+        18,
+        1
+      ],
+      [
+        71,
+        67,
+        30
+      ],
+      [
+        39,
+        79,
+        227
+      ]
+    ],
+    "macro_f1": 0.6263657529599487,
+    "macro_precision": 0.6308993644562512,
+    "macro_recall": 0.6517254200758037,
+    "mae": 12.909814285714285,
+    "mean_response_time_sec": 6.374123490000001,
+    "median_absolute_error": 8.295,
+    "mse": 364.76243242857146,
+    "n": 700,
+    "prompt_tokens": 480200,
+    "r2": 0.415287464342866,
+    "retry_count": 0,
+    "rmse": 19.09875473502321,
+    "total_attempts": 700,
+    "total_response_time_sec": 4461.886443,
+    "total_tokens": 546191
+  },
+  "resize_256": {
+    "accuracy": 0.6585714285714286,
+    "bias_predicted_minus_true": -5.016785714285715,
+    "completion_tokens": 66160,
+    "confusion_matrix": [
+      [
+        151,
+        33,
+        3
+      ],
+      [
+        60,
+        55,
+        53
+      ],
+      [
+        34,
+        56,
+        255
+      ]
+    ],
+    "macro_f1": 0.6096924003428068,
+    "macro_precision": 0.6060688887916724,
+    "macro_recall": 0.624666006059868,
+    "mae": 12.832442857142857,
+    "mean_response_time_sec": 5.466841515714286,
+    "median_absolute_error": 8.72,
+    "mse": 347.1336952857143,
+    "n": 700,
+    "prompt_tokens": 480200,
+    "r2": 0.4435462505523027,
+    "retry_count": 0,
+    "rmse": 18.631524234096208,
+    "total_attempts": 700,
+    "total_response_time_sec": 3826.789061,
+    "total_tokens": 546360
+  },
+  "unsharp_amount_1": {
+    "accuracy": 0.66,
+    "bias_predicted_minus_true": -7.653885714285713,
+    "completion_tokens": 66199,
+    "confusion_matrix": [
+      [
+        163,
+        19,
+        5
+      ],
+      [
+        69,
+        68,
+        31
+      ],
+      [
+        33,
+        81,
+        231
+      ]
+    ],
+    "macro_f1": 0.626967601199772,
+    "macro_precision": 0.6283415945701297,
+    "macro_recall": 0.6486616253879681,
+    "mae": 13.018314285714286,
+    "mean_response_time_sec": 6.40022435,
+    "median_absolute_error": 8.909999999999998,
+    "mse": 361.16584742857145,
+    "n": 700,
+    "prompt_tokens": 480200,
+    "r2": 0.42105277389257745,
+    "retry_count": 0,
+    "rmse": 19.00436390486594,
+    "total_attempts": 700,
+    "total_response_time_sec": 4480.157045,
+    "total_tokens": 546399
+  },
+  "zscore_dataset_rgb": {
+    "accuracy": 0.66,
+    "bias_predicted_minus_true": -9.330114285714286,
+    "completion_tokens": 65242,
+    "confusion_matrix": [
+      [
+        172,
+        11,
+        4
+      ],
+      [
+        81,
+        72,
+        15
+      ],
+      [
+        43,
+        84,
+        218
+      ]
+    ],
+    "macro_f1": 0.6304023202168068,
+    "macro_precision": 0.6440166764202238,
+    "macro_recall": 0.6600805275997091,
+    "mae": 12.644085714285715,
+    "mean_response_time_sec": 6.327817562857143,
+    "median_absolute_error": 8.0,
+    "mse": 353.2262188571429,
+    "n": 700,
+    "prompt_tokens": 480200,
+    "r2": 0.4337799627186496,
+    "retry_count": 0,
+    "rmse": 18.794313471290803,
+    "total_attempts": 700,
+    "total_response_time_sec": 4429.472294,
+    "total_tokens": 545442
+  }
+}

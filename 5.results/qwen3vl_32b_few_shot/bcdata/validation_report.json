@@ -1,0 +1,70 @@
+{
+  "context_length": 16384,
+  "dataset_key": "bcdata",
+  "demonstration_count": 12,
+  "few_shot_manifest_sha256": "7cfc925a30a43033a967e846e6564dff73c1c760d02b90c9ee25dd74293f16d8",
+  "images_per_request": 13,
+  "labeled_target_count": 402,
+  "leakage_check": {
+    "demonstration_subjects": [],
+    "exact_image_overlap": [],
+    "image_sha256_overlap": [],
+    "subject_disjoint_required": false,
+    "subject_overlap": [],
+    "target_subjects": []
+  },
+  "server_checked": true,
+  "source_class_sequence": [
+    {
+      "class": "low",
+      "source_dataset": "bcdata"
+    },
+    {
+      "class": "low",
+      "source_dataset": "shid"
+    },
+    {
+      "class": "low",
+      "source_dataset": "bcdata"
+    },
+    {
+      "class": "low",
+      "source_dataset": "shid"
+    },
+    {
+      "class": "medium",
+      "source_dataset": "bcdata"
+    },
+    {
+      "class": "medium",
+      "source_dataset": "shid"
+    },
+    {
+      "class": "medium",
+      "source_dataset": "bcdata"
+    },
+    {
+      "class": "medium",
+      "source_dataset": "shid"
+    },
+    {
+      "class": "high",
+      "source_dataset": "bcdata"
+    },
+    {
+      "class": "high",
+      "source_dataset": "shid"
+    },
+    {
+      "class": "high",
+      "source_dataset": "bcdata"
+    },
+    {
+      "class": "high",
+      "source_dataset": "shid"
+    }
+  ],
+  "status": "valid",
+  "target_count": 402,
+  "validated_at_utc": "2026-08-24T12:32:18.807345+00:00"
+}

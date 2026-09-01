@@ -1,0 +1,109 @@
+{
+  "generated_utc": "2026-08-23T15:36:38.131732+00:00",
+  "script": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/4.utils/statistical_model_comparison.py",
+  "current_results_root": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results",
+  "legacy_results_root": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/LaTeX/coding/ki67-closed-vlm-benchmarking-main/5.results",
+  "output_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results/stats",
+  "python_executable": "/data/home/rtabares/HA/a000-venvs/venv_a004-Ki67-2-open-closed/bin/python",
+  "analysis_command": "/data/home/rtabares/HA/a000-venvs/venv_a004-Ki67-2-open-closed/bin/python /data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/4.utils/statistical_model_comparison.py --results-root /data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results --legacy-results-root /data/home/rtabares/HA/a004-Ki67-2-open-closed/LaTeX/coding/ki67-closed-vlm-benchmarking-main/5.results --output-dir /data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results/stats --bootstrap 20000 --permutation 100000 --batch-size 500 --seed 20260701",
+  "seed": 20260701,
+  "bootstrap_resamples": 20000,
+  "paired_randomizations": 100000,
+  "exact_randomization_max_groups": 23,
+  "batch_size": 500,
+  "models": 23,
+  "model_dataset_files": 46,
+  "predictions": 25346,
+  "expected_counts": {
+    "BCData": 402,
+    "SHIDC-B-Ki-67": 700
+  },
+  "resampling": {
+    "BCData": {
+      "unit": "ROI",
+      "units": 402,
+      "case_level_mapping_available": false
+    },
+    "SHIDC-B-Ki-67": {
+      "unit": "patient",
+      "units": 23,
+      "images": 700,
+      "patient_identifier_source": "image filename prefix"
+    }
+  },
+  "python": "3.12.13",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "scipy": "1.15.3",
+  "regression_plan": [
+    {
+      "comparison_id": "R1",
+      "dataset": "BCData",
+      "model_a": "Qwen3 VL 32B",
+      "model_b": "GPT-4.5",
+      "rationale": "Open-weight regression leader versus the overall BCData regression leader."
+    },
+    {
+      "comparison_id": "R2",
+      "dataset": "BCData",
+      "model_a": "Qwen3 VL 32B",
+      "model_b": "GPT-5 mini",
+      "rationale": "Open-weight regression leader versus the strongest currently accessible proprietary comparator by R2 and RMSE."
+    },
+    {
+      "comparison_id": "R3",
+      "dataset": "SHIDC-B-Ki-67",
+      "model_a": "Gemini 3 Pro",
+      "model_b": "GPT-4.1 mini",
+      "rationale": "Overall SHIDC-B-Ki-67 regression leader versus the next closed-model tier."
+    },
+    {
+      "comparison_id": "R4",
+      "dataset": "SHIDC-B-Ki-67",
+      "model_a": "Gemini 3 Pro",
+      "model_b": "Qwen3 VL 32B",
+      "rationale": "Best closed versus best open-weight regression model on SHIDC-B-Ki-67."
+    }
+  ],
+  "classification_plan": [
+    {
+      "comparison_id": "C1",
+      "dataset": "BCData",
+      "model_a": "Qwen3 VL 32B",
+      "model_b": "Claude 3.5 Sonnet",
+      "rationale": "Overall BCData accuracy leader versus the closed-model accuracy leader."
+    },
+    {
+      "comparison_id": "C2",
+      "dataset": "BCData",
+      "model_a": "Qwen3 VL 32B",
+      "model_b": "GPT-5.2",
+      "rationale": "Open-weight classification leader versus the closed-model macro-F1 leader."
+    },
+    {
+      "comparison_id": "C3",
+      "dataset": "SHIDC-B-Ki-67",
+      "model_a": "Gemini 3 Pro",
+      "model_b": "GPT-5.1",
+      "rationale": "Overall SHIDC-B-Ki-67 classification leader versus the strongest runner-up by macro-F1."
+    },
+    {
+      "comparison_id": "C4",
+      "dataset": "SHIDC-B-Ki-67",
+      "model_a": "Gemini 3 Pro",
+      "model_b": "Qwen3 VL 4B",
+      "rationale": "Best closed versus best open-weight classification model on SHIDC-B-Ki-67."
+    }
+  ],
+  "leader_vs_all": {
+    "endpoints": [
+      "mae",
+      "squared_error",
+      "accuracy",
+      "macro_f1"
+    ],
+    "displayed_rows": 352,
+    "unique_comparisons_per_dataset_endpoint": 43,
+    "holm_scope": "separate correction within each dataset and endpoint"
+  }
+}

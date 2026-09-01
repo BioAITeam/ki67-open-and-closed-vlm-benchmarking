@@ -335,6 +335,11 @@ Immunopositive cells: 12
 Immunonegative cells: 36
 Ki-67 Index: 25.00%
 
+===== p12_0130_10.jpg =====
+Immunopositive cells: 0
+Immunonegative cells: 9
+Ki-67 Index: 0.00%
+
 ===== p12_0130_11.jpg =====
 Immunopositive cells: 6
 Immunonegative cells: 34
@@ -870,6 +875,11 @@ Ki-67 Index = (0 / (0 + 22)) × 100 = 0.00%
 
 Ki-67 Index: 0.00%
 
+===== p14_0064_9.jpg =====
+Immunopositive cells: 0
+Immunonegative cells: 32
+Ki-67 Index: 0.00%
+
 ===== p14_0065_5.jpg =====
 Immunopositive cells: 0
 Immunonegative cells: 28
@@ -1212,6 +1222,11 @@ Immunonegative cells: 42
 Show the Ki-67 Index = (8 / (8 + 42)) x 100  
 
 Ki-67 Index: 16.00%
+
+===== p16_0366_10.jpg =====
+Immunopositive cells: 3
+Immunonegative cells: 12
+Ki-67 Index: 20.00%
 
 ===== p16_0369_3.jpg =====
 Immunopositive cells: 12
@@ -1693,11 +1708,24 @@ Immunopositive cells: 4
 Immunonegative cells: 26
 Ki-67 Index: 13.33% (Calculation: 4 / (4 + 26) × 100)
 
+===== p19_0115_5.jpg =====
+Immunopositive cells: 0
+Immunonegative cells: 11
+Show the Ki-67 index = (0 / (0 + 11)) x 100 = 0.00%
+
+Ki-67 Index: 0.00%
+
 ===== p19_0115_7.jpg =====
 Immunopositive cells: 10
 Immunonegative cells: 70
 Show the equation: (10 / (10 + 70)) * 100 = 12.50%
 Ki-67 Index: 12.50%
+
+===== p19_0117_1.jpg =====
+Immunopositive cells: 6
+Immunonegative cells: 34
+Ki-67 Index = (6 / (6 + 34)) × 100 = 15.00%
+Ki-67 Index: 15.00%
 
 ===== p19_0117_7.jpg =====
 Immunopositive cells: 6
@@ -2469,6 +2497,9 @@ Immunonegative cells: 25
 Ki-67 Index equation: (20 / (20 + 25)) × 100 = 44.44%
 Ki-67 Index: 44.44%
 
+===== p22_0028_9.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p22_0030_6.jpg =====
 Immunopositive cells: 28
 Immunonegative cells: 72
@@ -2745,6 +2776,12 @@ Immunopositive cells: 2
 Immunonegative cells: 28
 Ki-67 Index: 6.67%
 
+===== p2_0306_10.jpg =====
+Immunopositive cells: 0
+Immunonegative cells: 20
+Show the equation for calculation: (0 / (0 + 20)) × 100 = 0.00%
+Ki-67 Index: 0.00%
+
 ===== p2_0307_6.jpg =====
 Immunopositive cells: 1
 Immunonegative cells: 21
@@ -2858,6 +2895,12 @@ Ki-67 Index = (0 / (0 + 6)) × 100 = 0%
 
 Ki-67 Index: 0.00%
 
+===== p3_0260_1.jpg =====
+Immunopositive cells: 0
+Immunonegative cells: 9
+Ki-67 Index = (0 / (0 + 9)) x 100 = 0.00%
+Ki-67 Index: 0.00%
+
 ===== p3_0261_6.jpg =====
 Immunopositive cells: 7  
 Immunonegative cells: 103  
@@ -2879,6 +2922,9 @@ Ki-67 Index: 0.00%
 Immunopositive cells: 3
 Immunonegative cells: 27
 Ki-67 Index: 10.00%
+
+===== p3_0264_6.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p3_0264_7.jpg =====
 Immunopositive cells: 8

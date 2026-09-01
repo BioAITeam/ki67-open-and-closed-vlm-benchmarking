@@ -1,0 +1,228 @@
+{
+  "image_count_per_request": 13,
+  "message_count_per_request": 26,
+  "messages": [
+    {
+      "case": "shared_instructions",
+      "content_sources": [
+        "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_twelve_shot_100/system_prompt1.txt",
+        "FEW_SHOT_SYSTEM_ADDENDUM"
+      ],
+      "position": 1,
+      "role": "system"
+    },
+    {
+      "case": "demonstration_1",
+      "class": "low",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/610.jpg",
+      "image_sha256": "e245e9db659672f9a46f43e306dda1e12933284c28da424c18cb9ff7b3d82064",
+      "position": 2,
+      "role": "user",
+      "source_dataset": "bcdata"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/610.json",
+      "annotation_sha256": "27560cba583a8939389d86b93e8a20b0a61f46654013f47e4f2f34049cf74705",
+      "case": "demonstration_1",
+      "position": 3,
+      "response": "Positive cells: 10\nNegative cells: 138\nProliferation Index = (10)/(10+138)\nProliferation Index = (10)/(148)\nProliferation Index = 0.067568\nProliferation Index = 0.067568 * 100\nProliferation Index: 6.76%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_2",
+      "class": "low",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p14_0071_7.jpg",
+      "image_sha256": "40478a66421a3d7602131e0061c4be7e64c35c19f9de40cbf5fff003e2c9b4aa",
+      "position": 4,
+      "role": "user",
+      "source_dataset": "shid"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p14_0071_7.json",
+      "annotation_sha256": "1c5ab052178e9dff16bc4f13dbd8e14dd78a31c33aad9c985f90c7a20af299c1",
+      "case": "demonstration_2",
+      "position": 5,
+      "response": "Positive cells: 5\nNegative cells: 79\nProliferation Index = (5)/(5+79)\nProliferation Index = (5)/(84)\nProliferation Index = 0.059524\nProliferation Index = 0.059524 * 100\nProliferation Index: 5.95%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_3",
+      "class": "low",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/49.jpg",
+      "image_sha256": "5d8b80f03346778807c51b7cf74c1d2554f4702743c475c3222469526848ef8f",
+      "position": 6,
+      "role": "user",
+      "source_dataset": "bcdata"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/49.json",
+      "annotation_sha256": "d7b568ff8067df7c02119be2c79be5c7d5dfbb879b9975cef4809f6e6f31df02",
+      "case": "demonstration_3",
+      "position": 7,
+      "response": "Positive cells: 22\nNegative cells: 163\nProliferation Index = (22)/(22+163)\nProliferation Index = (22)/(185)\nProliferation Index = 0.118919\nProliferation Index = 0.118919 * 100\nProliferation Index: 11.89%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_4",
+      "class": "low",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p3_0224_10.jpg",
+      "image_sha256": "969a0898cedf78e5ebe3bee9d70ca91fba7fe28a505439c15887f5af0a76c28c",
+      "position": 8,
+      "role": "user",
+      "source_dataset": "shid"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p3_0224_10.json",
+      "annotation_sha256": "0cbd7c49209073f1c483297f4c59a2672fd89050d5a1c9a5a6a9aaf0926d738e",
+      "case": "demonstration_4",
+      "position": 9,
+      "response": "Positive cells: 6\nNegative cells: 44\nProliferation Index = (6)/(6+44)\nProliferation Index = (6)/(50)\nProliferation Index = 0.120000\nProliferation Index = 0.120000 * 100\nProliferation Index: 12.00%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_5",
+      "class": "medium",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/507.jpg",
+      "image_sha256": "35eac45d3db27faec375b369d72d85e00646a282f9b9b85eaf60d9bc8184d299",
+      "position": 10,
+      "role": "user",
+      "source_dataset": "bcdata"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/507.json",
+      "annotation_sha256": "e8c68778dc54c956ef2bf259f196ebe878b2f58dd1a08dc9a3bcfe7401350ae2",
+      "case": "demonstration_5",
+      "position": 11,
+      "response": "Positive cells: 37\nNegative cells: 149\nProliferation Index = (37)/(37+149)\nProliferation Index = (37)/(186)\nProliferation Index = 0.198925\nProliferation Index = 0.198925 * 100\nProliferation Index: 19.89%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_6",
+      "class": "medium",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p16_0340_5.jpg",
+      "image_sha256": "d50805fa808a179683115a0693ae1f4ca2e86607e885ddb213ac09575ff17500",
+      "position": 12,
+      "role": "user",
+      "source_dataset": "shid"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p16_0340_5.json",
+      "annotation_sha256": "39dbfb11e746ea96784db71ebc8f42da443cf63cba28ff8d82ba8ab8a9249be8",
+      "case": "demonstration_6",
+      "position": 13,
+      "response": "Positive cells: 14\nNegative cells: 55\nProliferation Index = (14)/(14+55)\nProliferation Index = (14)/(69)\nProliferation Index = 0.202899\nProliferation Index = 0.202899 * 100\nProliferation Index: 20.29%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_7",
+      "class": "medium",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/180.jpg",
+      "image_sha256": "0a7309f025472875b6c36f307031610e91d74e27ea92b3a702d91ae7625d7c40",
+      "position": 14,
+      "role": "user",
+      "source_dataset": "bcdata"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/180.json",
+      "annotation_sha256": "2db8de35975d49c351b84157504b8e0206dca6a0359ad225f0c47e21bb772fc5",
+      "case": "demonstration_7",
+      "position": 15,
+      "response": "Positive cells: 26\nNegative cells: 72\nProliferation Index = (26)/(26+72)\nProliferation Index = (26)/(98)\nProliferation Index = 0.265306\nProliferation Index = 0.265306 * 100\nProliferation Index: 26.53%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_8",
+      "class": "medium",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p12_0126_2.jpg",
+      "image_sha256": "c138c7497ce60c4dee54bf6158ec35460644037646db8b4d790eac9ac5d359af",
+      "position": 16,
+      "role": "user",
+      "source_dataset": "shid"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p12_0126_2.json",
+      "annotation_sha256": "556ee7389777d0ee63499c8e919ab64d5532fec02215d14fa8f50ed17d3ccb76",
+      "case": "demonstration_8",
+      "position": 17,
+      "response": "Positive cells: 30\nNegative cells: 89\nProliferation Index = (30)/(30+89)\nProliferation Index = (30)/(119)\nProliferation Index = 0.252101\nProliferation Index = 0.252101 * 100\nProliferation Index: 25.21%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_9",
+      "class": "high",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/562.jpg",
+      "image_sha256": "7745c73913de78d4a17af02cfc2ad42cd39f928425ff2195b02cb8ddd523b93b",
+      "position": 18,
+      "role": "user",
+      "source_dataset": "bcdata"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/562.json",
+      "annotation_sha256": "271d9f84190cfd15446da1bcdcc569b23ef64241e0e0845d25c61e282e22af77",
+      "case": "demonstration_9",
+      "position": 19,
+      "response": "Positive cells: 108\nNegative cells: 142\nProliferation Index = (108)/(108+142)\nProliferation Index = (108)/(250)\nProliferation Index = 0.432000\nProliferation Index = 0.432000 * 100\nProliferation Index: 43.20%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_10",
+      "class": "high",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p18_0141_2.jpg",
+      "image_sha256": "bd69201b14fd0c34239ad5c0c3d514d2455ef1b7e45b5dbab04b9c3290b99fcc",
+      "position": 20,
+      "role": "user",
+      "source_dataset": "shid"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p18_0141_2.json",
+      "annotation_sha256": "6ec7ddcf47c32b77c8fce8ca9f897ce60c532fd1635d175db37fd31be39624cf",
+      "case": "demonstration_10",
+      "position": 21,
+      "response": "Positive cells: 51\nNegative cells: 74\nProliferation Index = (51)/(51+74)\nProliferation Index = (51)/(125)\nProliferation Index = 0.408000\nProliferation Index = 0.408000 * 100\nProliferation Index: 40.80%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_11",
+      "class": "high",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/598.jpg",
+      "image_sha256": "cd7b833ae1112b44551459a9393c72916f58bb679129bf4958eee4182e315457",
+      "position": 22,
+      "role": "user",
+      "source_dataset": "bcdata"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/598.json",
+      "annotation_sha256": "254742491d82fb94b396df012b28ee4b0a90bb74505a128e98447eff2571748b",
+      "case": "demonstration_11",
+      "position": 23,
+      "response": "Positive cells: 52\nNegative cells: 37\nProliferation Index = (52)/(52+37)\nProliferation Index = (52)/(89)\nProliferation Index = 0.584270\nProliferation Index = 0.584270 * 100\nProliferation Index: 58.43%",
+      "role": "assistant"
+    },
+    {
+      "case": "demonstration_12",
+      "class": "high",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p17_0194_11.jpg",
+      "image_sha256": "02256fa7b18af473f35c5f603b0bdbf693a241ff192c406e2aabe0dcaf75fc4f",
+      "position": 24,
+      "role": "user",
+      "source_dataset": "shid"
+    },
+    {
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p17_0194_11.json",
+      "annotation_sha256": "d3be544fe0368df924799c9e646952877f7832cf6279658f58f4389e771a7329",
+      "case": "demonstration_12",
+      "position": 25,
+      "response": "Positive cells: 30\nNegative cells: 23\nProliferation Index = (30)/(30+23)\nProliferation Index = (30)/(53)\nProliferation Index = 0.566038\nProliferation Index = 0.566038 * 100\nProliferation Index: 56.60%",
+      "role": "assistant"
+    },
+    {
+      "case": "target",
+      "image": "one image from targets_manifest.json per request",
+      "position": 26,
+      "role": "user",
+      "text_source": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_twelve_shot_100/user_prompt1.txt"
+    }
+  ],
+  "pairing_rule": "Each demonstration user image is paired with the immediately following assistant reference response. The final user image is the only target to predict.",
+  "schema_version": 1
+}

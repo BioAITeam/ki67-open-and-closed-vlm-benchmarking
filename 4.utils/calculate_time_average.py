@@ -14,25 +14,23 @@ from dotenv import load_dotenv
 from PIL import Image
 from requests.exceptions import RequestException
 
-this_dir = Path(__file__).parent
-SYSTEM_PROMPT = (this_dir / "../3.vlm_processing/system_prompt.txt").read_text(encoding="utf-8")
-USER_PROMPT   = (this_dir / "../3.vlm_processing/user_prompt.txt").read_text(encoding="utf-8")
+VLM_PROCESSING_DIR = Path(__file__).resolve().parents[1] / "3.vlm_processing"
+if str(VLM_PROCESSING_DIR) not in sys.path:
+    sys.path.insert(0, str(VLM_PROCESSING_DIR))
 
-_KI67_RE       = re.compile(r"Ki[\s-]?67[^%]*?([0-9]+(?:\.[0-9]+)?)\s*%", re.I | re.S)
+from prediction_parser import Ki67Prediction, extract_predicted_index, format_prediction_log
+
+this_dir = Path(__file__).parent
+SYSTEM_PROMPT = (this_dir / "../3.vlm_processing/system_instruction1.txt").read_text(encoding="utf-8")
+USER_PROMPT   = (this_dir / "../3.vlm_processing/user_instruction1.txt").read_text(encoding="utf-8")
+
 _CELL_RE_POS   = re.compile(r"Immunopositive cells?:\s*(\d+)", re.I)
 _CELL_RE_NEG   = re.compile(r"Immunonegative cells?:\s*(\d+)", re.I)
 
-def _extract_predicted_index(text: str) -> float:
-    m = _KI67_RE.search(text)
-    if m:
-        return float(m.group(1))
-    perc = re.findall(r"([0-9]+(?:\.[0-9]+)?)\s*%", text)
-    return float(perc[-1]) if perc else 0.0
-
-def extract_cell_counts_and_index(text: str) -> Tuple[int, int, float]:
+def extract_cell_counts_and_index(text: str) -> Tuple[int, int, Ki67Prediction]:
     pos = int(_CELL_RE_POS.search(text).group(1)) if _CELL_RE_POS.search(text) else 0
     neg = int(_CELL_RE_NEG.search(text).group(1)) if _CELL_RE_NEG.search(text) else 0
-    ki  = _extract_predicted_index(text)
+    ki  = extract_predicted_index(text)
     return pos, neg, ki
 
 try:
@@ -58,7 +56,7 @@ class ProviderBase:
         mime = "jpeg" if img.suffix.lower() in {".jpg", ".jpeg"} else "png"
         return mime, base64.b64encode(img.read_bytes()).decode()
 
-# ────────────────────────── OpenAI ────────────────────────────────────────────
+# OpenAI
 class OpenAIProvider(ProviderBase):
     def __init__(self):
         from openai import OpenAI
@@ -82,7 +80,7 @@ class OpenAIProvider(ProviderBase):
             seed=64, max_completion_tokens=1024,
         )
         dur = time.time() - start
-        txt = rsp.choices[0].message.content
+        txt = rsp.choices[0].message.content or ""
         pos, neg, ki = extract_cell_counts_and_index(txt)
         usage = {"prompt_tokens": rsp.usage.prompt_tokens,
                  "completion_tokens": rsp.usage.completion_tokens,
@@ -90,10 +88,11 @@ class OpenAIProvider(ProviderBase):
                  "duration_s": dur}
         return pos, neg, ki, txt, usage
 
-# ──────────────────────── Google Gemini ───────────────────────────────────────
+# Google Gemini
 class GoogleProvider(ProviderBase):
     def __init__(self):
         import google.generativeai as genai
+
         load_dotenv()
         key = os.getenv("GOOGLE_API_KEY")
         if not key:
@@ -111,7 +110,7 @@ class GoogleProvider(ProviderBase):
         start = time.time()
         rsp = model.generate_content(
             [SYSTEM_PROMPT, image_part, USER_PROMPT],
-            generation_config=self.genai.types.GenerationConfig(temperature=0.0)
+            generation_config=self.genai.types.GenerationConfig(temperature=0.0),
         )
         dur = time.time() - start
         txt = rsp.text or ""
@@ -124,7 +123,7 @@ class GoogleProvider(ProviderBase):
                  "duration_s": dur}
         return pos, neg, ki, txt, usage
 
-# ────────────────────────── xAI Grok ──────────────────────────────────────────
+# xAI Grok
 class XAIProvider(ProviderBase):
     API_URL = "https://api.x.ai/v1/chat/completions"
 
@@ -157,7 +156,7 @@ class XAIProvider(ProviderBase):
         except RequestException as e:
             raise RuntimeError(f"xAI error: {e}") from e
         dur = time.time() - start
-        txt = r.json()["choices"][0]["message"]["content"]
+        txt = r.json()["choices"][0]["message"]["content"] or ""
         comp = _count_text_tokens(txt)
         tot  = prompt_tok + comp
         pos, neg, ki = extract_cell_counts_and_index(txt)
@@ -167,7 +166,7 @@ class XAIProvider(ProviderBase):
                  "duration_s": dur}
         return pos, neg, ki, txt, usage
 
-# ────────────────────── Anthropic Claude ──────────────────────────────────────
+# Anthropic Claude
 class AnthropicProvider(ProviderBase):
     def __init__(self):
         import anthropic
@@ -204,7 +203,7 @@ class AnthropicProvider(ProviderBase):
             }],
         )
         dur = time.time() - start
-        txt = rsp.content[0].text.strip()
+        txt = rsp.content[0].text or ""
         comp = _count_text_tokens(txt)
         tot  = prompt_tok + comp
         pos, neg, ki = extract_cell_counts_and_index(txt)
@@ -214,14 +213,14 @@ class AnthropicProvider(ProviderBase):
                  "duration_s": dur}
         return pos, neg, ki, txt, usage
 
-# ───────────────────── Provider registry / defaults ───────────────────────────
+# Provider registry and defaults
 PROVIDERS = {
     "gpt":    ("OpenAI",        OpenAIProvider),
     "gemini": ("Google Gemini", GoogleProvider),
     "grok":   ("xAI Grok",      XAIProvider),
     "claude": ("Anthropic",     AnthropicProvider),
 }
-DEFAULT_MODEL = ""
+DEFAULT_MODEL = "gpt-5-mini"
 
 def _provider_for(model_id: str) -> ProviderBase:
     for pfx, (_, cls) in PROVIDERS.items():
@@ -252,7 +251,7 @@ def _slice_images(dataset: Path, n_spec: str | int) -> List[Path]:
         n = max(0, total + n + 1)
 
     if n == 0:
-        raise ValueError("Resulting sample size is 0 — nothing to process.")
+        raise ValueError("Resulting sample size is 0; nothing to process.")
     if n > total:
         n = total
 
@@ -274,10 +273,12 @@ def _analyze_samples(dataset: Path, out_parent: Path,
     out_dir.mkdir(parents=True, exist_ok=True)
     csv_path  = out_dir / "time_stats.csv"
     resp_path = out_dir / "raw_responses.txt"
+    prediction_log_path = out_dir / "ki67_log_prediction.txt"
 
     times: List[float] = []; inT=[]; outT=[]; totT=[]
     with csv_path.open("w", newline="", encoding="utf-8") as cf, \
-         resp_path.open("w", encoding="utf-8") as rf:
+         resp_path.open("w", encoding="utf-8") as rf, \
+         prediction_log_path.open("a", encoding="utf-8") as prediction_logf:
         wr = csv.writer(cf)
         wr.writerow(["image","prompt_tokens","completion_tokens",
                      "total_tokens","time_s",
@@ -285,10 +286,16 @@ def _analyze_samples(dataset: Path, out_parent: Path,
         for idx, img in enumerate(imgs, 1):
             print(f"[{idx}/{len(imgs)}] {img.name}")
             try:
-                pos, neg, ki, txt, usage = prov.predict(model_id, img)
+                pos, neg, prediction, txt, usage = prov.predict(model_id, img)
             except Exception as e:
                 print(f"  {e}")
                 continue
+
+            ki = prediction.value
+            prediction_log = format_prediction_log(img.name, prediction)
+            if prediction_log is not None:
+                prediction_logf.write(prediction_log + "\n")
+                prediction_logf.flush()
 
             wr.writerow([img.name, usage["prompt_tokens"],
                          usage["completion_tokens"], usage["total_tokens"],
@@ -298,7 +305,8 @@ def _analyze_samples(dataset: Path, out_parent: Path,
             rf.write(f"\n===== {img.name} =====\n")
             rf.write(f"Time: {usage['duration_s']:.2f}s | "
                      f"Tokens: {usage['total_tokens']}\n")
-            rf.write(txt.strip() + "\n")
+            rf.write(txt)
+            rf.write("\n")
 
             times.append(usage["duration_s"])
             inT.append(usage["prompt_tokens"])
@@ -339,28 +347,18 @@ def main() -> None:
     except ValueError as err:
         sys.exit(f"Error: {err}")
 
-if __name__ == "__main__":    
-    # Expected call:
-    #   python 4.utils/calculate_time_average.py <processed_dataset> <output_parent_dir> [--model <model_id>] [--n <int>]
-    #
-    # Complete example invocations (same dataset, different VLMs)
-    # -----------------------------------------------------------------------
-    # OpenAI:
-    #   python 4.utils/calculate_time_average.py 1.data_access/data_sample_SHIDC-B-Ki-67/2.data_processed 5.results --model gpt-4.1-2025-04-14 --n 10
-    #   python 4.utils/calculate_time_average.py 1.data_access/data_sample_SHIDC-B-Ki-67/2.data_processed 5.results --model gpt-4.1-mini-2025-04-14 --n all
-    # -----------------------------------------------------------------------
-
+if __name__ == "__main__":
     if len(sys.argv) < 3:
         print(
             "Usage:\n"
             "  python 4.utils/calculate_time_average.py <processed_dataset> <output_parent_dir> "
             "[--model <model_id>] [--n <int>]\n\n"
             "Model examples:\n"
-            "  • OpenAI      : gpt-5.2 | gpt-5.1 | gpt-5-mini | gpt-5-nano\n"
-            "  • Google      : gemini-3-pro\n"
-            "  • xAI Grok    : grok-4-0709\n"
-            "  • Anthropic   : claude-haiku-4.5\n"
-            "Example (default OpenAI – gpt-5-mini):\n"
+            "  OpenAI      : gpt-5.2 | gpt-5.1 | gpt-5-mini | gpt-5-nano\n"
+            "  Google      : gemini-3-pro-preview\n"
+            "  xAI Grok    : grok-4-0709\n"
+            "  Anthropic   : claude-haiku-4.5\n"
+            "Example (default OpenAI - gpt-5-mini):\n"
             "  python 4.utils/calculate_time_average.py "
             "1.data_access/data_sample_SHIDC-B-Ki-67/2.data_processed 5.results\n\n"
             "Example (OpenAI):\n"
@@ -370,7 +368,7 @@ if __name__ == "__main__":
             "1.data_access/data_sample_SHIDC-B-Ki-67/2.data_processed 5.results --model gpt-5-mini --n all\n\n"
             "Example (Google Gemini):\n"
             "  python 4.utils/calculate_time_average.py "
-            "1.data_access/data_sample_SHIDC-B-Ki-67/2.data_processed 5.results --model gemini-3-pro --n all\n\n"
+            "1.data_access/data_sample_SHIDC-B-Ki-67/2.data_processed 5.results --model gemini-3-pro-preview --n all\n\n"
             "Example (xAI Grok):\n"
             "  python 4.utils/calculate_time_average.py "
             "1.data_access/data_sample_SHIDC-B-Ki-67/2.data_processed 5.results --model grok-4-0709 --n all\n\n"
@@ -382,4 +380,4 @@ if __name__ == "__main__":
         )
         sys.exit(1)
 
-    main() 
+    main()

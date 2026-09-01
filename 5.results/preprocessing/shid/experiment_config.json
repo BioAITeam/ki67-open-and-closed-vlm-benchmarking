@@ -1,0 +1,104 @@
+{
+  "all_conditions": [
+    {
+      "family": "resolution",
+      "label": "Resize 256x256",
+      "name": "resize_256",
+      "params": {
+        "height": 256,
+        "interpolation": "INTER_AREA",
+        "width": 256
+      }
+    },
+    {
+      "family": "normalization",
+      "label": "Dataset RGB z-score",
+      "name": "zscore_dataset_rgb",
+      "params": {
+        "clip_z": 3.0,
+        "target_range": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "family": "contrast",
+      "label": "CLAHE on LAB luminance",
+      "name": "clahe_lab",
+      "params": {
+        "clip_limit": 2.0,
+        "tile_grid_size": [
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "family": "color",
+      "label": "Gray-world color correction",
+      "name": "gray_world",
+      "params": {
+        "gain_clip": [
+          0.5,
+          2.0
+        ]
+      }
+    },
+    {
+      "family": "detail_enhancement",
+      "label": "Unsharp masking",
+      "name": "unsharp_amount_1",
+      "params": {
+        "amount": 1.0,
+        "sigma": 1.0
+      }
+    }
+  ],
+  "context_length": 16384,
+  "dataset": "SHIDC-B-Ki-67 test",
+  "dataset_identity_path": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Test",
+  "dataset_path": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Test",
+  "benchmark_file": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results/qwen3vl_32b/shid/ki67_results.csv",
+  "dataset_sha256": "e44c506da81a698ccc65a2ac56503fde84056f2f5fd3c56c9bcd2eb5483e7731",
+  "gpu_offload": 1.0,
+  "images": 700,
+  "model": "qwen3-vl-32b-instruct",
+  "physical_gpu": "3",
+  "prompt_set": 1,
+  "quantization": "Q6_K",
+  "seed": 64,
+  "selected_conditions": [
+    "resize_256",
+    "zscore_dataset_rgb",
+    "clahe_lab",
+    "gray_world",
+    "unsharp_amount_1"
+  ],
+  "server_observation": {
+    "selected_model": {
+      "id": "qwen3-vl-32b-instruct",
+      "object": "model",
+      "owned_by": "organization_owner"
+    },
+    "visible_model_ids": [
+      "qwen3-vl-32b-instruct",
+      "qwen3-vl-8b-instruct@q4_k_m",
+      "qwen3-vl-8b-instruct@q6_k",
+      "qwen3-vl-8b-instruct@q8_0",
+      "qwen3-vl-4b-instruct@q4_k_m",
+      "qwen3-vl-4b-instruct@q6_k",
+      "qwen3-vl-4b-instruct@q8_0",
+      "llava-llama3-8b",
+      "qwen2.5vl-32b",
+      "gemma3-27b",
+      "gemma3-12b",
+      "gemma3-4b",
+      "qwen3-vl-8b",
+      "qwen3-vl-4b",
+      "text-embedding-nomic-embed-text-v1.5"
+    ]
+  },
+  "temperature": 0,
+  "updated_at_utc": "2026-08-24T04:38:15.889701+00:00"
+}

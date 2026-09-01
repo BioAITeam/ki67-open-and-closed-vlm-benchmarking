@@ -1,0 +1,109 @@
+{
+  "completed_at_utc": "2026-08-24T01:27:37.383771+00:00",
+  "created_at_utc": "2026-08-24T00:42:13.540277+00:00",
+  "identity": {
+    "artifacts": {
+      "model_file": "/data/home/rtabares/HA/a000-venvs/lmstudio_0.3.37_runtime_1.101.0/home/.lmstudio/models/lmstudio-community/Qwen3-VL-32B-Instruct-GGUF/Qwen3-VL-32B-Instruct-Q6_K.gguf",
+      "model_quantization": "Q6_K",
+      "model_sha256": "4828ebe1ed6398a1cad8bf7410cf6c7ebd3efe7661a330386a6e06bc0ae63856",
+      "projector_file": "/data/home/rtabares/HA/a000-venvs/lmstudio_0.3.37_runtime_1.101.0/home/.lmstudio/models/lmstudio-community/Qwen3-VL-32B-Instruct-GGUF/mmproj-Qwen3-VL-32B-Instruct-F16.gguf",
+      "projector_quantization": "F16",
+      "projector_sha256": "b0784e8bb0fbfb3651af5ad2724fcde3481923f1443eb5ea756e6e011c1a42bd",
+      "system_prompt": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/3.vlm_processing/system_prompt1.txt",
+      "system_prompt_sha256": "d7f7703d705ebae248b58b809a9632aafb91f6c67fa2df4eb5845dbf6dccc0cb",
+      "user_prompt": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/3.vlm_processing/user_prompt1.txt",
+      "user_prompt_sha256": "72b6f12074bd1c89b668b81e13939c9eb19960e0cb1a0fbb4d62ab94d4885d82"
+    },
+    "condition": {
+      "family": "normalization",
+      "label": "Dataset RGB z-score",
+      "name": "zscore_dataset_rgb",
+      "params": {
+        "clip_z": 3.0,
+        "target_range": [
+          0,
+          255
+        ]
+      }
+    },
+    "dataset": {
+      "image_count": 402,
+      "label": "BCData test",
+      "name": "bcdata",
+      "path": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed",
+      "sha256": "28805b343d991a944083ab48bd1183662c06a782ad3f92100b072e36d1f55d26"
+    },
+    "execution": {
+      "base_url": "http://127.0.0.1:1235/v1",
+      "context_length": 16384,
+      "engine": "lmstudio",
+      "gpu_offload": 1.0,
+      "max_attempts": 3,
+      "physical_gpu": "3",
+      "timeout_seconds": 900.0
+    },
+    "request": {
+      "max_tokens": 1024,
+      "model": "qwen3-vl-32b-instruct",
+      "multimodal_order": "system_then_user_text_then_image",
+      "prompt_set": 1,
+      "seed": 64,
+      "stream": false,
+      "temperature": 0,
+      "thinking": false
+    },
+    "schema_version": 1,
+    "software": {
+      "lm_studio": "0.3.37+1",
+      "runtime": "llama.cpp-linux-x86_64-nvidia-cuda-avx2@1.101.0"
+    }
+  },
+  "identity_sha256": "c681ae8add395d1741aad01b14b06280a9c5401581b3a91f0ad89207e304a568",
+  "invocations": [
+    {
+      "command": [
+        "/data/home/rtabares/HA/a000-venvs/venv_a004-Ki67-2-open-closed/bin/python",
+        "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/preprocessing/preprocessing_bcdata.py",
+        "--output",
+        "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/preprocessing/outputs_bcdata",
+        "--base-url",
+        "http://127.0.0.1:1235/v1",
+        "--physical-gpu",
+        "3",
+        "--gpu-offload",
+        "1.0",
+        "--context-length",
+        "16384",
+        "--seed",
+        "64"
+      ],
+      "server_observation": {
+        "selected_model": {
+          "id": "qwen3-vl-32b-instruct",
+          "object": "model",
+          "owned_by": "organization_owner"
+        },
+        "visible_model_ids": [
+          "qwen3-vl-32b-instruct",
+          "qwen3-vl-8b-instruct@q4_k_m",
+          "qwen3-vl-8b-instruct@q6_k",
+          "qwen3-vl-8b-instruct@q8_0",
+          "qwen3-vl-4b-instruct@q4_k_m",
+          "qwen3-vl-4b-instruct@q6_k",
+          "qwen3-vl-4b-instruct@q8_0",
+          "llava-llama3-8b",
+          "qwen2.5vl-32b",
+          "gemma3-27b",
+          "gemma3-12b",
+          "gemma3-4b",
+          "qwen3-vl-8b",
+          "qwen3-vl-4b",
+          "text-embedding-nomic-embed-text-v1.5"
+        ]
+      },
+      "started_at_utc": "2026-08-24T00:42:13.540277+00:00"
+    }
+  ],
+  "last_started_at_utc": "2026-08-24T00:42:13.540277+00:00",
+  "status": "complete"
+}

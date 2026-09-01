@@ -1,0 +1,22 @@
+{
+  "alpha": 0.05,
+  "benchmark_file": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results/qwen3vl_32b/shid/ki67_results.csv",
+  "complete": true,
+  "conditions": [
+    "resize_256",
+    "zscore_dataset_rgb",
+    "clahe_lab",
+    "gray_world",
+    "unsharp_amount_1"
+  ],
+  "dataset": "SHIDC-B-Ki-67 test",
+  "expected_images_per_condition": 700,
+  "holm_comparisons": 5,
+  "metrics_file": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results/preprocessing/shid/metrics_by_condition.csv",
+  "permutations": 100000,
+  "resampling_unit": "patient",
+  "statistical_endpoint": "MAE",
+  "statistics_file": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/5.results/preprocessing/shid/paired_statistics_vs_benchmark.csv",
+  "statistics_seed": 20260701,
+  "updated_at_utc": "2026-08-25T23:45:05.321070+00:00"
+}

@@ -1,0 +1,79 @@
+{
+  "created_utc": "2026-08-24T17:50:36.902897+00:00",
+  "config": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/config/experiment.json",
+  "config_sha256": "388c0e6edc5c8531e70d352d761771fb7a154bd0b485fd645fd7ee1603cfce76",
+  "train_manifest": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/data/train_manifest.json",
+  "train_manifest_sha256": "d5f2696a646dcd2bbe8542ae3cdfa47f4de99c65bca576214734e8f51679f3ce",
+  "validation_manifest": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/data/validation_manifest.json",
+  "validation_manifest_sha256": "1d419c4a5e5ea2c44ef312d2738cc6690aebe8f5eab811ba970f60720b18eba7",
+  "train": {
+    "samples": 2128,
+    "by_dataset": {
+      "bcdata": 803,
+      "shidc_b_ki_67": 1325
+    },
+    "by_stratum": {
+      "high": 1115,
+      "low": 562,
+      "medium": 451
+    },
+    "zero_cell_samples": 47,
+    "positive_cells": 61194,
+    "negative_cells": 120837
+  },
+  "validation": {
+    "samples": 464,
+    "by_dataset": {
+      "bcdata": 133,
+      "shidc_b_ki_67": 331
+    },
+    "by_stratum": {
+      "high": 229,
+      "low": 118,
+      "medium": 117
+    },
+    "zero_cell_samples": 10,
+    "positive_cells": 14671,
+    "negative_cells": 29056
+  },
+  "split_integrity": {
+    "bcdata": {
+      "display_name": "BCData",
+      "observed_counts": {
+        "train": 803,
+        "validation": 133,
+        "test": 402
+      },
+      "expected_counts": {
+        "train": 803,
+        "validation": 133,
+        "test": 402
+      },
+      "overlaps": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    },
+    "shidc_b_ki_67": {
+      "display_name": "SHIDC-B-Ki-67",
+      "observed_counts": {
+        "train": 1325,
+        "validation": 331,
+        "test": 700
+      },
+      "expected_counts": {
+        "train": 1325,
+        "validation": 331,
+        "test": 700
+      },
+      "overlaps": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+      }
+    }
+  },
+  "test_images_used_for_training": 0,
+  "test_images_used_for_validation": 0
+}

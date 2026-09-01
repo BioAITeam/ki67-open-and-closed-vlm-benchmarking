@@ -1,0 +1,4422 @@
+
+===== 0.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 1.jpg =====
+"""
+Positive cells: 18
+Negative cells: 82
+Proliferation Index = (18)/(18+82)
+Proliferation Index = (18)/(100)
+Proliferation Index = 0,180000
+Proliferation Index = 0,180000 * 100
+Proliferation Index: 18.00%
+"""
+
+===== 2.jpg =====
+"""
+Positive cells: 38
+Negative cells: 24
+Proliferation Index = (38)/(38+24)
+Proliferation Index = (38)/(62)
+Proliferation Index = 0,612903
+Proliferation Index = 0,612903 * 100
+Proliferation Index: 61.29%
+"""
+
+===== 3.jpg =====
+"""
+Positive cells: 18
+Negative cells: 22
+Proliferation Index = (18)/(18+22)
+Proliferation Index = (18)/(40)
+Proliferation Index = 0,450000
+Proliferation Index = 0,450000 * 100
+Proliferation Index: 45.00%
+"""
+
+===== 4.jpg =====
+"""
+Positive cells: 58
+Negative cells: 12
+Proliferation Index = (58)/(58+12)
+Proliferation Index = (58)/(70)
+Proliferation Index = 0,828571
+Proliferation Index = 0,828571 * 100
+Proliferation Index: 82.86%
+"""
+
+===== 5.jpg =====
+"""
+Positive cells: 42
+Negative cells: 18
+Proliferation Index = (42)/(42+18)
+Proliferation Index = (42)/(60)
+Proliferation Index = 0,700000
+Proliferation Index = 0,700000 * 100
+Proliferation Index: 70.00%
+"""
+
+===== 6.jpg =====
+"""
+Positive cells: 45
+Negative cells: 35
+Proliferation Index = (45)/(45+35)
+Proliferation Index = (45)/(80)
+Proliferation Index = 0,562500
+Proliferation Index = 0,562500 * 100
+Proliferation Index: 56.25%
+"""
+
+===== 7.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 8.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 9.jpg =====
+"""
+Positive cells: 25
+Negative cells: 48
+Proliferation Index = (25)/(25+48)
+Proliferation Index = (25)/(73)
+Proliferation Index = 0,342466
+Proliferation Index = 0,342466 * 100
+Proliferation Index: 34.25%
+"""
+
+===== 10.jpg =====
+"""
+Positive cells: 25
+Negative cells: 35
+Proliferation Index = (25)/(25+35)
+Proliferation Index = (25)/(60)
+Proliferation Index = 0,416667
+Proliferation Index = 0,416667 * 100
+Proliferation Index: 41.67%
+"""
+
+===== 11.jpg =====
+"""
+Positive cells: 28
+Negative cells: 35
+Proliferation Index = (28)/(28+35)
+Proliferation Index = (28)/(63)
+Proliferation Index = 0,444444
+Proliferation Index = 0,444444 * 100
+Proliferation Index: 44.44%
+"""
+
+===== 12.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 13.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 14.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 15.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 16.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 17.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 18.jpg =====
+"""
+Positive cells: 38
+Negative cells: 12
+Proliferation Index = (38)/(38+12)
+Proliferation Index = (38)/(50)
+Proliferation Index = 0,760000
+Proliferation Index = 0,760000 * 100
+Proliferation Index: 76.00%
+"""
+
+===== 19.jpg =====
+"""
+Positive cells: 32
+Negative cells: 18
+Proliferation Index = (32)/(32+18)
+Proliferation Index = (32)/(50)
+Proliferation Index = 0,640000
+Proliferation Index = 0,640000 * 100
+Proliferation Index: 64.00%
+"""
+
+===== 20.jpg =====
+"""
+Positive cells: 42
+Negative cells: 38
+Proliferation Index = (42)/(42+38)
+Proliferation Index = (42)/(80)
+Proliferation Index = 0,525000
+Proliferation Index = 0,525000 * 100
+Proliferation Index: 52.50%
+"""
+
+===== 21.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 22.jpg =====
+"""
+Positive cells: 42
+Negative cells: 38
+Proliferation Index = (42)/(42+38)
+Proliferation Index = (42)/(80)
+Proliferation Index = 0,525000
+Proliferation Index = 0,525000 * 100
+Proliferation Index: 52.50%
+"""
+
+===== 23.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 24.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 25.jpg =====
+"""
+Positive cells: 28
+Negative cells: 35
+Proliferation Index = (28)/(28+35)
+Proliferation Index = (28)/(63)
+Proliferation Index = 0,444444
+Proliferation Index = 0,444444 * 100
+Proliferation Index: 44.44%
+"""
+
+===== 26.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 27.jpg =====
+"""
+Positive cells: 25
+Negative cells: 48
+Proliferation Index = (25)/(25+48)
+Proliferation Index = (25)/(73)
+Proliferation Index = 0,342466
+Proliferation Index = 0,342466 * 100
+Proliferation Index: 34.25%
+"""
+
+===== 28.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 29.jpg =====
+"""
+Positive cells: 8
+Negative cells: 125
+Proliferation Index = (8)/(8+125)
+Proliferation Index = (8)/(133)
+Proliferation Index = 0,060150
+Proliferation Index = 0,060150 * 100
+Proliferation Index: 6.02%
+"""
+
+===== 30.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 31.jpg =====
+"""
+Positive cells: 82
+Negative cells: 54
+Proliferation Index = (82)/(82+54)
+Proliferation Index = (82)/(136)
+Proliferation Index = 0,602941
+Proliferation Index = 0,602941 * 100
+Proliferation Index: 60.29%
+"""
+
+===== 32.jpg =====
+"""
+Positive cells: 82
+Negative cells: 54
+Proliferation Index = (82)/(82+54)
+Proliferation Index = (82)/(136)
+Proliferation Index = 0,602941
+Proliferation Index = 0,602941 * 100
+Proliferation Index: 60.29%
+"""
+
+===== 33.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 34.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 35.jpg =====
+"""
+Positive cells: 32
+Negative cells: 85
+Proliferation Index = (32)/(32+85)
+Proliferation Index = (32)/(117)
+Proliferation Index = 0,273496
+Proliferation Index = 0,273496 * 100
+Proliferation Index: 27.35%
+"""
+
+===== 36.jpg =====
+"""
+Positive cells: 42
+Negative cells: 158
+Proliferation Index = (42)/(42+158)
+Proliferation Index = (42)/(200)
+Proliferation Index = 0,210000
+Proliferation Index = 0,210000 * 100
+Proliferation Index: 21.00%
+"""
+
+===== 37.jpg =====
+"""
+Positive cells: 42
+Negative cells: 158
+Proliferation Index = (42)/(42+158)
+Proliferation Index = (42)/(200)
+Proliferation Index = 0,210000
+Proliferation Index = 0,210000 * 100
+Proliferation Index: 21.00%
+"""
+
+===== 38.jpg =====
+"""
+Positive cells: 32
+Negative cells: 85
+Proliferation Index = (32)/(32+85)
+Proliferation Index = (32)/(117)
+Proliferation Index = 0,273496
+Proliferation Index = 0,273496 * 100
+Proliferation Index: 27.35%
+"""
+
+===== 39.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 40.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 41.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 42.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 43.jpg =====
+"""
+Positive cells: 32
+Negative cells: 148
+Proliferation Index = (32)/(32+148)
+Proliferation Index = (32)/(180)
+Proliferation Index = 0,177778
+Proliferation Index = 0,177778 * 100
+Proliferation Index: 17.78%
+"""
+
+===== 44.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 45.jpg =====
+"""
+Positive cells: 32
+Negative cells: 88
+Proliferation Index = (32)/(32+88)
+Proliferation Index = (32)/(120)
+Proliferation Index = 0,266667
+Proliferation Index = 0,266667 * 100
+Proliferation Index: 26.67%
+"""
+
+===== 46.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 47.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 48.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 49.jpg =====
+"""
+Positive cells: 48
+Negative cells: 52
+Proliferation Index = (48)/(48+52)
+Proliferation Index = (48)/(100)
+Proliferation Index = 0,480000
+Proliferation Index = 0,480000 * 100
+Proliferation Index: 48.00%
+"""
+
+===== 50.jpg =====
+"""
+Positive cells: 82
+Negative cells: 45
+Proliferation Index = (82)/(82+45)
+Proliferation Index = (82)/(127)
+Proliferation Index = 0,645670
+Proliferation Index = 0,645670 * 100
+Proliferation Index: 64.57%
+"""
+
+===== 51.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 52.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 53.jpg =====
+"""
+Positive cells: 128
+Negative cells: 32
+Proliferation Index = (128)/(128+32)
+Proliferation Index = (128)/(160)
+Proliferation Index = 0,800000
+Proliferation Index = 0,800000 * 100
+Proliferation Index: 80.00%
+"""
+
+===== 54.jpg =====
+"""
+Positive cells: 128
+Negative cells: 45
+Proliferation Index = (128)/(128+45)
+Proliferation Index = (128)/(173)
+Proliferation Index = 0,739884
+Proliferation Index = 0,739884 * 100
+Proliferation Index: 73.99%
+"""
+
+===== 55.jpg =====
+"""
+Positive cells: 28
+Negative cells: 35
+Proliferation Index = (28)/(28+35)
+Proliferation Index = (28)/(63)
+Proliferation Index = 0,444444
+Proliferation Index = 0,444444 * 100
+Proliferation Index: 44.44%
+"""
+
+===== 56.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 57.jpg =====
+"""
+Positive cells: 58
+Negative cells: 24
+Proliferation Index = (58)/(58+24)
+Proliferation Index = (58)/(82)
+Proliferation Index = 0,707317
+Proliferation Index = 0,707317 * 100
+Proliferation Index: 70.73%
+"""
+
+===== 58.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 59.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 60.jpg =====
+"""
+Positive cells: 82
+Negative cells: 18
+Proliferation Index = (82)/(82+18)
+Proliferation Index = (82)/(100)
+Proliferation Index = 0,820000
+Proliferation Index = 0,820000 * 100
+Proliferation Index: 82.00%
+"""
+
+===== 61.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 62.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 63.jpg =====
+"""
+Positive cells: 123
+Negative cells: 45
+Proliferation Index = (123)/(123+45)
+Proliferation Index = (123)/(168)
+Proliferation Index = 0,732143
+Proliferation Index = 0,732143 * 100
+Proliferation Index: 73.21%
+"""
+
+===== 64.jpg =====
+"""
+Positive cells: 58
+Negative cells: 124
+Proliferation Index = (58)/(58+124)
+Proliferation Index = (58)/(182)
+Proliferation Index = 0,318681
+Proliferation Index = 0,318681 * 100
+Proliferation Index: 31.87%
+"""
+
+===== 65.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 66.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 67.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 68.jpg =====
+"""
+Positive cells: 28
+Negative cells: 35
+Proliferation Index = (28)/(28+35)
+Proliferation Index = (28)/(63)
+Proliferation Index = 0,444444
+Proliferation Index = 0,444444 * 100
+Proliferation Index: 44.44%
+"""
+
+===== 69.jpg =====
+"""
+Positive cells: 25
+Negative cells: 135
+Proliferation Index = (25)/(25+135)
+Proliferation Index = (25)/(160)
+Proliferation Index = 0,156250
+Proliferation Index = 0,156250 * 100
+Proliferation Index: 15.63%
+"""
+
+===== 70.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 71.jpg =====
+"""
+Positive cells: 25
+Negative cells: 15
+Proliferation Index = (25)/(25+15)
+Proliferation Index = (25)/(40)
+Proliferation Index = 0,625000
+Proliferation Index = 0,625000 * 100
+Proliferation Index: 62.50%
+"""
+
+===== 72.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 73.jpg =====
+"""
+Positive cells: 25
+Negative cells: 15
+Proliferation Index = (25)/(25+15)
+Proliferation Index = (25)/(40)
+Proliferation Index = 0,625000
+Proliferation Index = 0,625000 * 100
+Proliferation Index: 62.50%
+"""
+
+===== 74.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 75.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 76.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 77.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 78.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 79.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 80.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 81.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 82.jpg =====
+"""
+Positive cells: 32
+Negative cells: 68
+Proliferation Index = (32)/(32+68)
+Proliferation Index = (32)/(100)
+Proliferation Index = 0,320000
+Proliferation Index = 0,320000 * 100
+Proliferation Index: 32.00%
+"""
+
+===== 83.jpg =====
+"""
+Positive cells: 32
+Negative cells: 85
+Proliferation Index = (32)/(32+85)
+Proliferation Index = (32)/(117)
+Proliferation Index = 0,273496
+Proliferation Index = 0,273496 * 100
+Proliferation Index: 27.35%
+"""
+
+===== 84.jpg =====
+"""
+Positive cells: 28
+Negative cells: 59
+Proliferation Index = (28)/(28+59)
+Proliferation Index = (28)/(87)
+Proliferation Index = 0,321839
+Proliferation Index = 0,321839 * 100
+Proliferation Index: 32.18%
+"""
+
+===== 85.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 86.jpg =====
+"""
+Positive cells: 32
+Negative cells: 85
+Proliferation Index = (32)/(32+85)
+Proliferation Index = (32)/(117)
+Proliferation Index = 0,273496
+Proliferation Index = 0,273496 * 100
+Proliferation Index: 27.35%
+"""
+
+===== 87.jpg =====
+"""
+Positive cells: 18
+Negative cells: 25
+Proliferation Index = (18)/(18+25)
+Proliferation Index = (18)/(43)
+Proliferation Index = 0,418605
+Proliferation Index = 0,418605 * 100
+Proliferation Index: 41.86%
+"""
+
+===== 88.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 89.jpg =====
+"""
+Positive cells: 85
+Negative cells: 35
+Proliferation Index = (85)/(85+35)
+Proliferation Index = (85)/(120)
+Proliferation Index = 0,708333
+Proliferation Index = 0,708333 * 100
+Proliferation Index: 70.83%
+"""
+
+===== 90.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 91.jpg =====
+"""
+Positive cells: 28
+Negative cells: 35
+Proliferation Index = (28)/(28+35)
+Proliferation Index = (28)/(63)
+Proliferation Index = 0,444444
+Proliferation Index = 0,444444 * 100
+Proliferation Index: 44.44%
+"""
+
+===== 92.jpg =====
+"""
+Positive cells: 42
+Negative cells: 38
+Proliferation Index = (42)/(42+38)
+Proliferation Index = (42)/(80)
+Proliferation Index = 0,525000
+Proliferation Index = 0,525000 * 100
+Proliferation Index: 52.50%
+"""
+
+===== 93.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 94.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 95.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 96.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 97.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 98.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 99.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 100.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 101.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 102.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 103.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 104.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 105.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 106.jpg =====
+"""
+Positive cells: 25
+Negative cells: 15
+Proliferation Index = (25)/(25+15)
+Proliferation Index = (25)/(40)
+Proliferation Index = 0,625000
+Proliferation Index = 0,625000 * 100
+Proliferation Index: 62.50%
+"""
+
+===== 107.jpg =====
+"""
+Positive cells: 45
+Negative cells: 12
+Proliferation Index = (45)/(45+12)
+Proliferation Index = (45)/(57)
+Proliferation Index = 0,789474
+Proliferation Index = 0,789474 * 100
+Proliferation Index: 78.95%
+"""
+
+===== 108.jpg =====
+"""
+Positive cells: 48
+Negative cells: 12
+Proliferation Index = (48)/(48+12)
+Proliferation Index = (48)/(60)
+Proliferation Index = 0,800000
+Proliferation Index = 0,800000 * 100
+Proliferation Index: 80.00%
+"""
+
+===== 109.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 110.jpg =====
+"""
+Positive cells: 42
+Negative cells: 18
+Proliferation Index = (42)/(42+18)
+Proliferation Index = (42)/(60)
+Proliferation Index = 0,700000
+Proliferation Index = 0,700000 * 100
+Proliferation Index: 70.00%
+"""
+
+===== 111.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 112.jpg =====
+"""
+Positive cells: 45
+Negative cells: 35
+Proliferation Index = (45)/(45+35)
+Proliferation Index = (45)/(80)
+Proliferation Index = 0,562500
+Proliferation Index = 0,562500 * 100
+Proliferation Index: 56.25%
+"""
+
+===== 113.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 114.jpg =====
+"""
+Positive cells: 28
+Negative cells: 45
+Proliferation Index = (28)/(28+45)
+Proliferation Index = (28)/(73)
+Proliferation Index = 0,383561
+Proliferation Index = 0,383561 * 100
+Proliferation Index: 38.36%
+"""
+
+===== 115.jpg =====
+"""
+Positive cells: 38
+Negative cells: 42
+Proliferation Index = (38)/(38+42)
+Proliferation Index = (38)/(80)
+Proliferation Index = 0,475000
+Proliferation Index = 0,475000 * 100
+Proliferation Index: 47.50%
+"""
+
+===== 116.jpg =====
+"""
+Positive cells: 28
+Negative cells: 45
+Proliferation Index = (28)/(28+45)
+Proliferation Index = (28)/(73)
+Proliferation Index = 0,383561
+Proliferation Index = 0,383561 * 100
+Proliferation Index: 38.36%
+"""
+
+===== 117.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 118.jpg =====
+"""
+Positive cells: 25
+Negative cells: 75
+Proliferation Index = (25)/(25+75)
+Proliferation Index = (25)/(100)
+Proliferation Index = 0,250000
+Proliferation Index = 0,250000 * 100
+Proliferation Index: 25.00%
+"""
+
+===== 119.jpg =====
+"""
+Positive cells: 32
+Negative cells: 68
+Proliferation Index = (32)/(32+68)
+Proliferation Index = (32)/(100)
+Proliferation Index = 0,320000
+Proliferation Index = 0,320000 * 100
+Proliferation Index: 32.00%
+"""
+
+===== 120.jpg =====
+"""
+Positive cells: 32
+Negative cells: 85
+Proliferation Index = (32)/(32+85)
+Proliferation Index = (32)/(117)
+Proliferation Index = 0,273496
+Proliferation Index = 0,273496 * 100
+Proliferation Index: 27.35%
+"""
+
+===== 121.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 122.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 123.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 124.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 125.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 126.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 127.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 128.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 129.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 130.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 131.jpg =====
+"""
+Positive cells: 28
+Negative cells: 15
+Proliferation Index = (28)/(28+15)
+Proliferation Index = (28)/(43)
+Proliferation Index = 0,651163
+Proliferation Index = 0,651163 * 100
+Proliferation Index: 65.12%
+"""
+
+===== 132.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 133.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 134.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 135.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 136.jpg =====
+"""
+Positive cells: 32
+Negative cells: 48
+Proliferation Index = (32)/(32+48)
+Proliferation Index = (32)/(80)
+Proliferation Index = 0,400000
+Proliferation Index = 0,400000 * 100
+Proliferation Index: 40.00%
+"""
+
+===== 137.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 138.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 139.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 140.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 141.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 142.jpg =====
+"""
+Positive cells: 82
+Negative cells: 45
+Proliferation Index = (82)/(82+45)
+Proliferation Index = (82)/(127)
+Proliferation Index = 0,645670
+Proliferation Index = 0,645670 * 100
+Proliferation Index: 64.57%
+"""
+
+===== 143.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 144.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 145.jpg =====
+"""
+Positive cells: 58
+Negative cells: 124
+Proliferation Index = (58)/(58+124)
+Proliferation Index = (58)/(182)
+Proliferation Index = 0,318681
+Proliferation Index = 0,318681 * 100
+Proliferation Index: 31.87%
+"""
+
+===== 146.jpg =====
+"""
+Positive cells: 85
+Negative cells: 115
+Proliferation Index = (85)/(85+115)
+Proliferation Index = (85)/(200)
+Proliferation Index = 0,425000
+Proliferation Index = 0,425000 * 100
+Proliferation Index: 42.50%
+"""
+
+===== 147.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 148.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 149.jpg =====
+"""
+Positive cells: 58
+Negative cells: 123
+Proliferation Index = (58)/(58+123)
+Proliferation Index = (58)/(181)
+Proliferation Index = 0,319889
+Proliferation Index = 0,319889 * 100
+Proliferation Index: 31.99%
+"""
+
+===== 150.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 151.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 152.jpg =====
+"""
+Positive cells: 32
+Negative cells: 148
+Proliferation Index = (32)/(32+148)
+Proliferation Index = (32)/(180)
+Proliferation Index = 0,177778
+Proliferation Index = 0,177778 * 100
+Proliferation Index: 17.78%
+"""
+
+===== 153.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 154.jpg =====
+"""
+Positive cells: 32
+Negative cells: 68
+Proliferation Index = (32)/(32+68)
+Proliferation Index = (32)/(100)
+Proliferation Index = 0,320000
+Proliferation Index = 0,320000 * 100
+Proliferation Index: 32.00%
+"""
+
+===== 155.jpg =====
+"""
+Positive cells: 25
+Negative cells: 48
+Proliferation Index = (25)/(25+48)
+Proliferation Index = (25)/(73)
+Proliferation Index = 0,342466
+Proliferation Index = 0,342466 * 100
+Proliferation Index: 34.25%
+"""
+
+===== 156.jpg =====
+"""
+Positive cells: 18
+Negative cells: 32
+Proliferation Index = (18)/(18+32)
+Proliferation Index = (18)/(50)
+Proliferation Index = 0,360000
+Proliferation Index = 0,360000 * 100
+Proliferation Index: 36.00%
+"""
+
+===== 157.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 158.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 159.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 160.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 161.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 162.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 163.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 164.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 165.jpg =====
+"""
+Positive cells: 4
+Negative cells: 15
+Proliferation Index = (4)/(4+15)
+Proliferation Index = (4)/(19)
+Proliferation Index = 0,210526
+Proliferation Index = 0,210526 * 100
+Proliferation Index: 21.05%
+"""
+
+===== 166.jpg =====
+"""
+Positive cells: 8
+Negative cells: 25
+Proliferation Index = (8)/(8+25)
+Proliferation Index = (8)/(33)
+Proliferation Index = 0,242424
+Proliferation Index = 0,242424 * 100
+Proliferation Index: 24.24%
+"""
+
+===== 167.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 168.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 169.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 170.jpg =====
+"""
+Positive cells: 42
+Negative cells: 158
+Proliferation Index = (42)/(42+158)
+Proliferation Index = (42)/(200)
+Proliferation Index = 0,210000
+Proliferation Index = 0,210000 * 100
+Proliferation Index: 21.00%
+"""
+
+===== 171.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 172.jpg =====
+"""
+Positive cells: 32
+Negative cells: 148
+Proliferation Index = (32)/(32+148)
+Proliferation Index = (32)/(180)
+Proliferation Index = 0,177778
+Proliferation Index = 0,177778 * 100
+Proliferation Index: 17.78%
+"""
+
+===== 173.jpg =====
+"""
+Positive cells: 45
+Negative cells: 123
+Proliferation Index = (45)/(45+123)
+Proliferation Index = (45)/(168)
+Proliferation Index = 0,267857
+Proliferation Index = 0,267857 * 100
+Proliferation Index: 26.79%
+"""
+
+===== 174.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 175.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 176.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 177.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 178.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 179.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 180.jpg =====
+"""
+Positive cells: 32
+Negative cells: 68
+Proliferation Index = (32)/(32+68)
+Proliferation Index = (32)/(100)
+Proliferation Index = 0,320000
+Proliferation Index = 0,320000 * 100
+Proliferation Index: 32.00%
+"""
+
+===== 181.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 182.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 183.jpg =====
+"""
+Positive cells: 25
+Negative cells: 135
+Proliferation Index = (25)/(25+135)
+Proliferation Index = (25)/(160)
+Proliferation Index = 0,156250
+Proliferation Index = 0,156250 * 100
+Proliferation Index: 15.63%
+"""
+
+===== 184.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 185.jpg =====
+"""
+Positive cells: 28
+Negative cells: 145
+Proliferation Index = (28)/(28+145)
+Proliferation Index = (28)/(173)
+Proliferation Index = 0,161850
+Proliferation Index = 0,161850 * 100
+Proliferation Index: 16.19%
+"""
+
+===== 186.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 187.jpg =====
+"""
+Positive cells: 28
+Negative cells: 95
+Proliferation Index = (28)/(28+95)
+Proliferation Index = (28)/(123)
+Proliferation Index = 0,227642
+Proliferation Index = 0,227642 * 100
+Proliferation Index: 22.76%
+"""
+
+===== 188.jpg =====
+"""
+Positive cells: 42
+Negative cells: 85
+Proliferation Index = (42)/(42+85)
+Proliferation Index = (42)/(127)
+Proliferation Index = 0,330709
+Proliferation Index = 0,330709 * 100
+Proliferation Index: 33.07%
+"""
+
+===== 189.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 190.jpg =====
+"""
+Positive cells: 25
+Negative cells: 75
+Proliferation Index = (25)/(25+75)
+Proliferation Index = (25)/(100)
+Proliferation Index = 0,250000
+Proliferation Index = 0,250000 * 100
+Proliferation Index: 25.00%
+"""
+
+===== 191.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 192.jpg =====
+"""
+Positive cells: 32
+Negative cells: 48
+Proliferation Index = (32)/(32+48)
+Proliferation Index = (32)/(80)
+Proliferation Index = 0,400000
+Proliferation Index = 0,400000 * 100
+Proliferation Index: 40.00%
+"""
+
+===== 193.jpg =====
+"""
+Positive cells: 25
+Negative cells: 75
+Proliferation Index = (25)/(25+75)
+Proliferation Index = (25)/(100)
+Proliferation Index = 0,250000
+Proliferation Index = 0,250000 * 100
+Proliferation Index: 25.00%
+"""
+
+===== 194.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 195.jpg =====
+"""
+Positive cells: 58
+Negative cells: 123
+Proliferation Index = (58)/(58+123)
+Proliferation Index = (58)/(181)
+Proliferation Index = 0,319889
+Proliferation Index = 0,319889 * 100
+Proliferation Index: 31.99%
+"""
+
+===== 196.jpg =====
+"""
+Positive cells: 42
+Negative cells: 138
+Proliferation Index = (42)/(42+138)
+Proliferation Index = (42)/(180)
+Proliferation Index = 0,233333
+Proliferation Index = 0,233333 * 100
+Proliferation Index: 23.33%
+"""
+
+===== 197.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 198.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 199.jpg =====
+"""
+Positive cells: 42
+Negative cells: 85
+Proliferation Index = (42)/(42+85)
+Proliferation Index = (42)/(127)
+Proliferation Index = 0,330709
+Proliferation Index = 0,330709 * 100
+Proliferation Index: 33.07%
+"""
+
+===== 200.jpg =====
+"""
+Positive cells: 28
+Negative cells: 91
+Proliferation Index = (28)/(28+91)
+Proliferation Index = (28)/(119)
+Proliferation Index = 0,235294
+Proliferation Index = 0,235294 * 100
+Proliferation Index: 23.53%
+"""
+
+===== 201.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 202.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 203.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 204.jpg =====
+"""
+Positive cells: 123
+Negative cells: 45
+Proliferation Index = (123)/(123+45)
+Proliferation Index = (123)/(168)
+Proliferation Index = 0,732143
+Proliferation Index = 0,732143 * 100
+Proliferation Index: 73.21%
+"""
+
+===== 205.jpg =====
+"""
+Positive cells: 123
+Negative cells: 45
+Proliferation Index = (123)/(123+45)
+Proliferation Index = (123)/(168)
+Proliferation Index = 0,732143
+Proliferation Index = 0,732143 * 100
+Proliferation Index: 73.21%
+"""
+
+===== 206.jpg =====
+"""
+Positive cells: 32
+Negative cells: 148
+Proliferation Index = (32)/(32+148)
+Proliferation Index = (32)/(180)
+Proliferation Index = 0,177778
+Proliferation Index = 0,177778 * 100
+Proliferation Index: 17.78%
+"""
+
+===== 207.jpg =====
+"""
+Positive cells: 45
+Negative cells: 55
+Proliferation Index = (45)/(45+55)
+Proliferation Index = (45)/(100)
+Proliferation Index = 0,450000
+Proliferation Index = 0,450000 * 100
+Proliferation Index: 45.00%
+"""
+
+===== 208.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 209.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 210.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 211.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 212.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 213.jpg =====
+"""
+Positive cells: 82
+Negative cells: 45
+Proliferation Index = (82)/(82+45)
+Proliferation Index = (82)/(127)
+Proliferation Index = 0,645670
+Proliferation Index = 0,645670 * 100
+Proliferation Index: 64.57%
+"""
+
+===== 214.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 215.jpg =====
+"""
+Positive cells: 28
+Negative cells: 95
+Proliferation Index = (28)/(28+95)
+Proliferation Index = (28)/(123)
+Proliferation Index = 0,227642
+Proliferation Index = 0,227642 * 100
+Proliferation Index: 22.76%
+"""
+
+===== 216.jpg =====
+"""
+Positive cells: 32
+Negative cells: 148
+Proliferation Index = (32)/(32+148)
+Proliferation Index = (32)/(180)
+Proliferation Index = 0,177778
+Proliferation Index = 0,177778 * 100
+Proliferation Index: 17.78%
+"""
+
+===== 217.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 218.jpg =====
+"""
+Positive cells: 23
+Negative cells: 58
+Proliferation Index = (23)/(23+58)
+Proliferation Index = (23)/(81)
+Proliferation Index = 0,283951
+Proliferation Index = 0,283951 * 100
+Proliferation Index: 28.40%
+"""
+
+===== 219.jpg =====
+"""
+Positive cells: 28
+Negative cells: 15
+Proliferation Index = (28)/(28+15)
+Proliferation Index = (28)/(43)
+Proliferation Index = 0,651163
+Proliferation Index = 0,651163 * 100
+Proliferation Index: 65.12%
+"""
+
+===== 220.jpg =====
+"""
+Positive cells: 25
+Negative cells: 15
+Proliferation Index = (25)/(25+15)
+Proliferation Index = (25)/(40)
+Proliferation Index = 0,625000
+Proliferation Index = 0,625000 * 100
+Proliferation Index: 62.50%
+"""
+
+===== 221.jpg =====
+"""
+Positive cells: 28
+Negative cells: 15
+Proliferation Index = (28)/(28+15)
+Proliferation Index = (28)/(43)
+Proliferation Index = 0,651163
+Proliferation Index = 0,651163 * 100
+Proliferation Index: 65.12%
+"""
+
+===== 222.jpg =====
+"""
+Positive cells: 14
+Negative cells: 25
+Proliferation Index = (14)/(14+25)
+Proliferation Index = (14)/(39)
+Proliferation Index = 0,358974
+Proliferation Index = 0,358974 * 100
+Proliferation Index: 35.90%
+"""
+
+===== 223.jpg =====
+"""
+Positive cells: 128
+Negative cells: 32
+Proliferation Index = (128)/(128+32)
+Proliferation Index = (128)/(160)
+Proliferation Index = 0,800000
+Proliferation Index = 0,800000 * 100
+Proliferation Index: 80.00%
+"""
+
+===== 224.jpg =====
+"""
+Positive cells: 128
+Negative cells: 32
+Proliferation Index = (128)/(128+32)
+Proliferation Index = (128)/(160)
+Proliferation Index = 0,800000
+Proliferation Index = 0,800000 * 100
+Proliferation Index: 80.00%
+"""
+
+===== 225.jpg =====
+"""
+Positive cells: 128
+Negative cells: 32
+Proliferation Index = (128)/(128+32)
+Proliferation Index = (128)/(160)
+Proliferation Index = 0,800000
+Proliferation Index = 0,800000 * 100
+Proliferation Index: 80.00%
+"""
+
+===== 226.jpg =====
+"""
+Positive cells: 128
+Negative cells: 32
+Proliferation Index = (128)/(128+32)
+Proliferation Index = (128)/(160)
+Proliferation Index = 0,800000
+Proliferation Index = 0,800000 * 100
+Proliferation Index: 80.00%
+"""
+
+===== 227.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 228.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 229.jpg =====
+"""
+Positive cells: 58
+Negative cells: 142
+Proliferation Index = (58)/(58+142)
+Proliferation Index = (58)/(200)
+Proliferation Index = 0,290000
+Proliferation Index = 0,290000 * 100
+Proliferation Index: 29.00%
+"""
+
+===== 230.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 231.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 232.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 233.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 234.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 235.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 236.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 237.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 238.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 239.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 240.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 241.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 242.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 243.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 244.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 245.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 246.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 247.jpg =====
+"""
+Positive cells: 45
+Negative cells: 55
+Proliferation Index = (45)/(45+55)
+Proliferation Index = (45)/(100)
+Proliferation Index = 0,450000
+Proliferation Index = 0,450000 * 100
+Proliferation Index: 45.00%
+"""
+
+===== 248.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 249.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 250.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 251.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 252.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 253.jpg =====
+"""
+Positive cells: 123
+Negative cells: 87
+Proliferation Index = (123)/(123+87)
+Proliferation Index = (123)/(210)
+Proliferation Index = 0,585714
+Proliferation Index = 0,585714 * 100
+Proliferation Index: 58.57%
+"""
+
+===== 254.jpg =====
+"""
+Positive cells: 123
+Negative cells: 87
+Proliferation Index = (123)/(123+87)
+Proliferation Index = (123)/(210)
+Proliferation Index = 0,585714
+Proliferation Index = 0,585714 * 100
+Proliferation Index: 58.57%
+"""
+
+===== 255.jpg =====
+"""
+Positive cells: 48
+Negative cells: 52
+Proliferation Index = (48)/(48+52)
+Proliferation Index = (48)/(100)
+Proliferation Index = 0,480000
+Proliferation Index = 0,480000 * 100
+Proliferation Index: 48.00%
+"""
+
+===== 256.jpg =====
+"""
+Positive cells: 82
+Negative cells: 118
+Proliferation Index = (82)/(82+118)
+Proliferation Index = (82)/(200)
+Proliferation Index = 0,410000
+Proliferation Index = 0,410000 * 100
+Proliferation Index: 41.00%
+"""
+
+===== 257.jpg =====
+"""
+Positive cells: 82
+Negative cells: 45
+Proliferation Index = (82)/(82+45)
+Proliferation Index = (82)/(127)
+Proliferation Index = 0,645670
+Proliferation Index = 0,645670 * 100
+Proliferation Index: 64.57%
+"""
+
+===== 258.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 259.jpg =====
+"""
+Positive cells: 32
+Negative cells: 48
+Proliferation Index = (32)/(32+48)
+Proliferation Index = (32)/(80)
+Proliferation Index = 0,400000
+Proliferation Index = 0,400000 * 100
+Proliferation Index: 40.00%
+"""
+
+===== 260.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 261.jpg =====
+"""
+Positive cells: 123
+Negative cells: 77
+Proliferation Index = (123)/(123+77)
+Proliferation Index = (123)/(200)
+Proliferation Index = 0,615000
+Proliferation Index = 0,615000 * 100
+Proliferation Index: 61.50%
+"""
+
+===== 262.jpg =====
+"""
+Positive cells: 18
+Negative cells: 82
+Proliferation Index = (18)/(18+82)
+Proliferation Index = (18)/(100)
+Proliferation Index = 0,180000
+Proliferation Index = 0,180000 * 100
+Proliferation Index: 18.00%
+"""
+
+===== 263.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 264.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 265.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 266.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 267.jpg =====
+"""
+Positive cells: 14
+Negative cells: 85
+Proliferation Index = (14)/(14+85)
+Proliferation Index = (14)/(99)
+Proliferation Index = 0,141414
+Proliferation Index = 0,141414 * 100
+Proliferation Index: 14.14%
+"""
+
+===== 268.jpg =====
+"""
+Positive cells: 14
+Negative cells: 85
+Proliferation Index = (14)/(14+85)
+Proliferation Index = (14)/(99)
+Proliferation Index = 0,141414
+Proliferation Index = 0,141414 * 100
+Proliferation Index: 14.14%
+"""
+
+===== 269.jpg =====
+"""
+Positive cells: 23
+Negative cells: 58
+Proliferation Index = (23)/(23+58)
+Proliferation Index = (23)/(81)
+Proliferation Index = 0,283951
+Proliferation Index = 0,283951 * 100
+Proliferation Index: 28.40%
+"""
+
+===== 270.jpg =====
+"""
+Positive cells: 14
+Negative cells: 38
+Proliferation Index = (14)/(14+38)
+Proliferation Index = (14)/(52)
+Proliferation Index = 0,269231
+Proliferation Index = 0,269231 * 100
+Proliferation Index: 26.92%
+"""
+
+===== 271.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 272.jpg =====
+"""
+Positive cells: 23
+Negative cells: 58
+Proliferation Index = (23)/(23+58)
+Proliferation Index = (23)/(81)
+Proliferation Index = 0,283951
+Proliferation Index = 0,283951 * 100
+Proliferation Index: 28.40%
+"""
+
+===== 273.jpg =====
+"""
+Positive cells: 24
+Negative cells: 85
+Proliferation Index = (24)/(24+85)
+Proliferation Index = (24)/(109)
+Proliferation Index = 0,220183
+Proliferation Index = 0,220183 * 100
+Proliferation Index: 22.02%
+"""
+
+===== 274.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 275.jpg =====
+"""
+Positive cells: 32
+Negative cells: 85
+Proliferation Index = (32)/(32+85)
+Proliferation Index = (32)/(117)
+Proliferation Index = 0,273496
+Proliferation Index = 0,273496 * 100
+Proliferation Index: 27.35%
+"""
+
+===== 276.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 277.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 278.jpg =====
+"""
+Positive cells: 8
+Negative cells: 52
+Proliferation Index = (8)/(8+52)
+Proliferation Index = (8)/(60)
+Proliferation Index = 0,133333
+Proliferation Index = 0,133333 * 100
+Proliferation Index: 13.33%
+"""
+
+===== 279.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 280.jpg =====
+"""
+Positive cells: 14
+Negative cells: 85
+Proliferation Index = (14)/(14+85)
+Proliferation Index = (14)/(99)
+Proliferation Index = 0,141414
+Proliferation Index = 0,141414 * 100
+Proliferation Index: 14.14%
+"""
+
+===== 281.jpg =====
+"""
+Positive cells: 23
+Negative cells: 85
+Proliferation Index = (23)/(23+85)
+Proliferation Index = (23)/(108)
+Proliferation Index = 0,213000
+Proliferation Index = 0,213000 * 100
+Proliferation Index: 21.30%
+"""
+
+===== 282.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 283.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 284.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 285.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 286.jpg =====
+"""
+Positive cells: 24
+Negative cells: 85
+Proliferation Index = (24)/(24+85)
+Proliferation Index = (24)/(109)
+Proliferation Index = 0,220183
+Proliferation Index = 0,220183 * 100
+Proliferation Index: 22.02%
+"""
+
+===== 287.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 288.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 289.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 290.jpg =====
+"""
+Positive cells: 28
+Negative cells: 95
+Proliferation Index = (28)/(28+95)
+Proliferation Index = (28)/(123)
+Proliferation Index = 0,227642
+Proliferation Index = 0,227642 * 100
+Proliferation Index: 22.76%
+"""
+
+===== 291.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 292.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 293.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 294.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 295.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 296.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 297.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 298.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 299.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 300.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 301.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 302.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 303.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 304.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 305.jpg =====
+"""
+Positive cells: 123
+Negative cells: 87
+Proliferation Index = (123)/(123+87)
+Proliferation Index = (123)/(210)
+Proliferation Index = 0,585714
+Proliferation Index = 0,585714 * 100
+Proliferation Index: 58.57%
+"""
+
+===== 306.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 307.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 308.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 309.jpg =====
+"""
+Positive cells: 23
+Negative cells: 145
+Proliferation Index = (23)/(23+145)
+Proliferation Index = (23)/(168)
+Proliferation Index = 0,136905
+Proliferation Index = 0,136905 * 100
+Proliferation Index: 13.69%
+"""
+
+===== 310.jpg =====
+"""
+Positive cells: 25
+Negative cells: 135
+Proliferation Index = (25)/(25+135)
+Proliferation Index = (25)/(160)
+Proliferation Index = 0,156250
+Proliferation Index = 0,156250 * 100
+Proliferation Index: 15.63%
+"""
+
+===== 311.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 312.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 313.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 314.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 315.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 316.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 317.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 318.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 319.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 320.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 321.jpg =====
+"""
+Positive cells: 23
+Negative cells: 85
+Proliferation Index = (23)/(23+85)
+Proliferation Index = (23)/(108)
+Proliferation Index = 0,213000
+Proliferation Index = 0,213000 * 100
+Proliferation Index: 21.30%
+"""
+
+===== 322.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 323.jpg =====
+"""
+Positive cells: 18
+Negative cells: 82
+Proliferation Index = (18)/(18+82)
+Proliferation Index = (18)/(100)
+Proliferation Index = 0,180000
+Proliferation Index = 0,180000 * 100
+Proliferation Index: 18.00%
+"""
+
+===== 324.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 325.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 326.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 327.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 328.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 329.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 330.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 331.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 332.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 333.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 334.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 335.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 336.jpg =====
+"""
+Positive cells: 28
+Negative cells: 54
+Proliferation Index = (28)/(28+54)
+Proliferation Index = (28)/(82)
+Proliferation Index = 0,341463
+Proliferation Index = 0,341463 * 100
+Proliferation Index: 34.15%
+"""
+
+===== 337.jpg =====
+"""
+Positive cells: 23
+Negative cells: 58
+Proliferation Index = (23)/(23+58)
+Proliferation Index = (23)/(81)
+Proliferation Index = 0,283951
+Proliferation Index = 0,283951 * 100
+Proliferation Index: 28.40%
+"""
+
+===== 338.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 339.jpg =====
+"""
+Positive cells: 85
+Negative cells: 15
+Proliferation Index = (85)/(85+15)
+Proliferation Index = (85)/(100)
+Proliferation Index = 0,850000
+Proliferation Index = 0,850000 * 100
+Proliferation Index: 85.00%
+"""
+
+===== 340.jpg =====
+"""
+Positive cells: 82
+Negative cells: 35
+Proliferation Index = (82)/(82+35)
+Proliferation Index = (82)/(117)
+Proliferation Index = 0,700855
+Proliferation Index = 0,700855 * 100
+Proliferation Index: 70.09%
+"""
+
+===== 341.jpg =====
+"""
+Positive cells: 3
+Negative cells: 125
+Proliferation Index = (3)/(3+125)
+Proliferation Index = (3)/(128)
+Proliferation Index = 0,0234375
+Proliferation Index = 0,0234375 * 100
+Proliferation Index: 2.34%
+"""
+
+===== 342.jpg =====
+"""
+Positive cells: 8
+Negative cells: 125
+Proliferation Index = (8)/(8+125)
+Proliferation Index = (8)/(133)
+Proliferation Index = 0,060150
+Proliferation Index = 0,060150 * 100
+Proliferation Index: 6.02%
+"""
+
+===== 343.jpg =====
+"""
+Positive cells: 5
+Negative cells: 85
+Proliferation Index = (5)/(5+85)
+Proliferation Index = (5)/(90)
+Proliferation Index = 0,055556
+Proliferation Index = 0,055556 * 100
+Proliferation Index: 5.56%
+"""
+
+===== 344.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 345.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 346.jpg =====
+"""
+Positive cells: 10
+Negative cells: 85
+Proliferation Index = (10)/(10+85)
+Proliferation Index = (10)/(95)
+Proliferation Index = 0,105263
+Proliferation Index = 0,105263 * 100
+Proliferation Index: 10.53%
+"""
+
+===== 347.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 348.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 349.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 350.jpg =====
+"""
+Positive cells: 18
+Negative cells: 72
+Proliferation Index = (18)/(18+72)
+Proliferation Index = (18)/(90)
+Proliferation Index = 0,200000
+Proliferation Index = 0,200000 * 100
+Proliferation Index: 20.00%
+"""
+
+===== 351.jpg =====
+"""
+Positive cells: 12
+Negative cells: 98
+Proliferation Index = (12)/(12+98)
+Proliferation Index = (12)/(110)
+Proliferation Index = 0,109091
+Proliferation Index = 0,109091 * 100
+Proliferation Index: 10.91%
+"""
+
+===== 352.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 353.jpg =====
+"""
+Positive cells: 38
+Negative cells: 52
+Proliferation Index = (38)/(38+52)
+Proliferation Index = (38)/(90)
+Proliferation Index = 0,422222
+Proliferation Index = 0,422222 * 100
+Proliferation Index: 42.22%
+"""
+
+===== 354.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 355.jpg =====
+"""
+Positive cells: 48
+Negative cells: 52
+Proliferation Index = (48)/(48+52)
+Proliferation Index = (48)/(100)
+Proliferation Index = 0,480000
+Proliferation Index = 0,480000 * 100
+Proliferation Index: 48.00%
+"""
+
+===== 356.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 357.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 358.jpg =====
+"""
+Positive cells: 42
+Negative cells: 58
+Proliferation Index = (42)/(42+58)
+Proliferation Index = (42)/(100)
+Proliferation Index = 0,420000
+Proliferation Index = 0,420000 * 100
+Proliferation Index: 42.00%
+"""
+
+===== 359.jpg =====
+"""
+Positive cells: 32
+Negative cells: 58
+Proliferation Index = (32)/(32+58)
+Proliferation Index = (32)/(90)
+Proliferation Index = 0,355556
+Proliferation Index = 0,355556 * 100
+Proliferation Index: 35.56%
+"""
+
+===== 360.jpg =====
+"""
+Positive cells: 58
+Negative cells: 42
+Proliferation Index = (58)/(58+42)
+Proliferation Index = (58)/(100)
+Proliferation Index = 0,580000
+Proliferation Index = 0,580000 * 100
+Proliferation Index: 58.00%
+"""
+
+===== 361.jpg =====
+"""
+Positive cells: 25
+Negative cells: 135
+Proliferation Index = (25)/(25+135)
+Proliferation Index = (25)/(160)
+Proliferation Index = 0,156250
+Proliferation Index = 0,156250 * 100
+Proliferation Index: 15.63%
+"""
+
+===== 362.jpg =====
+"""
+Positive cells: 25
+Negative cells: 85
+Proliferation Index = (25)/(25+85)
+Proliferation Index = (25)/(110)
+Proliferation Index = 0,227273
+Proliferation Index = 0,227273 * 100
+Proliferation Index: 22.73%
+"""
+
+===== 363.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 364.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 365.jpg =====
+"""
+Positive cells: 28
+Negative cells: 91
+Proliferation Index = (28)/(28+91)
+Proliferation Index = (28)/(119)
+Proliferation Index = 0,235294
+Proliferation Index = 0,235294 * 100
+Proliferation Index: 23.53%
+"""
+
+===== 366.jpg =====
+"""
+Positive cells: 28
+Negative cells: 135
+Proliferation Index = (28)/(28+135)
+Proliferation Index = (28)/(163)
+Proliferation Index = 0,171779
+Proliferation Index = 0,171779 * 100
+Proliferation Index: 17.18%
+"""
+
+===== 367.jpg =====
+"""
+Positive cells: 0
+Negative cells: 100
+Proliferation Index = (0)/(0+100)
+Proliferation Index = (0)/(100)
+Proliferation Index = 0,000000
+Proliferation Index = 0,000000 * 100
+Proliferation Index: 0.00%
+"""
+
+===== 368.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 369.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 370.jpg =====
+"""
+Positive cells: 12
+Negative cells: 98
+Proliferation Index = (12)/(12+98)
+Proliferation Index = (12)/(110)
+Proliferation Index = 0,109091
+Proliferation Index = 0,109091 * 100
+Proliferation Index: 10.91%
+"""
+
+===== 371.jpg =====
+"""
+Positive cells: 8
+Negative cells: 92
+Proliferation Index = (8)/(8+92)
+Proliferation Index = (8)/(100)
+Proliferation Index = 0,080000
+Proliferation Index = 0,080000 * 100
+Proliferation Index: 8.00%
+"""
+
+===== 372.jpg =====
+"""
+Positive cells: 2
+Negative cells: 148
+Proliferation Index = (2)/(2+148)
+Proliferation Index = (2)/(150)
+Proliferation Index = 0,013333
+Proliferation Index = 0,013333 * 100
+Proliferation Index: 1.33%
+"""
+
+===== 373.jpg =====
+"""
+Positive cells: 28
+Negative cells: 145
+Proliferation Index = (28)/(28+145)
+Proliferation Index = (28)/(173)
+Proliferation Index = 0,161850
+Proliferation Index = 0,161850 * 100
+Proliferation Index: 16.19%
+"""
+
+===== 374.jpg =====
+"""
+Positive cells: 28
+Negative cells: 145
+Proliferation Index = (28)/(28+145)
+Proliferation Index = (28)/(173)
+Proliferation Index = 0,161850
+Proliferation Index = 0,161850 * 100
+Proliferation Index: 16.19%
+"""
+
+===== 375.jpg =====
+"""
+Positive cells: 14
+Negative cells: 86
+Proliferation Index = (14)/(14+86)
+Proliferation Index = (14)/(100)
+Proliferation Index = 0,140000
+Proliferation Index = 0,140000 * 100
+Proliferation Index: 14.00%
+"""
+
+===== 376.jpg =====
+"""
+Positive cells: 12
+Negative cells: 88
+Proliferation Index = (12)/(12+88)
+Proliferation Index = (12)/(100)
+Proliferation Index = 0,120000
+Proliferation Index = 0,120000 * 100
+Proliferation Index: 12.00%
+"""
+
+===== 377.jpg =====
+"""
+Positive cells: 12
+Negative cells: 98
+Proliferation Index = (12)/(12+98)
+Proliferation Index = (12)/(110)
+Proliferation Index = 0,109091
+Proliferation Index = 0,109091 * 100
+Proliferation Index: 10.91%
+"""
+
+===== 378.jpg =====
+"""
+Positive cells: 0
+Negative cells: 100
+Proliferation Index = (0)/(0+100)
+Proliferation Index = (0)/(100)
+Proliferation Index = 0,000000
+Proliferation Index = 0,000000 * 100
+Proliferation Index: 0.00%
+"""
+
+===== 379.jpg =====
+"""
+Positive cells: 0
+Negative cells: 100
+Proliferation Index = (0)/(0+100)
+Proliferation Index = (0)/(100)
+Proliferation Index = 0,000000
+Proliferation Index = 0,000000 * 100
+Proliferation Index: 0.00%
+"""
+
+===== 380.jpg =====
+"""
+Positive cells: 2
+Negative cells: 100
+Proliferation Index = (2)/(2+100)
+Proliferation Index = (2)/(102)
+Proliferation Index = 0,019608
+Proliferation Index = 0,019608 * 100
+Proliferation Index: 1.96%
+"""
+
+===== 381.jpg =====
+"""
+Positive cells: 1
+Negative cells: 125
+Proliferation Index = (1)/(1+125)
+Proliferation Index = (1)/(126)
+Proliferation Index = 0,007937
+Proliferation Index = 0,007937 * 100
+Proliferation Index: 0.79%
+"""
+
+===== 382.jpg =====
+"""
+Positive cells: 12
+Negative cells: 98
+Proliferation Index = (12)/(12+98)
+Proliferation Index = (12)/(110)
+Proliferation Index = 0,109091
+Proliferation Index = 0,109091 * 100
+Proliferation Index: 10.91%
+"""
+
+===== 383.jpg =====
+"""
+Positive cells: 5
+Negative cells: 120
+Proliferation Index = (5)/(5+120)
+Proliferation Index = (5)/(125)
+Proliferation Index = 0,040000
+Proliferation Index = 0,040000 * 100
+Proliferation Index: 4.00%
+"""
+
+===== 384.jpg =====
+"""
+Positive cells: 12
+Negative cells: 98
+Proliferation Index = (12)/(12+98)
+Proliferation Index = (12)/(110)
+Proliferation Index = 0,109091
+Proliferation Index = 0,109091 * 100
+Proliferation Index: 10.91%
+"""
+
+===== 385.jpg =====
+"""
+Positive cells: 5
+Negative cells: 120
+Proliferation Index = (5)/(5+120)
+Proliferation Index = (5)/(125)
+Proliferation Index = 0,040000
+Proliferation Index = 0,040000 * 100
+Proliferation Index: 4.00%
+"""
+
+===== 386.jpg =====
+"""
+Positive cells: 12
+Negative cells: 98
+Proliferation Index = (12)/(12+98)
+Proliferation Index = (12)/(110)
+Proliferation Index = 0,109091
+Proliferation Index = 0,109091 * 100
+Proliferation Index: 10.91%
+"""
+
+===== 387.jpg =====
+"""
+Positive cells: 4
+Negative cells: 85
+Proliferation Index = (4)/(4+85)
+Proliferation Index = (4)/(89)
+Proliferation Index = 0,044944
+Proliferation Index = 0,044944 * 100
+Proliferation Index: 4.49%
+"""
+
+===== 388.jpg =====
+"""
+Positive cells: 25
+Negative cells: 138
+Proliferation Index = (25)/(25+138)
+Proliferation Index = (25)/(163)
+Proliferation Index = 0,153374
+Proliferation Index = 0,153374 * 100
+Proliferation Index: 15.34%
+"""
+
+===== 389.jpg =====
+"""
+Positive cells: 32
+Negative cells: 148
+Proliferation Index = (32)/(32+148)
+Proliferation Index = (32)/(180)
+Proliferation Index = 0,177778
+Proliferation Index = 0,177778 * 100
+Proliferation Index: 17.78%
+"""
+
+===== 390.jpg =====
+"""
+Positive cells: 28
+Negative cells: 72
+Proliferation Index = (28)/(28+72)
+Proliferation Index = (28)/(100)
+Proliferation Index = 0,280000
+Proliferation Index = 0,280000 * 100
+Proliferation Index: 28.00%
+"""
+
+===== 391.jpg =====
+"""
+Positive cells: 28
+Negative cells: 145
+Proliferation Index = (28)/(28+145)
+Proliferation Index = (28)/(173)
+Proliferation Index = 0,161850
+Proliferation Index = 0,161850 * 100
+Proliferation Index: 16.19%
+"""
+
+===== 392.jpg =====
+"""
+Positive cells: 48
+Negative cells: 123
+Proliferation Index = (48)/(48+123)
+Proliferation Index = (48)/(171)
+Proliferation Index = 0,280702
+Proliferation Index = 0,280702 * 100
+Proliferation Index: 28.07%
+"""
+
+===== 393.jpg =====
+"""
+Positive cells: 25
+Negative cells: 135
+Proliferation Index = (25)/(25+135)
+Proliferation Index = (25)/(160)
+Proliferation Index = 0,156250
+Proliferation Index = 0,156250 * 100
+Proliferation Index: 15.63%
+"""
+
+===== 394.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 395.jpg =====
+"""
+Positive cells: 18
+Negative cells: 92
+Proliferation Index = (18)/(18+92)
+Proliferation Index = (18)/(110)
+Proliferation Index = 0,163636
+Proliferation Index = 0,163636 * 100
+Proliferation Index: 16.36%
+"""
+
+===== 396.jpg =====
+"""
+Positive cells: 32
+Negative cells: 148
+Proliferation Index = (32)/(32+148)
+Proliferation Index = (32)/(180)
+Proliferation Index = 0,177778
+Proliferation Index = 0,177778 * 100
+Proliferation Index: 17.78%
+"""
+
+===== 397.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 398.jpg =====
+"""
+Positive cells: 28
+Negative cells: 145
+Proliferation Index = (28)/(28+145)
+Proliferation Index = (28)/(173)
+Proliferation Index = 0,161850
+Proliferation Index = 0,161850 * 100
+Proliferation Index: 16.19%
+"""
+
+===== 399.jpg =====
+"""
+Positive cells: 38
+Negative cells: 125
+Proliferation Index = (38)/(38+125)
+Proliferation Index = (38)/(163)
+Proliferation Index = 0,233129
+Proliferation Index = 0,233129 * 100
+Proliferation Index: 23.31%
+"""
+
+===== 400.jpg =====
+"""
+Positive cells: 15
+Negative cells: 85
+Proliferation Index = (15)/(15+85)
+Proliferation Index = (15)/(100)
+Proliferation Index = 0,150000
+Proliferation Index = 0,150000 * 100
+Proliferation Index: 15.00%
+"""
+
+===== 401.jpg =====
+"""
+Positive cells: 14
+Negative cells: 95
+Proliferation Index = (14)/(14+95)
+Proliferation Index = (14)/(109)
+Proliferation Index = 0,128440
+Proliferation Index = 0,128440 * 100
+Proliferation Index: 12.84%
+"""

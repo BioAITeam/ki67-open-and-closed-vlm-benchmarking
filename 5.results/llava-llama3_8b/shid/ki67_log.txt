@@ -130,7 +130,7 @@ image:p14_0002_11.jpg, predicted:100.00, true:12.50, time:8.92s
 image:p14_0003_9.jpg, predicted:70.15, true:31.25, time:8.61s
 image:p14_0006_11.jpg, predicted:10.90, true:14.29, time:6.02s
 image:p14_0010_6.jpg, predicted:10.00, true:38.89, time:5.81s
-image:p14_0011_5.jpg, predicted:1000.00, true:40.00, time:6.24s
+image:p14_0011_5.jpg, predicted:100.00, true:40.00, time:6.24s
 image:p14_0016_11.jpg, predicted:60.20, true:0.00, time:7.30s
 image:p14_0016_6.jpg, predicted:30.00, true:17.95, time:9.36s
 image:p14_0017_9.jpg, predicted:70.00, true:9.26, time:5.91s
@@ -145,7 +145,7 @@ image:p14_0035_3.jpg, predicted:10.00, true:7.41, time:10.17s
 image:p14_0040_11.jpg, predicted:60.20, true:10.53, time:7.83s
 image:p14_0043_1.jpg, predicted:60.20, true:2.08, time:7.45s
 image:p14_0049_9.jpg, predicted:60.20, true:2.94, time:7.41s
-image:p14_0052_10.jpg, predicted:182.00, true:3.57, time:10.27s
+image:p14_0052_10.jpg, predicted:100.00, true:3.57, time:10.27s
 image:p14_0053_9.jpg, predicted:70.10, true:0.00, time:9.94s
 image:p14_0055_6.jpg, predicted:30.00, true:31.11, time:7.04s
 image:p14_0057_11.jpg, predicted:40.00, true:1.75, time:8.21s
@@ -399,6 +399,7 @@ image:p21_0253_4.jpg, predicted:4.76, true:41.51, time:9.06s
 image:p21_0253_5.jpg, predicted:67.00, true:64.29, time:14.01s
 image:p21_0253_6.jpg, predicted:90.10, true:36.36, time:7.03s
 image:p21_0254_10.jpg, predicted:60.20, true:83.33, time:7.36s
+image:p21_0254_6.jpg, predicted:17.46, true:80.00, time:90.58s
 image:p21_0254_9.jpg, predicted:65.39, true:75.86, time:7.57s
 image:p21_0255_10.jpg, predicted:65.55, true:85.71, time:7.52s
 image:p21_0255_2.jpg, predicted:10.90, true:80.00, time:7.71s
@@ -407,6 +408,7 @@ image:p21_0257_10.jpg, predicted:9.28, true:80.00, time:8.60s
 image:p21_0257_2.jpg, predicted:70.15, true:100.00, time:6.76s
 image:p21_0257_3.jpg, predicted:90.00, true:77.78, time:6.98s
 image:p21_0259_5.jpg, predicted:67.00, true:100.00, time:5.09s
+image:p21_0260_5.jpg, predicted:0.00, true:75.00, time:78.24s
 image:p21_0260_6.jpg, predicted:10.90, true:64.29, time:7.76s
 image:p21_0260_9.jpg, predicted:70.15, true:55.00, time:6.81s
 image:p21_0261_6.jpg, predicted:90.10, true:58.06, time:6.18s

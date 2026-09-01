@@ -1,13 +1,14 @@
 import os
-import re
 import csv
 import json
 import base64
+import argparse
 from datetime import datetime
 import matplotlib.pyplot as plt
 from openai import OpenAI
 from dotenv import load_dotenv
 from pathlib import Path
+from prediction_parser import Ki67Prediction, extract_predicted_index, format_prediction_log
 
 load_dotenv()
 api_key = os.getenv("OPENAI_API_KEY")
@@ -16,20 +17,19 @@ if api_key is None:
 
 client = OpenAI(api_key=api_key)
 
-this_dir = os.path.dirname(__file__)
-with open(os.path.join(this_dir, "system_prompt.txt"), encoding="utf-8") as f:
-    SYSTEM_PROMPT = f.read()
-with open(os.path.join(this_dir, "user_prompt.txt"), encoding="utf-8") as f:
-    USER_PROMPT = f.read()
+MODEL_ALIASES = {
+    "gpt-5-mini": "gpt-5-mini",
+    "gpt-5-nano": "gpt-5-nano",
+    "gpt-5.1": "gpt-5.1-2025-11-13",
+    "gpt-5.2": "gpt-5.2",
+}
+DEFAULT_MODEL = "gpt-5-mini"
 
-def extract_predicted_index(text: str) -> float:
-    m = re.search(r"Ki[\s-]?67[^%]*?([0-9]+(?:\.[0-9]+)?)\s*%", text, re.I | re.S)
-    if m:
-        return float(m.group(1))
-    perc = re.findall(r"([0-9]+(?:\.[0-9]+)?)\s*%", text)
-    if perc:
-        return float(perc[-1])
-    raise ValueError("Ki-67 value not found.")
+this_dir = os.path.dirname(__file__)
+with open(os.path.join(this_dir, "system_instruction1.txt"), encoding="utf-8") as f:
+    SYSTEM_PROMPT = f.read()
+with open(os.path.join(this_dir, "user_instruction1.txt"), encoding="utf-8") as f:
+    USER_PROMPT = f.read()
 
 def calculate_true_index(json_path: str) -> float:
     with open(json_path) as f:
@@ -38,12 +38,12 @@ def calculate_true_index(json_path: str) -> float:
     neg = sum(1 for c in data if c.get("label_id") == 2)
     return round((pos / (pos + neg)) * 100, 2) if pos + neg else 0.0
 
-def predict_with_gpt(img_path: str) -> tuple[float, str]:
+def predict_with_gpt(img_path: str, model_name: str) -> tuple[Ki67Prediction, str]:
     with open(img_path, "rb") as f:
         img_b64 = base64.b64encode(f.read()).decode()
     mime = "jpeg" if img_path.lower().endswith((".jpg", ".jpeg")) else "png"
     r = client.chat.completions.create(
-        model="gpt-5-2025-08-07",
+        model=model_name,
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
             {
@@ -57,13 +57,13 @@ def predict_with_gpt(img_path: str) -> tuple[float, str]:
         seed=64,
         max_completion_tokens=4096,
     )
-    content = r.choices[0].message.content
+    content = r.choices[0].message.content or ""
     return extract_predicted_index(content), content
 
-def _find_latest_output_dir(parent: Path) -> Path | None:
+def _find_latest_output_dir(parent: Path, prefix: str) -> Path | None:
     if not parent.exists():
         return None
-    candidates = [p for p in parent.iterdir() if p.is_dir() and p.name.startswith("output_")]
+    candidates = [p for p in parent.iterdir() if p.is_dir() and p.name.startswith(prefix)]
     if not candidates:
         return None
     return max(candidates, key=lambda p: p.stat().st_mtime)
@@ -82,20 +82,36 @@ def _load_processed_from_csv(csv_path: Path) -> set[str]:
             processed.add(row[0].strip())
     return processed
 
-def main(data_folder: str, out_parent: str | None = None) -> None:
+def main(
+    data_folder: str,
+    out_parent: str | None = None,
+    model_alias: str = DEFAULT_MODEL,
+    resume_dir: str | None = None,
+) -> None:
     parent = Path(out_parent).resolve() if out_parent else Path(this_dir)
+    model_name = MODEL_ALIASES[model_alias]
+    safe_model = model_alias.replace("/", "_")
+    output_prefix = f"output_openai_{safe_model}_date_"
 
-    latest = _find_latest_output_dir(parent)
-    if latest is not None:
-        output_dir = latest
+    if resume_dir:
+        output_dir = Path(resume_dir).resolve()
         print(f"Resuming previous run in: {output_dir}")
     else:
-        timestamp = datetime.now().strftime("%d_%m_%Y_%H_%M_%S")
-        output_dir = parent / f"output_{timestamp}"
-        output_dir.mkdir(parents=True, exist_ok=True)
-        print(f"Starting new run in: {output_dir}")
+        latest = _find_latest_output_dir(parent, output_prefix)
+        if latest is not None:
+            output_dir = latest
+            print(f"Resuming previous run in: {output_dir}")
+        else:
+            timestamp = datetime.now().strftime("%d_%m_%Y_%H_%M_%S")
+            output_dir = parent / f"{output_prefix}{timestamp}"
+            output_dir.mkdir(parents=True, exist_ok=True)
+            print(f"Starting new run in: {output_dir}")
+
+    if not output_dir.is_dir():
+        raise FileNotFoundError(f"Output directory not found: {output_dir}")
 
     log_path = output_dir / "ki67_log.txt"
+    prediction_log_path = output_dir / "ki67_log_prediction.txt"
     csv_path = output_dir / "ki67_results.csv"
     llm_path = output_dir / "llm_responses.txt"
     plot_path = output_dir / "ki67_pred_vs_true.png"
@@ -115,7 +131,9 @@ def main(data_folder: str, out_parent: str | None = None) -> None:
                     except ValueError:
                         pass
 
-    with log_path.open("a", encoding="utf-8") as logf, csv_path.open("a", newline="", encoding="utf-8") as csvf:
+    with log_path.open("a", encoding="utf-8") as logf, \
+         prediction_log_path.open("a", encoding="utf-8") as prediction_logf, \
+         csv_path.open("a", newline="", encoding="utf-8") as csvf:
         writer = csv.writer(csvf)
         if csv_path.stat().st_size == 0:
             writer.writerow(["image", "predicted", "true"])
@@ -135,11 +153,19 @@ def main(data_folder: str, out_parent: str | None = None) -> None:
 
             try:
                 true_idx = calculate_true_index(json_path)
-                pred_idx, full_resp = predict_with_gpt(img_path)
+                prediction, full_resp = predict_with_gpt(img_path, model_name)
+                pred_idx = prediction.value
 
                 with llm_path.open("a", encoding="utf-8") as respf:
-                    respf.write(f"\n===== {fname} =====\n{full_resp.strip()}\n")
+                    respf.write(f"\n===== {fname} =====\n")
+                    respf.write(full_resp)
+                    respf.write("\n")
                     respf.flush()
+
+                prediction_log = format_prediction_log(fname, prediction)
+                if prediction_log is not None:
+                    prediction_logf.write(prediction_log + "\n")
+                    prediction_logf.flush()
 
                 logf.write(f"{fname},{pred_idx:.2f},{true_idx:.2f}\n")
                 logf.flush()
@@ -170,17 +196,42 @@ def main(data_folder: str, out_parent: str | None = None) -> None:
 if __name__ == "__main__":
     import sys
 
-    if len(sys.argv) not in (2, 3):
+    if len(sys.argv) < 2:
         print(
             "Usage:\n"
-            "  python 3.vlm_processing/main_openai.py <processed_dataset> [<output_parent_dir>]\n"
+            "  python 3.vlm_processing/main_openai.py <processed_dataset> "
+            "[<output_parent_dir>] [--model <model>] [--resume <existing_out_dir>]\n"
             "Example:\n"
             "  python 3.vlm_processing/main_openai.py "
             "1.data_access/data_sample_BCData/3.data_processed "
-            "5.results"
+            "5.results --model gpt-5-mini"
         )
         sys.exit(1)
 
-    data_dir = sys.argv[1]
-    out_dir = sys.argv[2] if len(sys.argv) == 3 else None
-    main(data_dir, out_dir)
+    ap = argparse.ArgumentParser(add_help=False)
+    ap.add_argument("dataset")
+    ap.add_argument("output_parent", nargs="?", default=None)
+    ap.add_argument("--model", choices=sorted(MODEL_ALIASES), default=DEFAULT_MODEL)
+    ap.add_argument("--resume")
+    args = ap.parse_args()
+
+    data_dir = Path(args.dataset).resolve()
+    if not data_dir.is_dir():
+        sys.exit(f"[ERROR] Dataset folder not found: {data_dir}")
+
+    if args.resume:
+        resume_path = Path(args.resume).resolve()
+        if not resume_path.is_dir():
+            sys.exit(f"[ERROR] Resume directory not found: {resume_path}")
+    else:
+        resume_path = None
+
+    if args.resume and args.output_parent:
+        print("[INFO] --resume given; ignoring <output_parent_dir>")
+
+    main(
+        str(data_dir),
+        args.output_parent,
+        args.model,
+        str(resume_path) if resume_path else None,
+    )

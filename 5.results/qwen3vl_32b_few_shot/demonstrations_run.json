@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "demonstrations": [
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/610.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/610.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p14_0071_7.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p14_0071_7.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/49.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/49.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p3_0224_10.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p3_0224_10.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/507.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/507.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p16_0340_5.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p16_0340_5.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/180.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/180.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p12_0126_2.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p12_0126_2.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/562.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/562.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p18_0141_2.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p18_0141_2.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/598.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/598.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p17_0194_11.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p17_0194_11.json"
+    }
+  ]
+}

@@ -1,15 +1,17 @@
 import csv
 import sys
 
+
 def read_images_from_csv(csv_path):
     images = set()
-    with open(csv_path, newline='', encoding='utf-8') as f:
+    with open(csv_path, newline="", encoding="utf-8") as f:
         reader = csv.reader(f)
-        next(reader)   
+        next(reader)
         for row in reader:
             if row and row[0].strip().lower().endswith(".jpg"):
                 images.add(row[0].strip().lower())
     return images
+
 
 def check_missing_range(csv_path, start, end):
     images = read_images_from_csv(csv_path)
@@ -20,13 +22,14 @@ def check_missing_range(csv_path, start, end):
         if filename not in images:
             missing.append(filename)
 
-    print(f"\n🔍 Checking range from {start}.jpg to {end}.jpg")
+    print(f"\nChecking range from {start}.jpg to {end}.jpg")
     if missing:
         print("Missing images in CSV:")
         for img in missing:
             print(f" - {img}")
     else:
         print("All images in range are present in the CSV.")
+
 
 if __name__ == "__main__":
     if len(sys.argv) != 4:

@@ -1,0 +1,5 @@
+dataset,endpoint,test,statistic,p_value,significant_0_05
+bcdata,absolute_error,Friedman,6.2278162366265715,0.044426989690510385,True
+bcdata,classification_correctness,Cochran_Q,1.9595959595959596,0.37538692693455444,False
+shid,absolute_error,Friedman,84.30227272727335,4.943039390555046e-19,True
+shid,classification_correctness,Cochran_Q,53.77272727272727,2.105720059293937e-12,True

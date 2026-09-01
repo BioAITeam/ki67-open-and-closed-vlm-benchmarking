@@ -1,0 +1,56 @@
+{
+  "accuracy": 0.8208955223880597,
+  "confusion_matrix_rows_true_columns_predicted": [
+    [
+      71,
+      16,
+      0
+    ],
+    [
+      11,
+      76,
+      17
+    ],
+    [
+      0,
+      28,
+      183
+    ]
+  ],
+  "latency_seconds": 8.521202234595329,
+  "macro_f1": 0.8031063546223569,
+  "macro_precision": 0.8047289972899728,
+  "macro_recall": 0.8047199209970904,
+  "mae": 5.709253731343283,
+  "mean_completion_tokens": 95.9950248756219,
+  "mean_prompt_tokens": 2388.0,
+  "mse": 61.2505487562189,
+  "n": 402,
+  "per_class": {
+    "high": {
+      "f1": 0.8905109489051095,
+      "precision": 0.915,
+      "predicted_count": 200,
+      "recall": 0.8672985781990521,
+      "support": 211
+    },
+    "low": {
+      "f1": 0.8402366863905325,
+      "precision": 0.8658536585365854,
+      "predicted_count": 82,
+      "recall": 0.8160919540229885,
+      "support": 87
+    },
+    "medium": {
+      "f1": 0.6785714285714285,
+      "precision": 0.6333333333333333,
+      "predicted_count": 120,
+      "recall": 0.7307692307692307,
+      "support": 104
+    }
+  },
+  "r2": 0.8621487046178369,
+  "rmse": 7.826272979919554,
+  "total_completion_tokens": 38590,
+  "total_prompt_tokens": 959976
+}

@@ -1,0 +1,2814 @@
+
+===== 0.jpg =====
+Positive cells: 28
+Negative cells: 35
+Total cells: 63
+Ki-67 Calculation: (28 / 63) x 100
+Ki-67 Index: 44.44%
+
+===== 1.jpg =====
+Positive cells: 14  
+Negative cells: 58  
+Total cells: 72  
+Ki-67 Calculation: (14 / 72) x 100  
+Ki-67 Index: 19.44%
+
+===== 10.jpg =====
+Positive cells: 18
+Negative cells: 24
+Total cells: 42
+Ki-67 Calculation: (18 / 42) x 100
+Ki-67 Index: 42.86%
+
+===== 100.jpg =====
+Positive cells: 42  
+Negative cells: 58  
+Total cells: 100  
+Ki-67 Calculation: (42 / 100) x 100  
+Ki-67 Index: 42.00%
+
+===== 101.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 102.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 103.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 104.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 105.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 106.jpg =====
+Positive cells: 25
+Negative cells: 10
+Total cells: 35
+Ki-67 Calculation: (25 / 35) x 100
+Ki-67 Index: 71.43%
+
+===== 107.jpg =====
+Positive cells: 38
+Negative cells: 12
+Total cells: 50
+Ki-67 Calculation: (38 / 50) x 100
+Ki-67 Index: 76.00%
+
+===== 108.jpg =====
+Positive cells: 38
+Negative cells: 12
+Total cells: 50
+Ki-67 Calculation: (38 / 50) x 100
+Ki-67 Index: 76.00%
+
+===== 109.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 11.jpg =====
+Positive cells: 25
+Negative cells: 18
+Total cells: 43
+Ki-67 Calculation: (25 / 43) x 100
+Ki-67 Index: 58.14%
+
+===== 110.jpg =====
+Positive cells: 32
+Negative cells: 8
+Total cells: 40
+Ki-67 Calculation: (32 / 40) x 100
+Ki-67 Index: 80.00%
+
+===== 111.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 112.jpg =====
+Positive cells: 32
+Negative cells: 18
+Total cells: 50
+Ki-67 Calculation: (32 / 50) x 100
+Ki-67 Index: 64.00%
+
+===== 113.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 114.jpg =====
+Positive cells: 28
+Negative cells: 35
+Total cells: 63
+Ki-67 Calculation: (28 / 63) x 100
+Ki-67 Index: 44.44%
+
+===== 115.jpg =====
+Positive cells: 28
+Negative cells: 35
+Total cells: 63
+Ki-67 Calculation: (28 / 63) x 100
+Ki-67 Index: 44.44%
+
+===== 116.jpg =====
+Positive cells: 25
+Negative cells: 30
+Total cells: 55
+Ki-67 Calculation: (25 / 55) x 100
+Ki-67 Index: 45.45%
+
+===== 117.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 118.jpg =====
+Positive cells: 25
+Negative cells: 80
+Total cells: 105
+Ki-67 Calculation: (25 / 105) x 100
+Ki-67 Index: 23.81%
+
+===== 119.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 12.jpg =====
+Positive cells: 38
+Negative cells: 24
+Total cells: 62
+Ki-67 Calculation: (38 / 62) x 100
+Ki-67 Index: 61.29%
+
+===== 120.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 121.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 122.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 123.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 124.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 125.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 126.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 127.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 128.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 129.jpg =====
+Positive cells: 32
+Negative cells: 108
+Total cells: 140
+Ki-67 Calculation: (32 / 140) x 100
+Ki-67 Index: 22.86%
+
+===== 13.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 130.jpg =====
+Positive cells: 38
+Negative cells: 102
+Total cells: 140
+Ki-67 Calculation: (38 / 140) x 100
+Ki-67 Index: 27.14%
+
+===== 131.jpg =====
+Positive cells: 25
+Negative cells: 0
+Total cells: 25
+Ki-67 Calculation: (25 / 25) x 100
+Ki-67 Index: 100.00%
+
+===== 132.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 133.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 134.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 135.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 136.jpg =====
+Positive cells: 28
+Negative cells: 35
+Total cells: 63
+Ki-67 Calculation: (28 / 63) x 100
+Ki-67 Index: 44.44%
+
+===== 137.jpg =====
+Positive cells: 12
+Negative cells: 58
+Total cells: 70
+Ki-67 Calculation: (12 / 70) x 100
+Ki-67 Index: 17.14%
+
+===== 138.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 139.jpg =====
+Positive cells: 32
+Negative cells: 148
+Total cells: 180
+Ki-67 Calculation: (32 / 180) x 100
+Ki-67 Index: 17.78%
+
+===== 14.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 140.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 141.jpg =====
+Positive cells: 58
+Negative cells: 42
+Total cells: 100
+Ki-67 Calculation: (58 / 100) x 100
+Ki-67 Index: 58.00%
+
+===== 142.jpg =====
+Positive cells: 48
+Negative cells: 32
+Total cells: 80
+Ki-67 Calculation: (48 / 80) x 100
+Ki-67 Index: 60.00%
+
+===== 143.jpg =====
+Positive cells: 38
+Negative cells: 12
+Total cells: 50
+Ki-67 Calculation: (38 / 50) x 100
+Ki-67 Index: 76.00%
+
+===== 144.jpg =====
+Positive cells: 42  
+Negative cells: 58  
+Total cells: 100  
+Ki-67 Calculation: (42 / 100) x 100  
+Ki-67 Index: 42.00%
+
+===== 145.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 146.jpg =====
+Positive cells: 82  
+Negative cells: 103  
+Total cells: 185  
+Ki-67 Calculation: (82 / 185) x 100  
+Ki-67 Index: 44.32%
+
+===== 147.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 148.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 149.jpg =====
+Positive cells: 42
+Negative cells: 158
+Total cells: 200
+Ki-67 Calculation: (42 / 200) x 100
+Ki-67 Index: 21.00%
+
+===== 15.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 150.jpg =====
+Positive cells: 48
+Negative cells: 52
+Total cells: 100
+Ki-67 Calculation: (48 / 100) x 100
+Ki-67 Index: 48.00%
+
+===== 151.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 152.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 153.jpg =====
+Positive cells: 12  
+Negative cells: 38  
+Total cells: 50  
+Ki-67 Calculation: (12 / 50) x 100  
+Ki-67 Index: 24.00%
+
+===== 154.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 155.jpg =====
+Positive cells: 18
+Negative cells: 32
+Total cells: 50
+Ki-67 Calculation: (18 / 50) x 100
+Ki-67 Index: 36.00%
+
+===== 156.jpg =====
+Positive cells: 14
+Negative cells: 28
+Total cells: 42
+Ki-67 Calculation: (14 / 42) x 100
+Ki-67 Index: 33.33%
+
+===== 157.jpg =====
+Positive cells: 28
+Negative cells: 45
+Total cells: 73
+Ki-67 Calculation: (28 / 73) x 100
+Ki-67 Index: 38.36%
+
+===== 158.jpg =====
+Positive cells: 32
+Negative cells: 18
+Total cells: 50
+Ki-67 Calculation: (32 / 50) x 100
+Ki-67 Index: 64.00%
+
+===== 159.jpg =====
+Positive cells: 42
+Negative cells: 38
+Total cells: 80
+Ki-67 Calculation: (42 / 80) x 100
+Ki-67 Index: 52.50%
+
+===== 16.jpg =====
+Positive cells: 38
+Negative cells: 24
+Total cells: 62
+Ki-67 Calculation: (38 / 62) x 100
+Ki-67 Index: 61.29%
+
+===== 160.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 161.jpg =====
+Positive cells: 32
+Negative cells: 85
+Total cells: 117
+Ki-67 Calculation: (32 / 117) x 100
+Ki-67 Index: 27.35%
+
+===== 162.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 163.jpg =====
+Positive cells: 42
+Negative cells: 0
+Total cells: 42
+Ki-67 Calculation: (42 / 42) x 100
+Ki-67 Index: 100.00%
+
+===== 164.jpg =====
+Positive cells: 25
+Negative cells: 130
+Total cells: 155
+Ki-67 Calculation: (25 / 155) x 100
+Ki-67 Index: 16.13%
+
+===== 165.jpg =====
+Positive cells: 4  
+Negative cells: 10  
+Total cells: 14  
+Ki-67 Calculation: (4 / 14) x 100  
+Ki-67 Index: 28.57%
+
+===== 166.jpg =====
+Positive cells: 5
+Negative cells: 20
+Total cells: 25
+Ki-67 Calculation: (5 / 25) x 100
+Ki-67 Index: 20.00%
+
+===== 167.jpg =====
+Positive cells: 8  
+Negative cells: 52  
+Total cells: 60  
+Ki-67 Calculation: (8 / 60) x 100  
+Ki-67 Index: 13.33%
+
+===== 168.jpg =====
+Positive cells: 12
+Negative cells: 58
+Total cells: 70
+Ki-67 Calculation: (12 / 70) x 100
+Ki-67 Index: 17.14%
+
+===== 169.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 17.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 170.jpg =====
+Positive cells: 38
+Negative cells: 102
+Total cells: 140
+Ki-67 Calculation: (38 / 140) x 100
+Ki-67 Index: 27.14%
+
+===== 171.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 172.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 173.jpg =====
+Positive cells: 38
+Negative cells: 120
+Total cells: 158
+Ki-67 Calculation: (38 / 158) x 100
+Ki-67 Index: 24.05%
+
+===== 174.jpg =====
+Positive cells: 18
+Negative cells: 42
+Total cells: 60
+Ki-67 Calculation: (18 / 60) x 100
+Ki-67 Index: 30.00%
+
+===== 175.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 176.jpg =====
+Positive cells: 32
+Negative cells: 108
+Total cells: 140
+Ki-67 Calculation: (32 / 140) x 100
+Ki-67 Index: 22.86%
+
+===== 177.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 178.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 179.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 18.jpg =====
+Positive cells: 28
+Negative cells: 12
+Total cells: 40
+Ki-67 Calculation: (28 / 40) x 100
+Ki-67 Index: 70.00%
+
+===== 180.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 181.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 182.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 183.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 184.jpg =====
+Positive cells: 25
+Negative cells: 108
+Total cells: 133
+Ki-67 Calculation: (25 / 133) x 100
+Ki-67 Index: 18.80%
+
+===== 185.jpg =====
+Positive cells: 28
+Negative cells: 150
+Total cells: 178
+Ki-67 Calculation: (28 / 178) x 100
+Ki-67 Index: 15.73%
+
+===== 186.jpg =====
+Positive cells: 102
+Negative cells: 48
+Total cells: 150
+Ki-67 Calculation: (102 / 150) x 100
+Ki-67 Index: 68.00%
+
+===== 187.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 188.jpg =====
+Positive cells: 38
+Negative cells: 102
+Total cells: 140
+Ki-67 Calculation: (38 / 140) x 100
+Ki-67 Index: 27.14%
+
+===== 189.jpg =====
+Positive cells: 18
+Negative cells: 42
+Total cells: 60
+Ki-67 Calculation: (18 / 60) x 100
+Ki-67 Index: 30.00%
+
+===== 19.jpg =====
+Positive cells: 28
+Negative cells: 15
+Total cells: 43
+Ki-67 Calculation: (28 / 43) x 100
+Ki-67 Index: 65.12%
+
+===== 190.jpg =====
+Positive cells: 18
+Negative cells: 42
+Total cells: 60
+Ki-67 Calculation: (18 / 60) x 100
+Ki-67 Index: 30.00%
+
+===== 191.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 192.jpg =====
+Positive cells: 28
+Negative cells: 15
+Total cells: 43
+Ki-67 Calculation: (28 / 43) x 100
+Ki-67 Index: 65.12%
+
+===== 193.jpg =====
+Positive cells: 25
+Negative cells: 48
+Total cells: 73
+Ki-67 Calculation: (25 / 73) x 100
+Ki-67 Index: 34.25%
+
+===== 194.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 195.jpg =====
+Positive cells: 42
+Negative cells: 108
+Total cells: 150
+Ki-67 Calculation: (42 / 150) x 100
+Ki-67 Index: 28.00%
+
+===== 196.jpg =====
+Positive cells: 38
+Negative cells: 122
+Total cells: 160
+Ki-67 Calculation: (38 / 160) x 100
+Ki-67 Index: 23.75%
+
+===== 197.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 198.jpg =====
+Positive cells: 42
+Negative cells: 38
+Total cells: 80
+Ki-67 Calculation: (42 / 80) x 100
+Ki-67 Index: 52.50%
+
+===== 199.jpg =====
+Positive cells: 38
+Negative cells: 125
+Total cells: 163
+Ki-67 Calculation: (38 / 163) x 100
+Ki-67 Index: 23.31%
+
+===== 2.jpg =====
+Positive cells: 28
+Negative cells: 15
+Total cells: 43
+Ki-67 Calculation: (28 / 43) x 100
+Ki-67 Index: 65.12%
+
+===== 20.jpg =====
+Positive cells: 28
+Negative cells: 15
+Total cells: 43
+Ki-67 Calculation: (28 / 43) x 100
+Ki-67 Index: 65.12%
+
+===== 200.jpg =====
+Positive cells: 28
+Negative cells: 135
+Total cells: 163
+Ki-67 Calculation: (28 / 163) x 100
+Ki-67 Index: 17.18%
+
+===== 201.jpg =====
+Positive cells: 32
+Negative cells: 108
+Total cells: 140
+Ki-67 Calculation: (32 / 140) x 100
+Ki-67 Index: 22.86%
+
+===== 202.jpg =====
+Positive cells: 12
+Negative cells: 85
+Total cells: 97
+Ki-67 Calculation: (12 / 97) x 100
+Ki-67 Index: 12.37%
+
+===== 203.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 204.jpg =====
+Positive cells: 128
+Negative cells: 32
+Total cells: 160
+Ki-67 Calculation: (128 / 160) x 100
+Ki-67 Index: 80.00%
+
+===== 205.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 206.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 207.jpg =====
+Positive cells: 38
+Negative cells: 102
+Total cells: 140
+Ki-67 Calculation: (38 / 140) x 100
+Ki-67 Index: 27.14%
+
+===== 208.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 209.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 21.jpg =====
+Positive cells: 18
+Negative cells: 32
+Total cells: 50
+Ki-67 Calculation: (18 / 50) x 100
+Ki-67 Index: 36.00%
+
+===== 210.jpg =====
+Positive cells: 42
+Negative cells: 108
+Total cells: 150
+Ki-67 Calculation: (42 / 150) x 100
+Ki-67 Index: 28.00%
+
+===== 211.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 212.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 213.jpg =====
+Positive cells: 42
+Negative cells: 38
+Total cells: 80
+Ki-67 Calculation: (42 / 80) x 100
+Ki-67 Index: 52.50%
+
+===== 214.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 215.jpg =====
+Positive cells: 24
+Negative cells: 58
+Total cells: 82
+Ki-67 Calculation: (24 / 82) x 100
+Ki-67 Index: 29.27%
+
+===== 216.jpg =====
+Positive cells: 32
+Negative cells: 148
+Total cells: 180
+Ki-67 Calculation: (32 / 180) x 100
+Ki-67 Index: 17.78%
+
+===== 217.jpg =====
+Positive cells: 38
+Negative cells: 102
+Total cells: 140
+Ki-67 Calculation: (38 / 140) x 100
+Ki-67 Index: 27.14%
+
+===== 218.jpg =====
+Positive cells: 18
+Negative cells: 32
+Total cells: 50
+Ki-67 Calculation: (18 / 50) x 100
+Ki-67 Index: 36.00%
+
+===== 219.jpg =====
+Positive cells: 24
+Negative cells: 18
+Total cells: 42
+Ki-67 Calculation: (24 / 42) x 100
+Ki-67 Index: 57.14%
+
+===== 22.jpg =====
+Positive cells: 32
+Negative cells: 18
+Total cells: 50
+Ki-67 Calculation: (32 / 50) x 100
+Ki-67 Index: 64.00%
+
+===== 220.jpg =====
+Positive cells: 25
+Negative cells: 10
+Total cells: 35
+Ki-67 Calculation: (25 / 35) x 100
+Ki-67 Index: 71.43%
+
+===== 221.jpg =====
+Positive cells: 28
+Negative cells: 15
+Total cells: 43
+Ki-67 Calculation: (28 / 43) x 100
+Ki-67 Index: 65.12%
+
+===== 222.jpg =====
+Positive cells: 14
+Negative cells: 28
+Total cells: 42
+Ki-67 Calculation: (14 / 42) x 100
+Ki-67 Index: 33.33%
+
+===== 223.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 224.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 225.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 226.jpg =====
+Positive cells: 120
+Negative cells: 8
+Total cells: 128
+Ki-67 Calculation: (120 / 128) x 100
+Ki-67 Index: 93.75%
+
+===== 227.jpg =====
+Positive cells: 58
+Negative cells: 12
+Total cells: 70
+Ki-67 Calculation: (58 / 70) x 100
+Ki-67 Index: 82.86%
+
+===== 228.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 229.jpg =====
+Positive cells: 42
+Negative cells: 158
+Total cells: 200
+Ki-67 Calculation: (42 / 200) x 100
+Ki-67 Index: 21.00%
+
+===== 23.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 230.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 231.jpg =====
+Positive cells: 58
+Negative cells: 42
+Total cells: 100
+Ki-67 Calculation: (58 / 100) x 100
+Ki-67 Index: 58.00%
+
+===== 232.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 233.jpg =====
+Positive cells: 28
+Negative cells: 45
+Total cells: 73
+Ki-67 Calculation: (28 / 73) x 100
+Ki-67 Index: 38.36%
+
+===== 234.jpg =====
+Positive cells: 42  
+Negative cells: 38  
+Total cells: 80  
+Ki-67 Calculation: (42 / 80) x 100  
+Ki-67 Index: 52.50%
+
+===== 235.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 236.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 237.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 238.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 239.jpg =====
+Positive cells: 38
+Negative cells: 42
+Total cells: 80
+Ki-67 Calculation: (38 / 80) x 100
+Ki-67 Index: 47.50%
+
+===== 24.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 240.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 241.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 242.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 243.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 244.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 245.jpg =====
+Positive cells: 42
+Negative cells: 108
+Total cells: 150
+Ki-67 Calculation: (42 / 150) x 100
+Ki-67 Index: 28.00%
+
+===== 246.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 247.jpg =====
+Positive cells: 42  
+Negative cells: 58  
+Total cells: 100  
+Ki-67 Calculation: (42 / 100) x 100  
+Ki-67 Index: 42.00%
+
+===== 248.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 249.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 25.jpg =====
+Positive cells: 25
+Negative cells: 18
+Total cells: 43
+Ki-67 Calculation: (25 / 43) x 100
+Ki-67 Index: 58.14%
+
+===== 250.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 251.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 252.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 253.jpg =====
+Positive cells: 128
+Negative cells: 92
+Total cells: 220
+Ki-67 Calculation: (128 / 220) x 100
+Ki-67 Index: 58.18%
+
+===== 254.jpg =====
+Positive cells: 120
+Negative cells: 80
+Total cells: 200
+Ki-67 Calculation: (120 / 200) x 100
+Ki-67 Index: 60.00%
+
+===== 255.jpg =====
+Positive cells: 42  
+Negative cells: 58  
+Total cells: 100  
+Ki-67 Calculation: (42 / 100) x 100  
+Ki-67 Index: 42.00%
+
+===== 256.jpg =====
+Positive cells: 102
+Negative cells: 85
+Total cells: 187
+Ki-67 Calculation: (102 / 187) x 100
+Ki-67 Index: 54.55%
+
+===== 257.jpg =====
+Positive cells: 42
+Negative cells: 38
+Total cells: 80
+Ki-67 Calculation: (42 / 80) x 100
+Ki-67 Index: 52.50%
+
+===== 258.jpg =====
+Positive cells: 120
+Negative cells: 80
+Total cells: 200
+Ki-67 Calculation: (120 / 200) x 100
+Ki-67 Index: 60.00%
+
+===== 259.jpg =====
+Positive cells: 28
+Negative cells: 45
+Total cells: 73
+Ki-67 Calculation: (28 / 73) x 100
+Ki-67 Index: 38.36%
+
+===== 26.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 260.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 261.jpg =====
+Positive cells: 128
+Negative cells: 45
+Total cells: 173
+Ki-67 Calculation: (128 / 173) x 100
+Ki-67 Index: 73.99%
+
+===== 262.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 263.jpg =====
+Positive cells: 12
+Negative cells: 58
+Total cells: 70
+Ki-67 Calculation: (12 / 70) x 100
+Ki-67 Index: 17.14%
+
+===== 264.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 265.jpg =====
+Positive cells: 12
+Negative cells: 85
+Total cells: 97
+Ki-67 Calculation: (12 / 97) x 100
+Ki-67 Index: 12.37%
+
+===== 266.jpg =====
+Positive cells: 10  
+Negative cells: 58  
+Total cells: 68  
+Ki-67 Calculation: (10 / 68) x 100  
+Ki-67 Index: 14.71%
+
+===== 267.jpg =====
+Positive cells: 12
+Negative cells: 58
+Total cells: 70
+Ki-67 Calculation: (12 / 70) x 100
+Ki-67 Index: 17.14%
+
+===== 268.jpg =====
+Positive cells: 14
+Negative cells: 58
+Total cells: 72
+Ki-67 Calculation: (14 / 72) x 100
+Ki-67 Index: 19.44%
+
+===== 269.jpg =====
+Positive cells: 18
+Negative cells: 32
+Total cells: 50
+Ki-67 Calculation: (18 / 50) x 100
+Ki-67 Index: 36.00%
+
+===== 27.jpg =====
+Positive cells: 23
+Negative cells: 18
+Total cells: 41
+Ki-67 Calculation: (23 / 41) x 100
+Ki-67 Index: 56.10%
+
+===== 270.jpg =====
+Positive cells: 12  
+Negative cells: 38  
+Total cells: 50  
+Ki-67 Calculation: (12 / 50) x 100  
+Ki-67 Index: 24.00%
+
+===== 271.jpg =====
+Positive cells: 8  
+Negative cells: 42  
+Total cells: 50  
+Ki-67 Calculation: (8 / 50) x 100  
+Ki-67 Index: 16.00%
+
+===== 272.jpg =====
+Positive cells: 18
+Negative cells: 42
+Total cells: 60
+Ki-67 Calculation: (18 / 60) x 100
+Ki-67 Index: 30.00%
+
+===== 273.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 274.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 275.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 276.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 277.jpg =====
+Positive cells: 10  
+Negative cells: 85  
+Total cells: 95  
+Ki-67 Calculation: (10 / 95) x 100  
+Ki-67 Index: 10.53%
+
+===== 278.jpg =====
+Positive cells: 5
+Negative cells: 48
+Total cells: 53
+Ki-67 Calculation: (5 / 53) x 100
+Ki-67 Index: 9.43%
+
+===== 279.jpg =====
+Positive cells: 14
+Negative cells: 82
+Total cells: 96
+Ki-67 Calculation: (14 / 96) x 100
+Ki-67 Index: 14.58%
+
+===== 28.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 280.jpg =====
+Positive cells: 12  
+Negative cells: 58  
+Total cells: 70  
+Ki-67 Calculation: (12 / 70) x 100  
+Ki-67 Index: 17.14%
+
+===== 281.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 282.jpg =====
+Positive cells: 25
+Negative cells: 108
+Total cells: 133
+Ki-67 Calculation: (25 / 133) x 100
+Ki-67 Index: 18.80%
+
+===== 283.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 284.jpg =====
+Positive cells: 24
+Negative cells: 58
+Total cells: 82
+Ki-67 Calculation: (24 / 82) x 100
+Ki-67 Index: 29.27%
+
+===== 285.jpg =====
+Positive cells: 14
+Negative cells: 82
+Total cells: 96
+Ki-67 Calculation: (14 / 96) x 100
+Ki-67 Index: 14.58%
+
+===== 286.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 287.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 288.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 289.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 29.jpg =====
+Positive cells: 8
+Negative cells: 120
+Total cells: 128
+Ki-67 Calculation: (8 / 128) x 100
+Ki-67 Index: 6.25%
+
+===== 290.jpg =====
+Positive cells: 24
+Negative cells: 85
+Total cells: 109
+Ki-67 Calculation: (24 / 109) x 100
+Ki-67 Index: 22.02%
+
+===== 291.jpg =====
+Positive cells: 10
+Negative cells: 85
+Total cells: 95
+Ki-67 Calculation: (10 / 95) x 100
+Ki-67 Index: 10.53%
+
+===== 292.jpg =====
+Positive cells: 8
+Negative cells: 52
+Total cells: 60
+Ki-67 Calculation: (8 / 60) x 100
+Ki-67 Index: 13.33%
+
+===== 293.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 294.jpg =====
+Positive cells: 8
+Negative cells: 92
+Total cells: 100
+Ki-67 Calculation: (8 / 100) x 100
+Ki-67 Index: 8.00%
+
+===== 295.jpg =====
+Positive cells: 12  
+Negative cells: 85  
+Total cells: 97  
+Ki-67 Calculation: (12 / 97) x 100  
+Ki-67 Index: 12.37%
+
+===== 296.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 297.jpg =====
+Positive cells: 12
+Negative cells: 58
+Total cells: 70
+Ki-67 Calculation: (12 / 70) x 100
+Ki-67 Index: 17.14%
+
+===== 298.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 299.jpg =====
+Positive cells: 12  
+Negative cells: 85  
+Total cells: 97  
+Ki-67 Calculation: (12 / 97) x 100  
+Ki-67 Index: 12.37%
+
+===== 3.jpg =====
+Positive cells: 18
+Negative cells: 0
+Total cells: 18
+Ki-67 Calculation: (18 / 18) x 100
+Ki-67 Index: 100.00%
+
+===== 30.jpg =====
+Positive cells: 42  
+Negative cells: 18  
+Total cells: 60  
+Ki-67 Calculation: (42 / 60) x 100  
+Ki-67 Index: 70.00%
+
+===== 300.jpg =====
+Positive cells: 8  
+Negative cells: 42  
+Total cells: 50  
+Ki-67 Calculation: (8 / 50) x 100  
+Ki-67 Index: 16.00%
+
+===== 301.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 302.jpg =====
+Positive cells: 12
+Negative cells: 85
+Total cells: 97
+Ki-67 Calculation: (12 / 97) x 100
+Ki-67 Index: 12.37%
+
+===== 303.jpg =====
+Positive cells: 18
+Negative cells: 92
+Total cells: 110
+Ki-67 Calculation: (18 / 110) x 100
+Ki-67 Index: 16.36%
+
+===== 304.jpg =====
+Positive cells: 10
+Negative cells: 85
+Total cells: 95
+Ki-67 Calculation: (10 / 95) x 100
+Ki-67 Index: 10.53%
+
+===== 305.jpg =====
+Positive cells: 120
+Negative cells: 80
+Total cells: 200
+Ki-67 Calculation: (120 / 200) x 100
+Ki-67 Index: 60.00%
+
+===== 306.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 307.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 308.jpg =====
+Positive cells: 42
+Negative cells: 108
+Total cells: 150
+Ki-67 Calculation: (42 / 150) x 100
+Ki-67 Index: 28.00%
+
+===== 309.jpg =====
+Positive cells: 18
+Negative cells: 92
+Total cells: 110
+Ki-67 Calculation: (18 / 110) x 100
+Ki-67 Index: 16.36%
+
+===== 31.jpg =====
+Positive cells: 48
+Negative cells: 52
+Total cells: 100
+Ki-67 Calculation: (48 / 100) x 100
+Ki-67 Index: 48.00%
+
+===== 310.jpg =====
+Positive cells: 18
+Negative cells: 92
+Total cells: 110
+Ki-67 Calculation: (18 / 110) x 100
+Ki-67 Index: 16.36%
+
+===== 311.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 312.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 313.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 314.jpg =====
+Positive cells: 28
+Negative cells: 45
+Total cells: 73
+Ki-67 Calculation: (28 / 73) x 100
+Ki-67 Index: 38.36%
+
+===== 315.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 316.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 317.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 318.jpg =====
+Positive cells: 12
+Negative cells: 38
+Total cells: 50
+Ki-67 Calculation: (12 / 50) x 100
+Ki-67 Index: 24.00%
+
+===== 319.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 32.jpg =====
+Positive cells: 48
+Negative cells: 52
+Total cells: 100
+Ki-67 Calculation: (48 / 100) x 100
+Ki-67 Index: 48.00%
+
+===== 320.jpg =====
+Positive cells: 10
+Negative cells: 85
+Total cells: 95
+Ki-67 Calculation: (10 / 95) x 100
+Ki-67 Index: 10.53%
+
+===== 321.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 322.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 323.jpg =====
+Positive cells: 14
+Negative cells: 58
+Total cells: 72
+Ki-67 Calculation: (14 / 72) x 100
+Ki-67 Index: 19.44%
+
+===== 324.jpg =====
+Positive cells: 14
+Negative cells: 58
+Total cells: 72
+Ki-67 Calculation: (14 / 72) x 100
+Ki-67 Index: 19.44%
+
+===== 325.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 326.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 327.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 328.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 329.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 33.jpg =====
+Positive cells: 42  
+Negative cells: 58  
+Total cells: 100  
+Ki-67 Calculation: (42 / 100) x 100  
+Ki-67 Index: 42.00%
+
+===== 330.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 331.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 332.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 333.jpg =====
+Positive cells: 12  
+Negative cells: 85  
+Total cells: 97  
+Ki-67 Calculation: (12 / 97) x 100  
+Ki-67 Index: 12.37%
+
+===== 334.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 335.jpg =====
+Positive cells: 10
+Negative cells: 85
+Total cells: 95
+Ki-67 Calculation: (10 / 95) x 100
+Ki-67 Index: 10.53%
+
+===== 336.jpg =====
+Positive cells: 24
+Negative cells: 38
+Total cells: 62
+Ki-67 Calculation: (24 / 62) x 100
+Ki-67 Index: 38.71%
+
+===== 337.jpg =====
+Positive cells: 18
+Negative cells: 42
+Total cells: 60
+Ki-67 Calculation: (18 / 60) x 100
+Ki-67 Index: 30.00%
+
+===== 338.jpg =====
+Positive cells: 28
+Negative cells: 35
+Total cells: 63
+Ki-67 Calculation: (28 / 63) x 100
+Ki-67 Index: 44.44%
+
+===== 339.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 34.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 340.jpg =====
+Positive cells: 58
+Negative cells: 24
+Total cells: 82
+Ki-67 Calculation: (58 / 82) x 100
+Ki-67 Index: 70.73%
+
+===== 341.jpg =====
+Positive cells: 0
+Negative cells: 125
+Total cells: 125
+Ki-67 Calculation: (0 / 125) x 100
+Ki-67 Index: 0.00%
+
+===== 342.jpg =====
+Positive cells: 5
+Negative cells: 108
+Total cells: 113
+Ki-67 Calculation: (5 / 113) x 100
+Ki-67 Index: 4.42%
+
+===== 343.jpg =====
+Positive cells: 5
+Negative cells: 40
+Total cells: 45
+Ki-67 Calculation: (5 / 45) x 100
+Ki-67 Index: 11.11%
+
+===== 344.jpg =====
+Positive cells: 14
+Negative cells: 82
+Total cells: 96
+Ki-67 Calculation: (14 / 96) x 100
+Ki-67 Index: 14.58%
+
+===== 345.jpg =====
+Positive cells: 8  
+Negative cells: 52  
+Total cells: 60  
+Ki-67 Calculation: (8 / 60) x 100  
+Ki-67 Index: 13.33%
+
+===== 346.jpg =====
+Positive cells: 8  
+Negative cells: 42  
+Total cells: 50  
+Ki-67 Calculation: (8 / 50) x 100  
+Ki-67 Index: 16.00%
+
+===== 347.jpg =====
+Positive cells: 8
+Negative cells: 52
+Total cells: 60
+Ki-67 Calculation: (8 / 60) x 100
+Ki-67 Index: 13.33%
+
+===== 348.jpg =====
+Positive cells: 10  
+Negative cells: 45  
+Total cells: 55  
+Ki-67 Calculation: (10 / 55) x 100  
+Ki-67 Index: 18.18%
+
+===== 349.jpg =====
+Positive cells: 5
+Negative cells: 28
+Total cells: 33
+Ki-67 Calculation: (5 / 33) x 100
+Ki-67 Index: 15.15%
+
+===== 35.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 350.jpg =====
+Positive cells: 14
+Negative cells: 38
+Total cells: 52
+Ki-67 Calculation: (14 / 52) x 100
+Ki-67 Index: 26.92%
+
+===== 351.jpg =====
+Positive cells: 10
+Negative cells: 95
+Total cells: 105
+Ki-67 Calculation: (10 / 105) x 100
+Ki-67 Index: 9.52%
+
+===== 352.jpg =====
+Positive cells: 12
+Negative cells: 85
+Total cells: 97
+Ki-67 Calculation: (12 / 97) x 100
+Ki-67 Index: 12.37%
+
+===== 353.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 354.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 355.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 356.jpg =====
+Positive cells: 12
+Negative cells: 58
+Total cells: 70
+Ki-67 Calculation: (12 / 70) x 100
+Ki-67 Index: 17.14%
+
+===== 357.jpg =====
+Positive cells: 14
+Negative cells: 58
+Total cells: 72
+Ki-67 Calculation: (14 / 72) x 100
+Ki-67 Index: 19.44%
+
+===== 358.jpg =====
+Positive cells: 28
+Negative cells: 52
+Total cells: 80
+Ki-67 Calculation: (28 / 80) x 100
+Ki-67 Index: 35.00%
+
+===== 359.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 36.jpg =====
+Positive cells: 42
+Negative cells: 158
+Total cells: 200
+Ki-67 Calculation: (42 / 200) x 100
+Ki-67 Index: 21.00%
+
+===== 360.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 361.jpg =====
+Positive cells: 18
+Negative cells: 92
+Total cells: 110
+Ki-67 Calculation: (18 / 110) x 100
+Ki-67 Index: 16.36%
+
+===== 362.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 363.jpg =====
+Positive cells: 14
+Negative cells: 82
+Total cells: 96
+Ki-67 Calculation: (14 / 96) x 100
+Ki-67 Index: 14.58%
+
+===== 364.jpg =====
+Positive cells: 18
+Negative cells: 92
+Total cells: 110
+Ki-67 Calculation: (18 / 110) x 100
+Ki-67 Index: 16.36%
+
+===== 365.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 366.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 367.jpg =====
+Positive cells: 0
+Negative cells: 150
+Total cells: 150
+Ki-67 Calculation: (0 / 150) x 100
+Ki-67 Index: 0.00%
+
+===== 368.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 369.jpg =====
+Positive cells: 14
+Negative cells: 82
+Total cells: 96
+Ki-67 Calculation: (14 / 96) x 100
+Ki-67 Index: 14.58%
+
+===== 37.jpg =====
+Positive cells: 42
+Negative cells: 158
+Total cells: 200
+Ki-67 Calculation: (42 / 200) x 100
+Ki-67 Index: 21.00%
+
+===== 370.jpg =====
+Positive cells: 10
+Negative cells: 95
+Total cells: 105
+Ki-67 Calculation: (10 / 105) x 100
+Ki-67 Index: 9.52%
+
+===== 371.jpg =====
+Positive cells: 8
+Negative cells: 102
+Total cells: 110
+Ki-67 Calculation: (8 / 110) x 100
+Ki-67 Index: 7.27%
+
+===== 372.jpg =====
+Positive cells: 2  
+Negative cells: 148  
+Total cells: 150  
+Ki-67 Calculation: (2 / 150) x 100  
+Ki-67 Index: 1.33%
+
+===== 373.jpg =====
+Positive cells: 24
+Negative cells: 150
+Total cells: 174
+Ki-67 Calculation: (24 / 174) x 100
+Ki-67 Index: 13.80%
+
+===== 374.jpg =====
+Positive cells: 28
+Negative cells: 195
+Total cells: 223
+Ki-67 Calculation: (28 / 223) x 100
+Ki-67 Index: 12.56%
+
+===== 375.jpg =====
+Positive cells: 12  
+Negative cells: 85  
+Total cells: 97  
+Ki-67 Calculation: (12 / 97) x 100  
+Ki-67 Index: 12.37%
+
+===== 376.jpg =====
+Positive cells: 10
+Negative cells: 85
+Total cells: 95
+Ki-67 Calculation: (10 / 95) x 100
+Ki-67 Index: 10.53%
+
+===== 377.jpg =====
+Positive cells: 12
+Negative cells: 98
+Total cells: 110
+Ki-67 Calculation: (12 / 110) x 100
+Ki-67 Index: 10.91%
+
+===== 378.jpg =====
+Positive cells: 0
+Negative cells: 150
+Total cells: 150
+Ki-67 Calculation: (0 / 150) x 100
+Ki-67 Index: 0.00%
+
+===== 379.jpg =====
+Positive cells: 0
+Negative cells: 125
+Total cells: 125
+Ki-67 Calculation: (0 / 125) x 100
+Ki-67 Index: 0.00%
+
+===== 38.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 380.jpg =====
+Positive cells: 2  
+Negative cells: 108  
+Total cells: 110  
+Ki-67 Calculation: (2 / 110) x 100  
+Ki-67 Index: 1.82%
+
+===== 381.jpg =====
+Positive cells: 1  
+Negative cells: 98  
+Total cells: 99  
+Ki-67 Calculation: (1 / 99) x 100  
+Ki-67 Index: 1.01%
+
+===== 382.jpg =====
+Positive cells: 12
+Negative cells: 98
+Total cells: 110
+Ki-67 Calculation: (12 / 110) x 100
+Ki-67 Index: 10.91%
+
+===== 383.jpg =====
+Positive cells: 5
+Negative cells: 120
+Total cells: 125
+Ki-67 Calculation: (5 / 125) x 100
+Ki-67 Index: 4.00%
+
+===== 384.jpg =====
+Positive cells: 10
+Negative cells: 95
+Total cells: 105
+Ki-67 Calculation: (10 / 105) x 100
+Ki-67 Index: 9.52%
+
+===== 385.jpg =====
+Positive cells: 5
+Negative cells: 108
+Total cells: 113
+Ki-67 Calculation: (5 / 113) x 100
+Ki-67 Index: 4.42%
+
+===== 386.jpg =====
+Positive cells: 8
+Negative cells: 120
+Total cells: 128
+Ki-67 Calculation: (8 / 128) x 100
+Ki-67 Index: 6.25%
+
+===== 387.jpg =====
+Positive cells: 3  
+Negative cells: 25  
+Total cells: 28  
+Ki-67 Calculation: (3 / 28) x 100  
+Ki-67 Index: 10.71%
+
+===== 388.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 389.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 39.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 390.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 391.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 392.jpg =====
+Positive cells: 42
+Negative cells: 108
+Total cells: 150
+Ki-67 Calculation: (42 / 150) x 100
+Ki-67 Index: 28.00%
+
+===== 393.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 394.jpg =====
+Positive cells: 14
+Negative cells: 82
+Total cells: 96
+Ki-67 Calculation: (14 / 96) x 100
+Ki-67 Index: 14.58%
+
+===== 395.jpg =====
+Positive cells: 18
+Negative cells: 120
+Total cells: 138
+Ki-67 Calculation: (18 / 138) x 100
+Ki-67 Index: 13.04%
+
+===== 396.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 397.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 398.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 399.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 4.jpg =====
+Positive cells: 38
+Negative cells: 12
+Total cells: 50
+Ki-67 Calculation: (38 / 50) x 100
+Ki-67 Index: 76.00%
+
+===== 40.jpg =====
+Positive cells: 32
+Negative cells: 148
+Total cells: 180
+Ki-67 Calculation: (32 / 180) x 100
+Ki-67 Index: 17.78%
+
+===== 400.jpg =====
+Positive cells: 12
+Negative cells: 88
+Total cells: 100
+Ki-67 Calculation: (12 / 100) x 100
+Ki-67 Index: 12.00%
+
+===== 401.jpg =====
+Positive cells: 12  
+Negative cells: 98  
+Total cells: 110  
+Ki-67 Calculation: (12 / 110) x 100  
+Ki-67 Index: 10.91%
+
+===== 41.jpg =====
+Positive cells: 24
+Negative cells: 108
+Total cells: 132
+Ki-67 Calculation: (24 / 132) x 100
+Ki-67 Index: 18.18%
+
+===== 42.jpg =====
+Positive cells: 28
+Negative cells: 145
+Total cells: 173
+Ki-67 Calculation: (28 / 173) x 100
+Ki-67 Index: 16.19%
+
+===== 43.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 44.jpg =====
+Positive cells: 28
+Negative cells: 52
+Total cells: 80
+Ki-67 Calculation: (28 / 80) x 100
+Ki-67 Index: 35.00%
+
+===== 45.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 46.jpg =====
+Positive cells: 42  
+Negative cells: 58  
+Total cells: 100  
+Ki-67 Calculation: (42 / 100) x 100  
+Ki-67 Index: 42.00%
+
+===== 47.jpg =====
+Positive cells: 32
+Negative cells: 58
+Total cells: 90
+Ki-67 Calculation: (32 / 90) x 100
+Ki-67 Index: 35.56%
+
+===== 48.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 49.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%
+
+===== 5.jpg =====
+Positive cells: 32  
+Negative cells: 0  
+Total cells: 32  
+Ki-67 Calculation: (32 / 32) x 100  
+Ki-67 Index: 100.00%
+
+===== 50.jpg =====
+Positive cells: 58
+Negative cells: 42
+Total cells: 100
+Ki-67 Calculation: (58 / 100) x 100
+Ki-67 Index: 58.00%
+
+===== 51.jpg =====
+Positive cells: 58
+Negative cells: 42
+Total cells: 100
+Ki-67 Calculation: (58 / 100) x 100
+Ki-67 Index: 58.00%
+
+===== 52.jpg =====
+Positive cells: 58
+Negative cells: 12
+Total cells: 70
+Ki-67 Calculation: (58 / 70) x 100
+Ki-67 Index: 82.86%
+
+===== 53.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 54.jpg =====
+Positive cells: 120
+Negative cells: 30
+Total cells: 150
+Ki-67 Calculation: (120 / 150) x 100
+Ki-67 Index: 80.00%
+
+===== 55.jpg =====
+Positive cells: 18
+Negative cells: 20
+Total cells: 38
+Ki-67 Calculation: (18 / 38) x 100
+Ki-67 Index: 47.37%
+
+===== 56.jpg =====
+Positive cells: 32
+Negative cells: 48
+Total cells: 80
+Ki-67 Calculation: (32 / 80) x 100
+Ki-67 Index: 40.00%
+
+===== 57.jpg =====
+Positive cells: 42  
+Negative cells: 18  
+Total cells: 60  
+Ki-67 Calculation: (42 / 60) x 100  
+Ki-67 Index: 70.00%
+
+===== 58.jpg =====
+Positive cells: 42  
+Negative cells: 38  
+Total cells: 80  
+Ki-67 Calculation: (42 / 80) x 100  
+Ki-67 Index: 52.50%
+
+===== 59.jpg =====
+Positive cells: 38
+Negative cells: 24
+Total cells: 62
+Ki-67 Calculation: (38 / 62) x 100
+Ki-67 Index: 61.29%
+
+===== 6.jpg =====
+Positive cells: 32
+Negative cells: 18
+Total cells: 50
+Ki-67 Calculation: (32 / 50) x 100
+Ki-67 Index: 64.00%
+
+===== 60.jpg =====
+Positive cells: 42
+Negative cells: 38
+Total cells: 80
+Ki-67 Calculation: (42 / 80) x 100
+Ki-67 Index: 52.50%
+
+===== 61.jpg =====
+Positive cells: 58
+Negative cells: 42
+Total cells: 100
+Ki-67 Calculation: (58 / 100) x 100
+Ki-67 Index: 58.00%
+
+===== 62.jpg =====
+Positive cells: 42
+Negative cells: 38
+Total cells: 80
+Ki-67 Calculation: (42 / 80) x 100
+Ki-67 Index: 52.50%
+
+===== 63.jpg =====
+Positive cells: 58
+Negative cells: 12
+Total cells: 70
+Ki-67 Calculation: (58 / 70) x 100
+Ki-67 Index: 82.86%
+
+===== 64.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 65.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 66.jpg =====
+Positive cells: 18
+Negative cells: 52
+Total cells: 70
+Ki-67 Calculation: (18 / 70) x 100
+Ki-67 Index: 25.71%
+
+===== 67.jpg =====
+Positive cells: 28
+Negative cells: 52
+Total cells: 80
+Ki-67 Calculation: (28 / 80) x 100
+Ki-67 Index: 35.00%
+
+===== 68.jpg =====
+Positive cells: 28
+Negative cells: 45
+Total cells: 73
+Ki-67 Calculation: (28 / 73) x 100
+Ki-67 Index: 38.36%
+
+===== 69.jpg =====
+Positive cells: 18
+Negative cells: 92
+Total cells: 110
+Ki-67 Calculation: (18 / 110) x 100
+Ki-67 Index: 16.36%
+
+===== 7.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 70.jpg =====
+Positive cells: 28
+Negative cells: 45
+Total cells: 73
+Ki-67 Calculation: (28 / 73) x 100
+Ki-67 Index: 38.36%
+
+===== 71.jpg =====
+Positive cells: 25
+Negative cells: 10
+Total cells: 35
+Ki-67 Calculation: (25 / 35) x 100
+Ki-67 Index: 71.43%
+
+===== 72.jpg =====
+Positive cells: 32
+Negative cells: 18
+Total cells: 50
+Ki-67 Calculation: (32 / 50) x 100
+Ki-67 Index: 64.00%
+
+===== 73.jpg =====
+Positive cells: 18
+Negative cells: 25
+Total cells: 43
+Ki-67 Calculation: (18 / 43) x 100
+Ki-67 Index: 41.86%
+
+===== 74.jpg =====
+Positive cells: 48
+Negative cells: 52
+Total cells: 100
+Ki-67 Calculation: (48 / 100) x 100
+Ki-67 Index: 48.00%
+
+===== 75.jpg =====
+Positive cells: 58
+Negative cells: 42
+Total cells: 100
+Ki-67 Calculation: (58 / 100) x 100
+Ki-67 Index: 58.00%
+
+===== 76.jpg =====
+Positive cells: 42
+Negative cells: 58
+Total cells: 100
+Ki-67 Calculation: (42 / 100) x 100
+Ki-67 Index: 42.00%
+
+===== 77.jpg =====
+Positive cells: 48
+Negative cells: 102
+Total cells: 150
+Ki-67 Calculation: (48 / 150) x 100
+Ki-67 Index: 32.00%
+
+===== 78.jpg =====
+Positive cells: 128
+Negative cells: 145
+Total cells: 273
+Ki-67 Calculation: (128 / 273) x 100
+Ki-67 Index: 46.90%
+
+===== 79.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 8.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 80.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 81.jpg =====
+Positive cells: 28
+Negative cells: 52
+Total cells: 80
+Ki-67 Calculation: (28 / 80) x 100
+Ki-67 Index: 35.00%
+
+===== 82.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 83.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 84.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 85.jpg =====
+Positive cells: 28
+Negative cells: 105
+Total cells: 133
+Ki-67 Calculation: (28 / 133) x 100
+Ki-67 Index: 21.05%
+
+===== 86.jpg =====
+Positive cells: 28
+Negative cells: 54
+Total cells: 82
+Ki-67 Calculation: (28 / 82) x 100
+Ki-67 Index: 34.15%
+
+===== 87.jpg =====
+Positive cells: 14
+Negative cells: 23
+Total cells: 37
+Ki-67 Calculation: (14 / 37) x 100
+Ki-67 Index: 37.84%
+
+===== 88.jpg =====
+Positive cells: 42  
+Negative cells: 18  
+Total cells: 60  
+Ki-67 Calculation: (42 / 60) x 100  
+Ki-67 Index: 70.00%
+
+===== 89.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 9.jpg =====
+Positive cells: 18
+Negative cells: 25
+Total cells: 43
+Ki-67 Calculation: (18 / 43) x 100
+Ki-67 Index: 41.86%
+
+===== 90.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 91.jpg =====
+Positive cells: 28
+Negative cells: 35
+Total cells: 63
+Ki-67 Calculation: (28 / 63) x 100
+Ki-67 Index: 44.44%
+
+===== 92.jpg =====
+Positive cells: 32
+Negative cells: 18
+Total cells: 50
+Ki-67 Calculation: (32 / 50) x 100
+Ki-67 Index: 64.00%
+
+===== 93.jpg =====
+Positive cells: 42
+Negative cells: 18
+Total cells: 60
+Ki-67 Calculation: (42 / 60) x 100
+Ki-67 Index: 70.00%
+
+===== 94.jpg =====
+Positive cells: 42  
+Negative cells: 18  
+Total cells: 60  
+Ki-67 Calculation: (42 / 60) x 100  
+Ki-67 Index: 70.00%
+
+===== 95.jpg =====
+Positive cells: 42  
+Negative cells: 38  
+Total cells: 80  
+Ki-67 Calculation: (42 / 80) x 100  
+Ki-67 Index: 52.50%
+
+===== 96.jpg =====
+Positive cells: 28
+Negative cells: 15
+Total cells: 43
+Ki-67 Calculation: (28 / 43) x 100
+Ki-67 Index: 65.12%
+
+===== 97.jpg =====
+Positive cells: 42  
+Negative cells: 18  
+Total cells: 60  
+Ki-67 Calculation: (42 / 60) x 100  
+Ki-67 Index: 70.00%
+
+===== 98.jpg =====
+Positive cells: 42  
+Negative cells: 38  
+Total cells: 80  
+Ki-67 Calculation: (42 / 80) x 100  
+Ki-67 Index: 52.50%
+
+===== 99.jpg =====
+Positive cells: 38
+Negative cells: 52
+Total cells: 90
+Ki-67 Calculation: (38 / 90) x 100
+Ki-67 Index: 42.22%

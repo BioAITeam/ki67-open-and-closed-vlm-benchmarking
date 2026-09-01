@@ -1,0 +1,126 @@
+{
+  "state": "passed",
+  "completed_utc": "2026-08-24T17:50:59.899137+00:00",
+  "config": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/config/experiment.json",
+  "model_dir": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/models/Qwen3-VL-32B-Instruct",
+  "train_samples": 2128,
+  "validation_samples": 464,
+  "loss_scope": "assistant response tokens only",
+  "checks": [
+    {
+      "split": "train",
+      "manifest_index": 0,
+      "sample_id": "shidc_b_ki_67:train:p16_0338_6",
+      "sequence_tokens": 831,
+      "supervised_tokens": 95,
+      "pixel_values_shape": [
+        196,
+        1536
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "split": "train",
+      "manifest_index": 1064,
+      "sample_id": "bcdata:train:281",
+      "sequence_tokens": 832,
+      "supervised_tokens": 96,
+      "pixel_values_shape": [
+        196,
+        1536
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "split": "train",
+      "manifest_index": 2127,
+      "sample_id": "shidc_b_ki_67:train:p20_0139_12",
+      "sequence_tokens": 832,
+      "supervised_tokens": 96,
+      "pixel_values_shape": [
+        196,
+        1536
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "split": "validation",
+      "manifest_index": 0,
+      "sample_id": "bcdata:validation:35",
+      "sequence_tokens": 831,
+      "supervised_tokens": 95,
+      "pixel_values_shape": [
+        196,
+        1536
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "split": "validation",
+      "manifest_index": 232,
+      "sample_id": "shidc_b_ki_67:validation:p22_0027_8",
+      "sequence_tokens": 829,
+      "supervised_tokens": 93,
+      "pixel_values_shape": [
+        196,
+        1536
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          14,
+          14
+        ]
+      ]
+    },
+    {
+      "split": "validation",
+      "manifest_index": 463,
+      "sample_id": "shidc_b_ki_67:validation:p5_0272_6",
+      "sequence_tokens": 832,
+      "supervised_tokens": 96,
+      "pixel_values_shape": [
+        196,
+        1536
+      ],
+      "image_grid_thw": [
+        [
+          1,
+          14,
+          14
+        ]
+      ]
+    }
+  ],
+  "packages": {
+    "torch": "2.5.1+cu121",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "bitsandbytes": "0.47.0",
+    "accelerate": "1.7.0"
+  }
+}

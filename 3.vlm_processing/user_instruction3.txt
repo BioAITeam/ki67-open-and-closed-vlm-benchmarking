@@ -1,0 +1,1 @@
+Apply the systematic region-by-region counting protocol to this Ki-67-stained breast histopathology image. Return only the five required output lines with the positive, negative, and total tumor-cell counts, the positive-to-total calculation, and the Ki-67 index.

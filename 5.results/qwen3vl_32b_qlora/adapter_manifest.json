@@ -1,0 +1,16 @@
+{
+  "base_model": "Qwen/Qwen3-VL-32B-Instruct",
+  "base_model_path": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/models/Qwen3-VL-32B-Instruct",
+  "adapter_path": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs/final_adapter",
+  "adapter_model": {
+    "file": "adapter_model.safetensors",
+    "size_bytes": 79767880,
+    "sha256": "bc14a7afa1e58c5cd5f3434641c4897b29cc10d19ff558c2d6697eebb22de26d"
+  },
+  "adapter_config": {
+    "file": "adapter_config.json",
+    "size_bytes": 942,
+    "sha256": "f6c3359e5bd26304720800d8cbeb43ac2b4df6a03bb1da052430236caa4a076f"
+  },
+  "storage": "The model and adapter weights are stored in the dedicated QLoRA environment and are not duplicated in the repository results directory."
+}

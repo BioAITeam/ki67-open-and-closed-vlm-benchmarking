@@ -288,13 +288,19 @@ Ki-67 Index = (Positive cells / Total cells) x 100
 Therefore, the Ki-67 index is estimated to be 90.10%.
 
 ===== 116.jpg =====
-The image presents a microscopic view of a histological section with immunohistochemistry staining. The background of the image is white, providing a stark contrast to the brown and blue stained cells.
+The image presents a close-up view of breast tissue stained with Ki-67, an immunohistochemical marker used in the diagnosis and management of breast cancer. The tissue is composed of numerous small cells scattered throughout the image. These cells exhibit varying shades of brown, indicating different stages of cell division.
 
-Upon close examination, there are approximately 50 brown cells scattered throughout the image. These cells appear to be positive for the Ki-67 marker, indicating that they are in active cell division or growth phase.
+To calculate the Ki-67 index, we need to count the number of cells exhibiting brown nuclear staining (Ki-67 positive) and those without such staining (Ki-67 negative). The formula for calculating the Ki-67 index is:
 
-In addition to the brown cells, there are also around 20 blue cells visible in the image. These cells are negative for the Ki-67 marker, suggesting that they are in a resting or quiescent state.
+Ki-67 Index = (Number of positive cells / (Number of positive cells + Number of negative cells)) x 100
 
-To calculate the Ki-67 index, we need to divide the number of positive cells by the total number of cells and multiply it by 100. In this case, the formula would be: (Positive cells / Total cells) x 100 = (50 / (50 + 20)) x 100 = 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+Based on the image, there are approximately 15 Ki-67 positive cells and 85 Ki-67 negative cells. Therefore, the Ki-67 index would be calculated as follows:
+
+Ki-67 Index = (15 / (15 + 85)) x 100 = 15.00%
+
+This means that approximately 15% of the cells in this breast tissue sample exhibit Ki-67 positive staining, indicating a high proliferation rate and potentially an aggressive tumor.
+
+Please note that this is a simulated academic exercise for research purposes only, and not intended for clinical or diagnostic use.
 
 ===== 117.jpg =====
 The image presents a microscopic view of a histological section with immunohistochemistry staining. The background of the image is white, speckled with black dots that represent cell nuclei.

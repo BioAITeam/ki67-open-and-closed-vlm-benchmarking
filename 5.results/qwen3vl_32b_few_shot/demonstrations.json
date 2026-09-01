@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "demonstrations": [
+    {
+      "source_dataset": "bcdata",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/610.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/610.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p14_0071_7.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p14_0071_7.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/49.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/49.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p3_0224_10.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p3_0224_10.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/507.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/507.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p16_0340_5.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p16_0340_5.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/180.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/180.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p12_0126_2.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p12_0126_2.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/562.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/562.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p18_0141_2.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p18_0141_2.json"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/598.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/bcdata/598.json"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p17_0194_11.jpg",
+      "annotation": "5.results/qwen3vl_32b_few_shot/demonstrations/shid/p17_0194_11.json"
+    }
+  ]
+}

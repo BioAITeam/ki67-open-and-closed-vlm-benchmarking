@@ -1,3 +1,5 @@
+"""Evaluate two Ki-67 datasets and plot their confusion matrices."""
+
 from __future__ import annotations
 import argparse
 import math
@@ -18,7 +20,7 @@ def ki67_to_class(val: float, low: float, mid: float) -> int:
 
 def read_ground_truth(path: Path) -> pd.DataFrame:
     if not path.exists():
-        sys.exit(f"[ERROR] ground-truth file not found → {path}")
+        sys.exit(f"[ERROR] ground-truth file not found: {path}")
     df = pd.read_excel(path, engine="openpyxl")
     if "image" not in df.columns:
         df = df.rename(columns={"image_name": "image"})
@@ -29,7 +31,7 @@ def read_ground_truth(path: Path) -> pd.DataFrame:
 
 def read_predictions(path: Path) -> pd.DataFrame:
     if not path.exists():
-        sys.exit(f"[ERROR] prediction file not found → {path}")
+        sys.exit(f"[ERROR] prediction file not found: {path}")
     df = pd.read_csv(path)
     if "image" not in df.columns:
         df = df.rename(columns={"image_name": "image"})
@@ -86,7 +88,7 @@ def save_conf_matrix_grid(
     elif cols is None:
         cols = math.ceil(n / rows)
     if rows * cols < n:
-        sys.exit(f"[ERROR] grid {rows}×{cols} cannot fit {n} matrices")
+        sys.exit(f"[ERROR] grid {rows}x{cols} cannot fit {n} matrices")
 
     fig, axes = plt.subplots(
         rows, cols,
@@ -134,13 +136,13 @@ def save_conf_matrix_grid(
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_path, format="pdf", bbox_inches="tight")
-    print(f"[INFO] confusion-matrix grid saved → {out_path.resolve()}\n")
+    print(f"[INFO] confusion-matrix grid saved: {out_path.resolve()}\n")
 
 def print_single_report(name: str, low: float, mid: float,
                         m: Dict[str, float | List | pd.DataFrame]) -> None:
     classes = ["low", "medium", "high"]
     print(f"\n====================  {name}  ====================")
-    print(f"Cut-offs: low < {low} , {low} ≤ medium < {mid} , high ≥ {mid}")
+    print(f"Cut-offs: low < {low}, {low} <= medium < {mid}, high >= {mid}")
     print(f"Accuracy               : {m['accuracy']:.4f}")
     print(f"Macro Precision        : {m['macro_precision']:.4f}")
     print(f"Macro Recall           : {m['macro_recall']:.4f}")
@@ -176,10 +178,8 @@ def build_parser() -> argparse.ArgumentParser:
         formatter_class=argparse.RawDescriptionHelpFormatter,
         description=__doc__,
     )
-    # MODIFIED: exactly 2 GT files
     p.add_argument("--gt", required=True, nargs=2, type=Path,
                    help="Two ground-truth Excel files: GT1 GT2")
-    # MODIFIED: exactly 4 prediction files (2 per GT)
     p.add_argument("--pred", required=True, nargs=4, type=Path,
                    help="Four prediction CSVs: P1 P2 P3 P4 (P1,P2 for GT1; P3,P4 for GT2)")
     p.add_argument("--labels", type=str,

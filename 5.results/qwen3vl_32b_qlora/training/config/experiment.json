@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "experiment_name": "qwen3vl_32b_qlora_bcdata_shid_3epochs",
+  "purpose": "supervised_qlora_adaptation_with_independent_validation",
+  "seed": 64,
+  "timezone": "America/Santiago",
+  "physical_gpu": 3,
+  "runtime_root": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora",
+  "model_id": "Qwen/Qwen3-VL-32B-Instruct",
+  "model_dir": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/models/Qwen3-VL-32B-Instruct",
+  "checkpoint_dir": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs",
+  "experiment_root": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs",
+  "report_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/reports",
+  "log_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/logs",
+  "state_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/state",
+  "inventory_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/inventory",
+  "system_prompt": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/3.vlm_processing/system_prompt1.txt",
+  "user_prompt": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/3.vlm_processing/user_prompt1.txt",
+  "manifests": {
+    "train": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/data/train_manifest.json",
+    "validation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/data/validation_manifest.json"
+  },
+  "expected_counts": {
+    "train": 2128,
+    "validation": 464
+  },
+  "datasets": {
+    "bcdata": {
+      "display_name": "BCData",
+      "train_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train",
+      "validation_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/validation",
+      "test_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/test",
+      "expected_train": 803,
+      "expected_validation": 133,
+      "expected_test": 402
+    },
+    "shidc_b_ki_67": {
+      "display_name": "SHIDC-B-Ki-67",
+      "train_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train",
+      "validation_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Validation",
+      "test_dir": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Test",
+      "expected_train": 1325,
+      "expected_validation": 331,
+      "expected_test": 700
+    }
+  },
+  "training": {
+    "epochs": 3.0,
+    "learning_rate": 0.0001,
+    "batch_size": 1,
+    "eval_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "max_length": 1536,
+    "min_pixels": 3136,
+    "max_pixels": 50176,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "warmup_ratio": 0.1,
+    "weight_decay": 0.01,
+    "logging_steps": 1,
+    "save_total_limit": 3,
+    "validation_status_interval": 5,
+    "max_gpu_memory": "47GiB"
+  }
+}

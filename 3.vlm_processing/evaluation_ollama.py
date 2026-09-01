@@ -1,207 +1,923 @@
-import os, re, csv, json, time, base64, argparse, sys
-from datetime import datetime
-from pathlib import Path
-from typing import Tuple, List, Union, Set
-import matplotlib.pyplot as plt
+from __future__ import annotations
+
+import argparse
+import base64
+import csv
+import hashlib
+import json
+import os
+import platform
+import re
+import sys
+import time
 import traceback
-import ollama
+from datetime import datetime, timezone
+from importlib import metadata
+from pathlib import Path
+from typing import Any
 
-THIS_DIR = Path(__file__).parent
-DEFAULT_MODEL = "qwen2.5vl:32b" 
+import matplotlib
+import requests
 
-def extract_predicted_index(txt: str) -> float:
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+from prediction_parser import (
+    Ki67Prediction,
+    extract_predicted_index,
+    format_prediction_log,
+)
+
+
+THIS_DIR = Path(__file__).resolve().parent
+DEFAULT_HOST = os.environ.get("OLLAMA_HOST", "http://127.0.0.1:11434")
+DEFAULT_MODEL = "qwen3-vl-32b-instruct"
+DEFAULT_SEED = 64
+DEFAULT_TEMPERATURE = 0.0
+DEFAULT_NUM_PREDICT = 1024
+DEFAULT_TIMEOUT_SEC = float(os.environ.get("OLLAMA_TIMEOUT_SEC", "900"))
+DEFAULT_MAX_ATTEMPTS = 3
+IMAGE_SUFFIXES = {".jpg", ".jpeg", ".png"}
+CSV_FIELDS = [
+    "image",
+    "predicted",
+    "true",
+    "prompt_tokens",
+    "completion_tokens",
+    "total_tokens",
+    "response_time_sec",
+    "done_reason",
+    "predicted_positive_cells",
+    "predicted_negative_cells",
+    "predicted_total_cells",
+    "true_positive_cells",
+    "true_negative_cells",
+    "true_total_cells",
+    "server_total_time_sec",
+    "server_load_time_sec",
+    "server_prompt_eval_time_sec",
+    "server_generation_time_sec",
+    "completion_tokens_per_sec",
+    "attempt_count",
+    "seed",
+    "temperature",
+    "prompt_set",
+    "response_sha256",
+]
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def package_version(package_name: str) -> str:
     try:
-        match = re.search(r"\{.*\}", txt, re.DOTALL)
-        if match:
-            data = json.loads(match.group())
-            return float(data.get("ki67_index", -1.0))
-    except Exception:
-        pass
+        return metadata.version(package_name)
+    except metadata.PackageNotFoundError:
+        return "unknown"
 
-    vals = re.findall(r"([0-9]+(?:\.[0-9]+)?)\s*%", txt)
-    if vals:
-        return float(vals[-1])
-    
-    nums = re.findall(r"(\d+(?:\.\d+)?)", txt)
-    if nums:
-        candidate = float(nums[-1])
-        if 0 <= candidate <= 100:
-            return candidate
 
-    raise ValueError("Ki-67 value not found.")
+def sha256_bytes(value: bytes) -> str:
+    return hashlib.sha256(value).hexdigest()
 
-def calculate_true_index(json_path: Path) -> float:
-    with json_path.open(encoding="utf-8") as f:
-        data: List[dict] = json.load(f)
-    pos = sum(1 for c in data if c.get("label_id") == 1)
-    neg = sum(1 for c in data if c.get("label_id") == 2)
-    return round((pos / (pos + neg)) * 100, 2) if pos + neg else 0.0
 
-def encode_image(img: Path) -> str: 
-    return base64.b64encode(img.read_bytes()).decode()
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as file_obj:
+        for chunk in iter(lambda: file_obj.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
 
-def predict_with_ollama(img: Path, model_name: str) -> Tuple[float, str, dict, float]:
-    base_dir = Path(__file__).parent
-    sys_path = base_dir / "system_prompt.txt"
-    usr_path = base_dir / "user_prompt.txt"
 
-    if not sys_path.exists() or not usr_path.exists():
-        raise FileNotFoundError("Error: Missing system_prompt.txt or user_prompt.txt files")
-
-    system_content = sys_path.read_text(encoding="utf-8").strip()
-    user_content = usr_path.read_text(encoding="utf-8").strip()
-    b64 = encode_image(img)
-    start_time = time.time()
-    
-    rsp = ollama.chat(
-        model=model_name,
-        messages=[
-            {"role": "system", "content": system_content},
-            {"role": "user",   "content": user_content, "images": [b64]},
-        ],
-        options={
-            "temperature": 0, 
-            "seed": 64, 
-            "num_predict": 1024,  
-        },
+def write_json_atomic(path: Path, value: Any) -> None:
+    temporary = path.with_name(f"{path.name}.tmp")
+    temporary.write_text(
+        json.dumps(value, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
     )
-    
-    duration_sec = time.time() - start_time
-    txt = rsp['message']['content']
-    
-    stats = rsp if isinstance(rsp, dict) else {}
+    temporary.replace(path)
 
-    return extract_predicted_index(txt), txt, stats, duration_sec
 
-def main(dataset: Path,
-         model_name: str,
-         parent_out: Union[Path, None] = None,
-         resume_dir: Union[Path, None] = None,
-         pause_sec: float = 0.0) -> None:
+def calculate_ground_truth(annotation_path: Path) -> dict[str, int | float]:
+    annotations = json.loads(annotation_path.read_text(encoding="utf-8"))
+    positive = sum(1 for item in annotations if item.get("label_id") == 1)
+    negative = sum(1 for item in annotations if item.get("label_id") == 2)
+    total = positive + negative
+    index = round((positive / total) * 100, 2) if total else 0.0
+    return {
+        "positive_cells": positive,
+        "negative_cells": negative,
+        "total_cells": total,
+        "index_percent": index,
+    }
 
-    safe_model = model_name.replace("/", "_").replace(":", "_")
-    
-    if resume_dir:
-        out_dir = resume_dir.resolve()
+
+def parse_predicted_counts(content: str) -> dict[str, int | None]:
+    patterns = {
+        "positive_cells": r"(?:immuno)?positive\s+(?:cells|nuclei)",
+        "negative_cells": r"(?:immuno)?negative\s+(?:cells|nuclei)",
+    }
+    values: dict[str, int | None] = {}
+    for key, pattern in patterns.items():
+        matches = re.findall(
+            rf"\b{pattern}\s*:\s*(?:approximately\s*)?(\d+)\b",
+            content,
+            flags=re.IGNORECASE,
+        )
+        values[key] = int(matches[-1]) if matches else None
+    positive = values["positive_cells"]
+    negative = values["negative_cells"]
+    values["total_cells"] = (
+        positive + negative
+        if positive is not None and negative is not None
+        else None
+    )
+    return values
+
+
+def instruction_paths(instruction_set: int) -> tuple[Path, Path]:
+    system_path = THIS_DIR / f"system_instruction{instruction_set}.txt"
+    user_path = THIS_DIR / f"user_instruction{instruction_set}.txt"
+    if not system_path.is_file() or not user_path.is_file():
+        raise FileNotFoundError(
+            f"Clinical instruction set {instruction_set} is incomplete: "
+            f"{system_path}, {user_path}"
+        )
+    return system_path, user_path
+
+
+def select_images(dataset: Path, image_names: list[str] | None) -> list[Path]:
+    if image_names is None:
+        images = sorted(
+            path
+            for path in dataset.iterdir()
+            if path.is_file() and path.suffix.lower() in IMAGE_SUFFIXES
+        )
     else:
-        ts = datetime.now().strftime("%d_%m_%Y_%H_%M_%S")
-        base = parent_out.resolve() if parent_out else THIS_DIR
-        out_dir = base / f"output_ollama_{safe_model}_{ts}"
-        out_dir.mkdir(parents=True, exist_ok=True)
+        if len(image_names) != len(set(image_names)):
+            raise ValueError("--image values must not be repeated")
+        images = []
+        for name in image_names:
+            if Path(name).name != name:
+                raise ValueError(f"--image must be a file name: {name}")
+            image = (dataset / name).resolve()
+            if not image.is_file():
+                raise FileNotFoundError(f"Image not found: {image}")
+            if image.suffix.lower() not in IMAGE_SUFFIXES:
+                raise ValueError(f"Unsupported image extension: {image.suffix}")
+            images.append(image)
+    if not images:
+        raise RuntimeError(f"No supported images found in {dataset}")
+    return images
 
-    log_path  = out_dir / "ki67_log.txt"
-    csv_path  = out_dir / "ki67_results.csv"
-    llm_path  = out_dir / "llm_responses.txt"
-    plot_path = out_dir / f"ki67_pred_vs_true_{safe_model}.png"
 
-    processed: Set[str] = set()
-    if csv_path.exists():
-        with csv_path.open(encoding="utf-8") as f:
-            next(f, None)
-            processed = {row.split(",")[0].strip().lower() for row in f if row.strip()}
+def dataset_sha256(dataset: Path, images: list[Path]) -> str:
+    digest = hashlib.sha256()
+    for image in images:
+        annotation = dataset / f"{image.stem}.json"
+        for path in (image, annotation):
+            digest.update(path.relative_to(dataset).as_posix().encode("utf-8"))
+            digest.update(b"\0")
+            if path.is_file():
+                digest.update(sha256_file(path).encode("ascii"))
+            else:
+                digest.update(b"MISSING")
+            digest.update(b"\0")
+    return digest.hexdigest()
 
-    images  = sorted(p for p in dataset.iterdir() if p.suffix.lower() in {".jpg", ".jpeg", ".png"})
-    pending = [p for p in images if p.name.lower() not in processed]
 
-    print(f"--- Starting evaluation with model: {model_name} ---")
-    print(f"--- Pending images: {len(pending)} ---")
+def normalized_host(host: str) -> str:
+    return host.rstrip("/")
 
-    with log_path.open("a", encoding="utf-8") as logf, \
-         csv_path.open("a", newline="", encoding="utf-8") as csvf:
 
-        writer = csv.writer(csvf)
-        if csv_path.stat().st_size == 0:
-            writer.writerow([
-                "image", "predicted", "true",
-                "prompt_tokens", "completion_tokens", "total_tokens",
-                "response_time_sec"
-            ])
-            csvf.flush()
+def response_content(data: dict[str, Any]) -> str:
+    message = data.get("message") or {}
+    content = message.get("content") if isinstance(message, dict) else None
+    return "" if content is None else str(content)
 
-        trues: List[float] = []
-        preds: List[float] = []
 
-        for idx, img in enumerate(pending, 1):
-            fname = img.name
-            json_path = dataset / f"{img.stem}.json"
-            
-            if not json_path.is_file():
-                print(f"[WARN] {fname}: JSON missing - skipping")
-                continue
-                
-            try:
-                true_val = calculate_true_index(json_path)
-                pred_val, resp_text, stats, duration = predict_with_ollama(img, model_name)
+def model_observation(
+    session: requests.Session,
+    host: str,
+    model_name: str,
+    timeout_sec: float,
+) -> dict[str, Any]:
+    response = session.get(f"{host}/api/tags", timeout=timeout_sec)
+    response.raise_for_status()
+    payload = response.json()
+    records = payload.get("models") or []
+    by_name: dict[str, dict[str, Any]] = {}
+    for record in records:
+        for key in ("name", "model"):
+            value = record.get(key)
+            if value:
+                by_name[str(value)] = record
+    candidates = [model_name]
+    if ":" not in model_name:
+        candidates.append(f"{model_name}:latest")
+    resolved = next((name for name in candidates if name in by_name), None)
+    if resolved is None:
+        raise RuntimeError(
+            f"Model '{model_name}' is not available at {host}. "
+            f"Visible models: {', '.join(sorted(by_name)) or 'none'}"
+        )
+    show_response = session.post(
+        f"{host}/api/show",
+        json={"model": resolved},
+        timeout=timeout_sec,
+    )
+    show_response.raise_for_status()
+    return {
+        "resolved_model": resolved,
+        "selected_model": by_name[resolved],
+        "model_show": show_response.json(),
+        "visible_model_ids": sorted(by_name),
+    }
 
-                with llm_path.open("a", encoding="utf-8") as rf:
-                    rf.write(f"\n===== {fname} =====\n{resp_text}\n")
 
-                logf.write(
-                    f"image:{fname}, predicted:{pred_val:.2f}, true:{true_val:.2f}, time:{duration:.2f}s\n"
+def identity_sha256(identity: dict[str, Any]) -> str:
+    serialized = json.dumps(
+        identity, ensure_ascii=True, separators=(",", ":"), sort_keys=True
+    ).encode("utf-8")
+    return sha256_bytes(serialized)
+
+
+def prepare_run_config(
+    path: Path,
+    identity: dict[str, Any],
+    observation: dict[str, Any],
+) -> tuple[dict[str, Any], str]:
+    fingerprint = identity_sha256(identity)
+    invocation = {
+        "started_at_utc": utc_now(),
+        "command": [sys.executable, *sys.argv],
+        "server_observation": observation,
+    }
+    if path.exists():
+        config = json.loads(path.read_text(encoding="utf-8"))
+        if config.get("identity_sha256") != fingerprint:
+            raise RuntimeError(
+                "Run configuration does not match the existing output "
+                f"directory: {path.parent}"
+            )
+        config.setdefault("invocations", []).append(invocation)
+        config["status"] = "running"
+        config["last_started_at_utc"] = invocation["started_at_utc"]
+    else:
+        config = {
+            "schema_version": 2,
+            "identity": identity,
+            "identity_sha256": fingerprint,
+            "invocations": [invocation],
+            "status": "running",
+            "created_at_utc": invocation["started_at_utc"],
+            "last_started_at_utc": invocation["started_at_utc"],
+        }
+    write_json_atomic(path, config)
+    return config, fingerprint
+
+
+def build_payload(
+    image: Path,
+    model_name: str,
+    system_prompt: str,
+    user_prompt: str,
+    temperature: float,
+    seed: int,
+    num_predict: int,
+    num_ctx: int | None,
+    num_gpu: int | None,
+    think: bool,
+) -> dict[str, Any]:
+    options: dict[str, Any] = {
+        "temperature": temperature,
+        "seed": seed,
+        "num_predict": num_predict,
+    }
+    if num_ctx is not None:
+        options["num_ctx"] = num_ctx
+    if num_gpu is not None:
+        options["num_gpu"] = num_gpu
+    return {
+        "model": model_name,
+        "messages": [
+            {"role": "system", "content": system_prompt},
+            {
+                "role": "user",
+                "content": user_prompt,
+                "images": [
+                    base64.b64encode(image.read_bytes()).decode("ascii")
+                ],
+            },
+        ],
+        "think": think,
+        "stream": False,
+        "options": options,
+    }
+
+
+def run_image(
+    session: requests.Session,
+    host: str,
+    image: Path,
+    annotation: Path,
+    response_path: Path,
+    failure_path: Path,
+    model_name: str,
+    system_prompt: str,
+    user_prompt: str,
+    prompt_set: int,
+    temperature: float,
+    seed: int,
+    num_predict: int,
+    num_ctx: int | None,
+    num_gpu: int | None,
+    think: bool,
+    timeout_sec: float,
+    max_attempts: int,
+    run_fingerprint: str,
+    execution: dict[str, Any],
+) -> dict[str, Any]:
+    image_bytes = image.read_bytes()
+    truth = calculate_ground_truth(annotation)
+    payload = build_payload(
+        image=image,
+        model_name=model_name,
+        system_prompt=system_prompt,
+        user_prompt=user_prompt,
+        temperature=temperature,
+        seed=seed,
+        num_predict=num_predict,
+        num_ctx=num_ctx,
+        num_gpu=num_gpu,
+        think=think,
+    )
+    attempts: list[dict[str, Any]] = []
+    last_response: dict[str, Any] | None = None
+
+    for attempt in range(1, max_attempts + 1):
+        attempt_record: dict[str, Any] = {
+            "attempt": attempt,
+            "started_at_utc": utc_now(),
+        }
+        started = time.monotonic()
+        try:
+            response = session.post(
+                f"{host}/api/chat", json=payload, timeout=timeout_sec
+            )
+            elapsed = time.monotonic() - started
+            attempt_record["elapsed_seconds"] = elapsed
+            attempt_record["http_status"] = response.status_code
+            attempt_record["response_headers"] = dict(response.headers)
+            response.raise_for_status()
+            data = response.json()
+            last_response = data
+            content = response_content(data)
+            if not content.strip():
+                raise RuntimeError(
+                    "Ollama returned empty final content; thinking content is not parsed"
                 )
-                logf.flush()
-                
-                prompt_toks = stats.get('prompt_eval_count', 0) if isinstance(stats, dict) else 0
-                comp_toks   = stats.get('eval_count', 0) if isinstance(stats, dict) else 0
+            prediction = extract_predicted_index(content)
+            attempt_record["parse_reason"] = prediction.reason
+            if prediction.reason == "value_not_found":
+                raise ValueError("The response does not contain a Ki-67 value")
+            attempts.append(attempt_record)
+            counts = parse_predicted_counts(content)
+            data["evaluation_metadata"] = {
+                "run_identity_sha256": run_fingerprint,
+                "engine": "ollama",
+                "image": image.name,
+                "image_sha256": sha256_bytes(image_bytes),
+                "annotation_sha256": sha256_file(annotation),
+                "ground_truth": truth,
+                "prediction": {
+                    "index_percent": prediction.value,
+                    "parser_reason": prediction.reason,
+                    "parser_raw_value": prediction.raw_value,
+                    **counts,
+                },
+                "elapsed_seconds": elapsed,
+                "attempt_count": attempt,
+                "attempts": attempts,
+                "request": {
+                    "model": model_name,
+                    "temperature": temperature,
+                    "seed": seed,
+                    "num_predict": num_predict,
+                    "num_ctx": num_ctx,
+                    "num_gpu": num_gpu,
+                    "think": think,
+                    "stream": False,
+                    "prompt_set": prompt_set,
+                    "multimodal_order": "system_then_user_text_with_native_image",
+                },
+                "execution": execution,
+                "completed_at_utc": utc_now(),
+            }
+            write_json_atomic(response_path, data)
+            return data
+        except Exception as exc:
+            attempt_record.setdefault(
+                "elapsed_seconds", time.monotonic() - started
+            )
+            attempt_record["error"] = f"{type(exc).__name__}: {exc}"
+            if not attempts or attempts[-1].get("attempt") != attempt:
+                attempts.append(attempt_record)
+            if attempt < max_attempts:
+                time.sleep(min(2 ** (attempt - 1), 15))
+                continue
+            failure = {
+                "engine": "ollama",
+                "image": image.name,
+                "attempts": attempts,
+                "last_response": last_response,
+                "failed_at_utc": utc_now(),
+            }
+            write_json_atomic(failure_path, failure)
+            raise RuntimeError(
+                f"Failed {image.name} after {attempt} attempts"
+            ) from exc
+    raise AssertionError("unreachable")
 
-                writer.writerow([
-                    fname, f"{pred_val:.2f}", f"{true_val:.2f}",
-                    prompt_toks, comp_toks,
-                    prompt_toks + comp_toks,
-                    f"{duration:.4f}"
-                ])
-                csvf.flush()
 
-                if pred_val >= 0:
-                    trues.append(true_val)
-                    preds.append(pred_val)
-                
-                print(f"[OK] {idx}/{len(pending)} {fname} -> Pred: {pred_val}% (Time: {duration:.1f}s)")
+def read_successful_records(
+    output_dir: Path,
+    images: list[Path],
+    run_fingerprint: str,
+) -> list[dict[str, Any]]:
+    records: list[dict[str, Any]] = []
+    for image in images:
+        path = output_dir / "responses" / f"{image.stem}.json"
+        if not path.is_file():
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            record_metadata = data["evaluation_metadata"]
+            if (
+                record_metadata.get("run_identity_sha256") != run_fingerprint
+                or record_metadata.get("image") != image.name
+                or record_metadata.get("prediction", {}).get("parser_reason")
+                == "value_not_found"
+            ):
+                continue
+            response_content(data)
+            records.append(data)
+        except (KeyError, TypeError, ValueError, json.JSONDecodeError):
+            continue
+    return records
 
-            except Exception as e:
-                print(f"[ERROR] {fname}: {e}")
 
-            if pause_sec:
-                time.sleep(pause_sec)
+def duration_seconds(data: dict[str, Any], key: str) -> float | str:
+    value = data.get(key)
+    if isinstance(value, (int, float)):
+        return float(value) / 1_000_000_000
+    return ""
 
-    if trues and preds:
-        plt.figure(figsize=(6, 6))
-        plt.scatter(trues, preds, marker="x", alpha=0.7)
-        plt.plot([0, 100], [0, 100], "r--", linewidth=1)
-        plt.xlabel("True Ki-67 (%)")
-        plt.ylabel("Predicted Ki-67 (%)")
-        plt.title(f"Ki-67 Predicted vs True ({model_name})")
-        plt.tight_layout()
-        plt.savefig(plot_path, dpi=300)
-        plt.close()
+
+def csv_row(data: dict[str, Any]) -> dict[str, Any]:
+    record_metadata = data["evaluation_metadata"]
+    prediction = record_metadata["prediction"]
+    truth = record_metadata["ground_truth"]
+    request = record_metadata["request"]
+    content = response_content(data)
+    elapsed = float(record_metadata["elapsed_seconds"])
+    prompt_tokens = int(data.get("prompt_eval_count") or 0)
+    completion_tokens = int(data.get("eval_count") or 0)
+    eval_duration = data.get("eval_duration")
+    if isinstance(eval_duration, (int, float)) and eval_duration > 0:
+        throughput = completion_tokens / (float(eval_duration) / 1_000_000_000)
+    else:
+        throughput = completion_tokens / elapsed if elapsed > 0 else 0.0
+    return {
+        "image": record_metadata["image"],
+        "predicted": f"{float(prediction['index_percent']):.2f}",
+        "true": f"{float(truth['index_percent']):.2f}",
+        "prompt_tokens": prompt_tokens,
+        "completion_tokens": completion_tokens,
+        "total_tokens": prompt_tokens + completion_tokens,
+        "response_time_sec": f"{elapsed:.6f}",
+        "done_reason": data.get("done_reason") or "",
+        "predicted_positive_cells": prediction.get("positive_cells"),
+        "predicted_negative_cells": prediction.get("negative_cells"),
+        "predicted_total_cells": prediction.get("total_cells"),
+        "true_positive_cells": truth["positive_cells"],
+        "true_negative_cells": truth["negative_cells"],
+        "true_total_cells": truth["total_cells"],
+        "server_total_time_sec": duration_seconds(data, "total_duration"),
+        "server_load_time_sec": duration_seconds(data, "load_duration"),
+        "server_prompt_eval_time_sec": duration_seconds(
+            data, "prompt_eval_duration"
+        ),
+        "server_generation_time_sec": duration_seconds(data, "eval_duration"),
+        "completion_tokens_per_sec": f"{throughput:.6f}",
+        "attempt_count": record_metadata["attempt_count"],
+        "seed": request["seed"],
+        "temperature": request["temperature"],
+        "prompt_set": request["prompt_set"],
+        "response_sha256": sha256_bytes(content.encode("utf-8")),
+    }
+
+
+def write_aggregate_outputs(
+    output_dir: Path,
+    images: list[Path],
+    run_fingerprint: str,
+) -> list[dict[str, Any]]:
+    records = read_successful_records(output_dir, images, run_fingerprint)
+    csv_path = output_dir / "ki67_results.csv"
+    csv_temp = csv_path.with_name(f"{csv_path.name}.tmp")
+    with csv_temp.open("w", newline="", encoding="utf-8") as file_obj:
+        writer = csv.DictWriter(file_obj, fieldnames=CSV_FIELDS)
+        writer.writeheader()
+        writer.writerows(csv_row(data) for data in records)
+    csv_temp.replace(csv_path)
+
+    log_lines: list[str] = []
+    prediction_lines: list[str] = []
+    response_blocks: list[str] = []
+    for data in records:
+        record_metadata = data["evaluation_metadata"]
+        prediction_data = record_metadata["prediction"]
+        prediction = Ki67Prediction(
+            value=float(prediction_data["index_percent"]),
+            reason=prediction_data.get("parser_reason"),
+            raw_value=prediction_data.get("parser_raw_value"),
+        )
+        image_name = record_metadata["image"]
+        log_lines.append(
+            f"image:{image_name}, predicted:{prediction.value:.2f}, "
+            f"true:{float(record_metadata['ground_truth']['index_percent']):.2f}, "
+            f"time:{float(record_metadata['elapsed_seconds']):.2f}s"
+        )
+        prediction_line = format_prediction_log(image_name, prediction)
+        if prediction_line is not None:
+            prediction_lines.append(prediction_line)
+        response_blocks.append(
+            f"\n===== {image_name} =====\n{response_content(data)}\n"
+        )
+
+    text_outputs = {
+        "ki67_log.txt": "\n".join(log_lines) + ("\n" if log_lines else ""),
+        "ki67_log_prediction.txt": "\n".join(prediction_lines)
+        + ("\n" if prediction_lines else ""),
+        "llm_responses.txt": "".join(response_blocks),
+    }
+    for name, content in text_outputs.items():
+        path = output_dir / name
+        temporary = path.with_name(f"{path.name}.tmp")
+        temporary.write_text(content, encoding="utf-8")
+        temporary.replace(path)
+
+    progress = {
+        "completed": len(records),
+        "expected": len(images),
+        "percent": round(len(records) / len(images) * 100, 2),
+        "updated_at_utc": utc_now(),
+    }
+    write_json_atomic(output_dir / "progress.json", progress)
+    return records
+
+
+def write_plot(
+    output_dir: Path,
+    records: list[dict[str, Any]],
+    model_name: str,
+) -> None:
+    if not records:
+        return
+    true_values = [
+        float(data["evaluation_metadata"]["ground_truth"]["index_percent"])
+        for data in records
+    ]
+    predicted_values = [
+        float(data["evaluation_metadata"]["prediction"]["index_percent"])
+        for data in records
+    ]
+    safe_model = model_name.replace("/", "_").replace(":", "_")
+    plt.figure(figsize=(6, 6))
+    plt.scatter(true_values, predicted_values, marker="x", alpha=0.7)
+    plt.plot([0, 100], [0, 100], "r--", linewidth=1)
+    plt.xlabel("True Ki-67 (%)")
+    plt.ylabel("Predicted Ki-67 (%)")
+    plt.title(f"Ki-67 Predicted vs True ({model_name})")
+    plt.tight_layout()
+    plt.savefig(
+        output_dir / f"ki67_pred_vs_true_{safe_model}.png", dpi=300
+    )
+    plt.close()
+
+
+def output_directory(
+    model_name: str,
+    output_parent: Path | None,
+    resume_dir: Path | None,
+) -> Path:
+    if resume_dir is not None:
+        resolved = resume_dir.resolve()
+        if not resolved.is_dir():
+            raise FileNotFoundError(f"Output directory not found: {resolved}")
+        return resolved
+    base = output_parent.resolve() if output_parent else THIS_DIR
+    base.mkdir(parents=True, exist_ok=True)
+    safe_model = model_name.replace("/", "_").replace(":", "_")
+    timestamp = datetime.now().strftime("%d_%m_%Y_%H_%M_%S_%f")
+    resolved = base / f"output_ollama_{safe_model}_{timestamp}"
+    resolved.mkdir(parents=True)
+    return resolved
+
+
+def main(args: argparse.Namespace) -> Path:
+    dataset = Path(args.dataset).resolve()
+    if not dataset.is_dir():
+        raise FileNotFoundError(f"Dataset not found: {dataset}")
+    if args.temperature < 0:
+        raise ValueError("temperature must be non-negative")
+    if args.num_predict <= 0:
+        raise ValueError("num_predict must be greater than zero")
+    if args.timeout <= 0:
+        raise ValueError("timeout must be greater than zero")
+    if args.max_attempts <= 0:
+        raise ValueError("max_attempts must be greater than zero")
+    if args.pause < 0:
+        raise ValueError("pause must be non-negative")
+
+    output_parent = (
+        Path(args.output_parent).resolve() if args.output_parent else None
+    )
+    resume_dir = Path(args.resume).resolve() if args.resume else None
+    output_dir = output_directory(args.model, output_parent, resume_dir)
+    run_config_path = output_dir / "run_config.json"
+    if (
+        resume_dir is not None
+        and any(output_dir.iterdir())
+        and not run_config_path.is_file()
+    ):
+        raise RuntimeError(
+            "Cannot resume a non-empty legacy directory without run_config.json"
+        )
+    responses_dir = output_dir / "responses"
+    failures_dir = output_dir / "failures"
+    responses_dir.mkdir(exist_ok=True)
+    failures_dir.mkdir(exist_ok=True)
+
+    host = normalized_host(args.host)
+    session = requests.Session()
+    session.headers.update({"Content-Type": "application/json"})
+    observation = model_observation(
+        session=session,
+        host=host,
+        model_name=args.model,
+        timeout_sec=args.timeout,
+    )
+    system_path, user_path = instruction_paths(args.prompt_set)
+    system_prompt = system_path.read_text(encoding="utf-8").strip()
+    user_prompt = user_path.read_text(encoding="utf-8").strip()
+    images = select_images(dataset, args.image)
+
+    selected_model = observation["selected_model"]
+    model_show = observation["model_show"]
+    model_identity = {
+        "requested_name": args.model,
+        "resolved_name": observation["resolved_model"],
+        "digest": selected_model.get("digest"),
+        "size": selected_model.get("size"),
+        "details": selected_model.get("details"),
+        "capabilities": model_show.get("capabilities"),
+        "show_details": model_show.get("details"),
+    }
+    execution = {
+        "host": host,
+        "physical_gpu": args.physical_gpu,
+        "gpu_offload": args.gpu_offload,
+        "ollama_version": args.ollama_version,
+        "runtime_path": args.runtime_path,
+        "runtime_sha256": (
+            sha256_file(Path(args.runtime_path).resolve())
+            if args.runtime_path and Path(args.runtime_path).is_file()
+            else None
+        ),
+    }
+    identity = {
+        "engine": "ollama",
+        "dataset": {
+            "path": str(dataset),
+            "images": [image.name for image in images],
+            "image_count": len(images),
+            "sha256": dataset_sha256(dataset, images),
+        },
+        "model": model_identity,
+        "generation": {
+            "temperature": args.temperature,
+            "seed": args.seed,
+            "num_predict": args.num_predict,
+            "num_ctx": args.num_ctx,
+            "num_gpu": args.num_gpu,
+            "stream": False,
+            "thinking": args.think,
+        },
+        "prompts": {
+            "set": args.prompt_set,
+            "system_path": str(system_path),
+            "system_sha256": sha256_file(system_path),
+            "user_path": str(user_path),
+            "user_sha256": sha256_file(user_path),
+        },
+        "execution": execution,
+        "software": {
+            "python": platform.python_version(),
+            "python_executable": sys.executable,
+            "platform": platform.platform(),
+            "requests": package_version("requests"),
+        },
+        "artifacts_sha256": {
+            "evaluation_ollama.py": sha256_file(Path(__file__).resolve()),
+            "prediction_parser.py": sha256_file(
+                THIS_DIR / "prediction_parser.py"
+            ),
+        },
+    }
+    run_config, fingerprint = prepare_run_config(
+        run_config_path, identity, observation
+    )
+    records = write_aggregate_outputs(output_dir, images, fingerprint)
+    completed_names = {
+        data["evaluation_metadata"]["image"] for data in records
+    }
+    pending = [image for image in images if image.name not in completed_names]
+    failures: list[str] = []
+
+    print(f"--- Ollama endpoint: {host} ---", flush=True)
+    print(
+        f"--- Model: {args.model} ({observation['resolved_model']}) ---",
+        flush=True,
+    )
+    print(
+        "--- Configuration: "
+        f"temperature={args.temperature}, seed={args.seed}, "
+        f"num_predict={args.num_predict}, think={args.think}, "
+        f"instruction_set={args.prompt_set} ---",
+        flush=True,
+    )
+    print(
+        f"--- Images: expected={len(images)}, "
+        f"completed={len(records)}, pending={len(pending)} ---",
+        flush=True,
+    )
+
+    for ordinal, image in enumerate(pending, 1):
+        annotation = dataset / f"{image.stem}.json"
+        if not annotation.is_file():
+            failures.append(image.name)
+            write_json_atomic(
+                failures_dir / f"{image.stem}.json",
+                {
+                    "engine": "ollama",
+                    "image": image.name,
+                    "error": f"Annotation not found: {annotation}",
+                    "failed_at_utc": utc_now(),
+                },
+            )
+            print(f"[ERROR] {image.name}: annotation missing", flush=True)
+            continue
+        try:
+            data = run_image(
+                session=session,
+                host=host,
+                image=image,
+                annotation=annotation,
+                response_path=responses_dir / f"{image.stem}.json",
+                failure_path=failures_dir / f"{image.stem}.json",
+                model_name=args.model,
+                system_prompt=system_prompt,
+                user_prompt=user_prompt,
+                prompt_set=args.prompt_set,
+                temperature=args.temperature,
+                seed=args.seed,
+                num_predict=args.num_predict,
+                num_ctx=args.num_ctx,
+                num_gpu=args.num_gpu,
+                think=args.think,
+                timeout_sec=args.timeout,
+                max_attempts=args.max_attempts,
+                run_fingerprint=fingerprint,
+                execution=execution,
+            )
+            records = write_aggregate_outputs(output_dir, images, fingerprint)
+            result = data["evaluation_metadata"]
+            print(
+                f"[OK] {ordinal}/{len(pending)} {image.name} -> "
+                f"Pred: {float(result['prediction']['index_percent']):.2f}% "
+                f"(Time: {float(result['elapsed_seconds']):.2f}s)",
+                flush=True,
+            )
+        except Exception as exc:
+            failures.append(image.name)
+            print(f"[ERROR] {image.name}: {exc}", flush=True)
+        if args.pause:
+            time.sleep(args.pause)
+
+    records = write_aggregate_outputs(output_dir, images, fingerprint)
+    write_plot(output_dir, records, args.model)
+    completed_names = {
+        data["evaluation_metadata"]["image"] for data in records
+    }
+    missing = sorted(image.name for image in images if image.name not in completed_names)
+    run_config["last_finished_at_utc"] = utc_now()
+    run_config["result"] = {
+        "expected_images": len(images),
+        "completed_images": len(records),
+        "failures_this_invocation": failures,
+        "missing_images": missing,
+    }
+    run_config["status"] = "complete" if not missing else "incomplete"
+    write_json_atomic(run_config_path, run_config)
+    print(f"--- Output: {output_dir} ---", flush=True)
+    if missing:
+        raise RuntimeError(
+            f"Evaluation incomplete: {len(missing)} of {len(images)} images remain"
+        )
+    return output_dir
+
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(
+        description="Evaluate Ki-67 images with a local Ollama VLM."
+    )
+    parser.add_argument("dataset")
+    parser.add_argument("output_parent", nargs="?", default=None)
+    parser.add_argument("--model", default=DEFAULT_MODEL)
+    parser.add_argument("--host", default=DEFAULT_HOST)
+    parser.add_argument(
+        "--image",
+        action="append",
+        default=None,
+        help="Process one named image; repeat the option for a fixed subset.",
+    )
+    parser.add_argument("--resume")
+    parser.add_argument(
+        "--instruction-set",
+        dest="prompt_set",
+        type=int,
+        choices=(1, 2, 3),
+        default=1,
+        help="Clinical instruction set (1, 2, or 3).",
+    )
+    parser.add_argument(
+        "--prompt-set",
+        dest="prompt_set",
+        type=int,
+        choices=(1, 2, 3),
+        default=argparse.SUPPRESS,
+        help=argparse.SUPPRESS,
+    )
+    parser.add_argument("--temperature", type=float, default=DEFAULT_TEMPERATURE)
+    parser.add_argument("--seed", type=int, default=DEFAULT_SEED)
+    parser.add_argument(
+        "--num-predict",
+        "--max-tokens",
+        dest="num_predict",
+        type=int,
+        default=DEFAULT_NUM_PREDICT,
+    )
+    parser.add_argument("--num-ctx", type=int, default=None)
+    parser.add_argument("--num-gpu", type=int, default=None)
+    parser.add_argument(
+        "--think",
+        action=argparse.BooleanOptionalAction,
+        default=False,
+    )
+    parser.add_argument("--timeout", type=float, default=DEFAULT_TIMEOUT_SEC)
+    parser.add_argument(
+        "--max-attempts", type=int, default=DEFAULT_MAX_ATTEMPTS
+    )
+    parser.add_argument("--pause", type=float, default=0.0)
+    parser.add_argument("--gpu-offload", default=None)
+    parser.add_argument(
+        "--physical-gpu",
+        default=os.environ.get("BENCHMARK_GPU_PHYSICAL"),
+    )
+    parser.add_argument("--ollama-version", default=None)
+    parser.add_argument(
+        "--runtime-path", default=os.environ.get("OLLAMA_RUNTIME_PATH")
+    )
+    return parser.parse_args()
+
 
 if __name__ == "__main__":
-    error_log_path = THIS_DIR / "FATAL_ERROR_LOG.txt"
+    fatal_error_path: Path | None = None
     try:
-        if len(sys.argv) < 2:
-            print("Usage: python script.py <dataset_path> [output_path] [--model model_name]")
-            sys.exit(1)
-        
-        ap = argparse.ArgumentParser(add_help=False)
-        ap.add_argument("dataset")
-        ap.add_argument("output_parent", nargs="?", default=None)
-        ap.add_argument("--model", type=str, default=DEFAULT_MODEL)
-        ap.add_argument("--resume")
-        ap.add_argument("--pause", type=float, default=0.0)
-        args = ap.parse_args()
-
-        ds = Path(args.dataset).resolve()
-        if not ds.is_dir():
-            raise FileNotFoundError(f"Dataset not found: {ds}")
-
-        parent_dir = Path(args.output_parent).resolve() if args.output_parent else None
-        resume_dir = Path(args.resume).resolve() if args.resume else None
-
-        main(ds, args.model, parent_dir, resume_dir, args.pause)
-
+        arguments = parse_args()
+        if arguments.resume:
+            fatal_error_path = Path(arguments.resume).resolve() / "FATAL_ERROR_LOG.txt"
+        elif arguments.output_parent:
+            fatal_error_path = (
+                Path(arguments.output_parent).resolve() / "FATAL_ERROR_LOG.txt"
+            )
+        main(arguments)
     except Exception:
-        error_msg = traceback.format_exc()
-        print("\nCRITICAL FAILURE:\n", error_msg)
-        with error_log_path.open("w", encoding="utf-8") as f:
-            f.write(error_msg)
+        error_message = traceback.format_exc()
+        print(f"\nCRITICAL FAILURE:\n{error_message}", flush=True)
+        if fatal_error_path is not None:
+            fatal_error_path.parent.mkdir(parents=True, exist_ok=True)
+            fatal_error_path.write_text(error_message, encoding="utf-8")
         sys.exit(1)

@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "selection_method": "Within each source dataset and Ki-67 class, retain images with at least 50 labeled positive-plus-negative cells, sort by exact Ki-67 percentage and filename, and select the one-third and two-thirds positions.",
+  "class_thresholds": {
+    "low": "<16",
+    "medium": "16<=x<30",
+    "high": ">=30"
+  },
+  "minimum_total_cells": 50,
+  "source_inventory": {
+    "bcdata": {
+      "train_root": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train",
+      "test_root": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/test",
+      "eligible_count": 711,
+      "eligible_by_class": {
+        "low": 182,
+        "medium": 145,
+        "high": 384
+      }
+    },
+    "shid": {
+      "train_root": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train",
+      "test_root": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Test",
+      "eligible_count": 901,
+      "eligible_by_class": {
+        "low": 220,
+        "medium": 271,
+        "high": 410
+      }
+    }
+  },
+  "exact_test_image_sha256_overlap": [],
+  "demonstrations": [
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/610.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/610.json",
+      "class": "low",
+      "positive_cells": 10,
+      "negative_cells": 138,
+      "total_cells": 148,
+      "ki67_percent": 6.756756756756757,
+      "subject": null,
+      "selection_position": "lower_tertile",
+      "image_sha256": "e245e9db659672f9a46f43e306dda1e12933284c28da424c18cb9ff7b3d82064",
+      "annotation_sha256": "27560cba583a8939389d86b93e8a20b0a61f46654013f47e4f2f34049cf74705"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p14_0071_7.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p14_0071_7.json",
+      "class": "low",
+      "positive_cells": 5,
+      "negative_cells": 79,
+      "total_cells": 84,
+      "ki67_percent": 5.9523809523809526,
+      "subject": "p14",
+      "selection_position": "lower_tertile",
+      "image_sha256": "40478a66421a3d7602131e0061c4be7e64c35c19f9de40cbf5fff003e2c9b4aa",
+      "annotation_sha256": "1c5ab052178e9dff16bc4f13dbd8e14dd78a31c33aad9c985f90c7a20af299c1"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/49.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/49.json",
+      "class": "low",
+      "positive_cells": 22,
+      "negative_cells": 163,
+      "total_cells": 185,
+      "ki67_percent": 11.891891891891891,
+      "subject": null,
+      "selection_position": "upper_tertile",
+      "image_sha256": "5d8b80f03346778807c51b7cf74c1d2554f4702743c475c3222469526848ef8f",
+      "annotation_sha256": "d7b568ff8067df7c02119be2c79be5c7d5dfbb879b9975cef4809f6e6f31df02"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p3_0224_10.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p3_0224_10.json",
+      "class": "low",
+      "positive_cells": 6,
+      "negative_cells": 44,
+      "total_cells": 50,
+      "ki67_percent": 12.0,
+      "subject": "p3",
+      "selection_position": "upper_tertile",
+      "image_sha256": "969a0898cedf78e5ebe3bee9d70ca91fba7fe28a505439c15887f5af0a76c28c",
+      "annotation_sha256": "0cbd7c49209073f1c483297f4c59a2672fd89050d5a1c9a5a6a9aaf0926d738e"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/507.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/507.json",
+      "class": "medium",
+      "positive_cells": 37,
+      "negative_cells": 149,
+      "total_cells": 186,
+      "ki67_percent": 19.892473118279568,
+      "subject": null,
+      "selection_position": "lower_tertile",
+      "image_sha256": "35eac45d3db27faec375b369d72d85e00646a282f9b9b85eaf60d9bc8184d299",
+      "annotation_sha256": "e8c68778dc54c956ef2bf259f196ebe878b2f58dd1a08dc9a3bcfe7401350ae2"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p16_0340_5.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p16_0340_5.json",
+      "class": "medium",
+      "positive_cells": 14,
+      "negative_cells": 55,
+      "total_cells": 69,
+      "ki67_percent": 20.28985507246377,
+      "subject": "p16",
+      "selection_position": "lower_tertile",
+      "image_sha256": "d50805fa808a179683115a0693ae1f4ca2e86607e885ddb213ac09575ff17500",
+      "annotation_sha256": "39dbfb11e746ea96784db71ebc8f42da443cf63cba28ff8d82ba8ab8a9249be8"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/180.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/180.json",
+      "class": "medium",
+      "positive_cells": 26,
+      "negative_cells": 72,
+      "total_cells": 98,
+      "ki67_percent": 26.53061224489796,
+      "subject": null,
+      "selection_position": "upper_tertile",
+      "image_sha256": "0a7309f025472875b6c36f307031610e91d74e27ea92b3a702d91ae7625d7c40",
+      "annotation_sha256": "2db8de35975d49c351b84157504b8e0206dca6a0359ad225f0c47e21bb772fc5"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p12_0126_2.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p12_0126_2.json",
+      "class": "medium",
+      "positive_cells": 30,
+      "negative_cells": 89,
+      "total_cells": 119,
+      "ki67_percent": 25.210084033613445,
+      "subject": "p12",
+      "selection_position": "upper_tertile",
+      "image_sha256": "c138c7497ce60c4dee54bf6158ec35460644037646db8b4d790eac9ac5d359af",
+      "annotation_sha256": "556ee7389777d0ee63499c8e919ab64d5532fec02215d14fa8f50ed17d3ccb76"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/562.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/562.json",
+      "class": "high",
+      "positive_cells": 108,
+      "negative_cells": 142,
+      "total_cells": 250,
+      "ki67_percent": 43.2,
+      "subject": null,
+      "selection_position": "lower_tertile",
+      "image_sha256": "7745c73913de78d4a17af02cfc2ad42cd39f928425ff2195b02cb8ddd523b93b",
+      "annotation_sha256": "271d9f84190cfd15446da1bcdcc569b23ef64241e0e0845d25c61e282e22af77"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p18_0141_2.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p18_0141_2.json",
+      "class": "high",
+      "positive_cells": 51,
+      "negative_cells": 74,
+      "total_cells": 125,
+      "ki67_percent": 40.8,
+      "subject": "p18",
+      "selection_position": "lower_tertile",
+      "image_sha256": "bd69201b14fd0c34239ad5c0c3d514d2455ef1b7e45b5dbab04b9c3290b99fcc",
+      "annotation_sha256": "6ec7ddcf47c32b77c8fce8ca9f897ce60c532fd1635d175db37fd31be39624cf"
+    },
+    {
+      "source_dataset": "bcdata",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/598.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_BCData/3.data_processed/train/598.json",
+      "class": "high",
+      "positive_cells": 52,
+      "negative_cells": 37,
+      "total_cells": 89,
+      "ki67_percent": 58.42696629213483,
+      "subject": null,
+      "selection_position": "upper_tertile",
+      "image_sha256": "cd7b833ae1112b44551459a9393c72916f58bb679129bf4958eee4182e315457",
+      "annotation_sha256": "254742491d82fb94b396df012b28ee4b0a90bb74505a128e98447eff2571748b"
+    },
+    {
+      "source_dataset": "shid",
+      "image": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p17_0194_11.jpg",
+      "annotation": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/1.data_access/data_full_SHIDC-B-Ki-67/2.data_processed/Train/p17_0194_11.json",
+      "class": "high",
+      "positive_cells": 30,
+      "negative_cells": 23,
+      "total_cells": 53,
+      "ki67_percent": 56.60377358490566,
+      "subject": "p17",
+      "selection_position": "upper_tertile",
+      "image_sha256": "02256fa7b18af473f35c5f603b0bdbf693a241ff192c406e2aabe0dcaf75fc4f",
+      "annotation_sha256": "d3be544fe0368df924799c9e646952877f7832cf6279658f58f4389e771a7329"
+    }
+  ]
+}

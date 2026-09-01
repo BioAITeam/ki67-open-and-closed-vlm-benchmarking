@@ -2736,6 +2736,9 @@ Immunonegative cells: 210
 Ki-67 = (10 / (10 + 210)) x 100 = 4.55%
 Ki-67 Index: 4.55%
 
+===== p21_0259_5.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p21_0260_5.jpg =====
 Immunopositive cells: 6  
 Immunonegative cells: 13  
@@ -2937,6 +2940,9 @@ Immunopositive cells: 24
 Immunonegative cells: 14
 Ki-67 Index = (24 / (24 + 14)) x 100 = (24 / 38) x 100 = 63.16%
 Ki-67 Index: 63.16%
+
+===== p22_0028_9.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p22_0030_6.jpg =====
 Immunopositive cells: 35  

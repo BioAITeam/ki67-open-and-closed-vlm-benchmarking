@@ -1,3 +1,5 @@
+"""Evaluate Ki-67 classes and optionally plot confusion matrices."""
+
 from __future__ import annotations
 import argparse
 import math
@@ -9,56 +11,17 @@ import matplotlib.pyplot as plt
 import pandas as pd
 from sklearn.metrics import (accuracy_score,confusion_matrix,precision_recall_fscore_support,)
 
-USAGE_EXAMPLE = """
-────────────────────────  EXAMPLE USAGE FOR BCData ─────────────────────────
-python 4.utils/evaluate_ki67_classification.py \
- --gt 1.data_access/data_full_BCData_summary.xlsx \
- --pred \
-  5.results/gpt5.2/BCData/ki67_results.csv \
-  5.results/gpt5.1/BCData/ki67_results.csv \
-  5.results/gpt5-mini/BCData/ki67_results.csv \
-  5.results/gemini3-pro/BCData/ki67_results.csv \
-  5.results/grok-4-0709/BCData/ki67_results.csv \
-  5.results/haiku4.5/BCData/ki67_results.csv \
-  5.results/qwen3vl_32b/BCData/ki67_results.csv \
-  5.results/gemma3_27b/BCData/ki67_results.csv \
- --labels "GPT-5.2,GPT-5.1,GPT-5 mini,Gemini 3 Pro,\
-Grok-4,Claude Haiku 4.5,Qwen3-VL-32B,Gemma3-27B" \
- --low 16 --mid 30 \
- --cm-out 5.results/conf_matrix_grid_bcdata.pdf \
- --cm-rows 1 --cm-cols 8
-\n\n─────────────────────────────────────────────────────────────────────────
-────────────────────────  EXAMPLE USAGE FOR SHIDC-B-Ki-67 ───────────────────
-python 4.utils/evaluate_ki67_classification.py \
- --gt 1.data_access/data_full_SHIDC-B-Ki-67_summary.xlsx \
- --pred \
-  5.results/gpt5.2/SHIDC-B-Ki-67/ki67_results.csv \
-  5.results/gpt5.1/SHIDC-B-Ki-67/ki67_results.csv \
-  5.results/gpt5-mini/SHIDC-B-Ki-67/ki67_results.csv \
-  5.results/gemini3-pro/SHIDC-B-Ki-67/ki67_results.csv \
-  5.results/grok-4-0709/SHIDC-B-Ki-67/ki67_results.csv \
-  5.results/haiku4.5/SHIDC-B-Ki-67/ki67_results.csv \
-  5.results/qwen3vl_32b/SHIDC-B-Ki-67/ki67_results.csv \
-  5.results/gemma3_27b/SHIDC-B-Ki-67/ki67_results.csv \
- --labels "GPT-5.2,GPT-5.1,GPT-5 mini,Gemini 3 Pro,\
-Grok-4,Claude Haiku 4.5,Qwen3-VL-32B,Gemma3-27B" \
- --low 16 --mid 30 \
- --cm-out 5.results/conf_matrix_grid_shidc_b_ki67.pdf \
- --cm-rows 1 --cm-cols 8
-─────────────────────────────────────────────────────────────────────────────\n\n
-"""
-
 def ki67_to_class(val: float, low: float, mid: float) -> int:
     """Return 0/1/2 according to cut-offs."""
     if val < low:
-        return 0                          # low
-    if val < mid:                         # 16 ≤ val < 30
-        return 1                          # medium
-    return 2                              # high  (≥ 30) 
+        return 0
+    if val < mid:
+        return 1
+    return 2
 
 def read_ground_truth(path: Path) -> pd.DataFrame:
     if not path.exists():
-        sys.exit(f"[ERROR] ground-truth file not found → {path}")
+        sys.exit(f"[ERROR] ground-truth file not found: {path}")
     df = pd.read_excel(path, engine="openpyxl")
     if "image" not in df.columns:
         df = df.rename(columns={"image_name": "image"})
@@ -69,7 +32,7 @@ def read_ground_truth(path: Path) -> pd.DataFrame:
 
 def read_predictions(path: Path) -> pd.DataFrame:
     if not path.exists():
-        sys.exit(f"[ERROR] prediction file not found → {path}")
+        sys.exit(f"[ERROR] prediction file not found: {path}")
     df = pd.read_csv(path)
     if "image" not in df.columns:
         df = df.rename(columns={"image_name": "image"})
@@ -126,7 +89,7 @@ def save_conf_matrix_grid(
     elif cols is None:
         cols = math.ceil(n / rows)
     if rows * cols < n:
-        sys.exit(f"[ERROR] grid {rows}×{cols} cannot fit {n} matrices")
+        sys.exit(f"[ERROR] grid {rows}x{cols} cannot fit {n} matrices")
 
     # tighter horizontal spacing
     fig, axes = plt.subplots(
@@ -180,13 +143,13 @@ def save_conf_matrix_grid(
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(out_path, format="pdf", bbox_inches="tight")
-    print(f"[INFO] confusion-matrix grid saved → {out_path.resolve()}\n")
+    print(f"[INFO] confusion-matrix grid saved: {out_path.resolve()}\n")
 
 def print_single_report(name: str, low: float, mid: float,
                         m: Dict[str, float | List | pd.DataFrame]) -> None:
     classes = ["low", "medium", "high"]
     print(f"\n====================  {name}  ====================")
-    print(f"Cut-offs: low < {low} , {low} ≤ medium < {mid} , high ≥ {mid}")
+    print(f"Cut-offs: low < {low}, {low} <= medium < {mid}, high >= {mid}")
     print(f"Accuracy               : {m['accuracy']:.4f}")
     print(f"Macro Precision        : {m['macro_precision']:.4f}")
     print(f"Macro Recall           : {m['macro_recall']:.4f}")
@@ -220,7 +183,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
         prog="evaluate_ki67_classification",
         formatter_class=argparse.RawDescriptionHelpFormatter,
-        description=__doc__ + "\n" + USAGE_EXAMPLE,
+        description=__doc__,
     )
     p.add_argument("--gt",   required=True, type=Path, help="Ground-truth Excel file")
     p.add_argument("--pred", required=True, nargs="+", type=Path,
@@ -241,18 +204,16 @@ def build_parser() -> argparse.ArgumentParser:
 
 def validate_args(args: argparse.Namespace) -> None:
     if args.low <= 0 or args.mid <= 0:
-        sys.exit("[ERROR] --low and --mid must be > 0\n" + USAGE_EXAMPLE)
+        sys.exit("[ERROR] --low and --mid must be > 0")
     if args.low >= args.mid:
-        sys.exit("[ERROR] require low < mid (e.g. 16 30)\n" + USAGE_EXAMPLE)
+        sys.exit("[ERROR] require low < mid (e.g. 16 30)")
     if args.labels and len([x for x in args.labels.split(",") if x.strip()]) != len(args.pred):
-        sys.exit("[ERROR] number of --labels does not match --pred files\n"
-                 + USAGE_EXAMPLE)
+        sys.exit("[ERROR] number of --labels does not match --pred files")
 
 def main(argv=None):
     parser = build_parser()
     if argv is None and len(sys.argv) == 1:
         parser.print_help(sys.stderr)
-        sys.stderr.write(USAGE_EXAMPLE + "\n")
         sys.exit(1)
 
     args = parser.parse_args(argv)

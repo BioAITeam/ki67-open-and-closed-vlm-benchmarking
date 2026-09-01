@@ -1,4 +1,7 @@
 
+===== p10_0035_9.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p10_0036_3.jpg =====
 Immunopositive cells: 22  
 Immunonegative cells: 58  
@@ -33,6 +36,9 @@ Immunonegative cells: 34
 Ki-67 Index = (16 / (16 + 34)) x 100 = (16 / 50) x 100 = 32.00%  
 
 Ki-67 Index: 32.00%
+
+===== p10_0050_6.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p10_0052_7.jpg =====
 Immunopositive cells: 29  
@@ -138,6 +144,9 @@ Immunonegative cells: 98
 Ki-67 Index = (40 / (40 + 98)) x 100 = (40 / 138) x 100 = 28.99%  
 
 Ki-67 Index: 28.99%
+
+===== p10_0094_1.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p10_0098_5.jpg =====
 Immunopositive cells: 3  
@@ -391,6 +400,9 @@ Show the equation for calculous of Ki-67 with the real view values on the image:
 
 Ki-67 Index: 16.67%
 
+===== p12_0130_10.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p12_0130_11.jpg =====
 Immunopositive cells: 1  
 Immunonegative cells: 44  
@@ -481,6 +493,13 @@ Immunonegative cells: 98
 Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (16 / (16 + 98)) x 100  
 
 Ki-67 Index: 14.04%
+
+===== p12_0168_11.jpg =====
+Immunopositive cells: 2  
+Immunonegative cells: 34  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (2 / (2 + 34)) x 100  
+
+Ki-67 Index: 5.56%
 
 ===== p12_0168_2.jpg =====
 Immunopositive cells: 5  
@@ -1234,6 +1253,13 @@ Immunonegative cells: 34
 Ki-67 Index = (3 / (3 + 34)) x 100 = (3 / 37) x 100 = 8.11%  
 
 Ki-67 Index: 8.11%
+
+===== p15_0028_1.jpg =====
+Immunopositive cells: 0  
+Immunonegative cells: 28  
+Ki-67 Index = (0 / (0 + 28)) x 100 = 0.00%  
+
+Ki-67 Index: 0.00%
 
 ===== p15_0028_2.jpg =====
 Immunopositive cells: 10  
@@ -2075,6 +2101,9 @@ Ki-67 Index = (3 / (3 + 60)) x 100 = (3 / 63) x 100 = 4.76%
 
 Ki-67 Index: 4.76%
 
+===== p19_0115_5.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p19_0115_7.jpg =====
 Immunopositive cells: 7  
 Immunonegative cells: 166  
@@ -2793,6 +2822,9 @@ Ki-67 Index = (6 / (6 + 166)) x 100 = (6 / 172) x 100
 
 Ki-67 Index: 3.49%
 
+===== p21_0259_5.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p21_0260_6.jpg =====
 Immunopositive cells: 9  
 Immunonegative cells: 21  
@@ -2828,6 +2860,12 @@ Immunonegative cells: 34
 Ki-67 Index = (29 / (29 + 34)) x 100 = (29 / 63) x 100 = 46.03%  
 
 Ki-67 Index: 46.03%
+
+===== p21_0271_2.jpg =====
+Invalid image or does not contain evaluable cells.
+
+===== p21_0271_6.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p22_0004_6.jpg =====
 Immunopositive cells: 16  
@@ -2941,6 +2979,9 @@ Ki-67 Index = (9 / (9 + 34)) x 100 = (9 / 43) x 100
 
 Ki-67 Index: 20.93%
 
+===== p22_0020_5.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p22_0022_11.jpg =====
 Immunopositive cells: 16  
 Immunonegative cells: 34  
@@ -2989,6 +3030,9 @@ Immunonegative cells: 34
 Ki-67 Index = (29 / (29 + 34)) × 100 = (29 / 63) × 100 = 46.03%  
 
 Ki-67 Index: 46.03%
+
+===== p22_0028_9.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p22_0030_6.jpg =====
 Immunopositive cells: 40  
@@ -3186,6 +3230,9 @@ Ki-67 Index = (3 / (3 + 97)) x 100 = (3 / 100) x 100 = 3.00%
 
 Ki-67 Index: 3.00%
 
+===== p2_0225_6.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p2_0229_7.jpg =====
 Immunopositive cells: 9  
 Immunonegative cells: 65  
@@ -3305,6 +3352,13 @@ Ki-67 Index = (6 / (6 + 44)) x 100 = (6 / 50) x 100 = 12.00%
 
 Ki-67 Index: 12.00%
 
+===== p2_0295_8.jpg =====
+Immunopositive cells: 3  
+Immunonegative cells: 22  
+Show the equation for calculous of Ki-67 with the real view values on the image: Ki-67 Index = (3 / (3 + 22)) x 100  
+
+Ki-67 Index: 12.00%
+
 ===== p2_0301_3.jpg =====
 Immunopositive cells: 3  
 Immunonegative cells: 60  
@@ -3367,6 +3421,12 @@ Ki-67 Index = (1 / (1 + 98)) x 100 = (1 / 99) x 100
 
 Ki-67 Index: 1.01%
 
+===== p3_0242_1.jpg =====
+Invalid image or does not contain evaluable cells.
+
+===== p3_0242_10.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p3_0242_6.jpg =====
 Immunopositive cells: 1  
 Immunonegative cells: 98  
@@ -3380,6 +3440,9 @@ Immunonegative cells: 34
 Show the equation for calculous of Ki-67 with the real view values on the image: (1 / (1 + 34)) x 100  
 
 Ki-67 Index: 2.86%
+
+===== p3_0243_10.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p3_0243_9.jpg =====
 Immunopositive cells: 2  
@@ -3409,6 +3472,12 @@ Ki-67 Index = (10 / (10 + 34)) x 100 = (10 / 44) x 100 = 22.73%
 
 Ki-67 Index: 22.73%
 
+===== p3_0259_9.jpg =====
+Invalid image or does not contain evaluable cells.
+
+===== p3_0260_1.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p3_0261_6.jpg =====
 Immunopositive cells: 6  
 Immunonegative cells: 166  
@@ -3422,6 +3491,12 @@ Immunonegative cells: 34
 Ki-67 Index = (9 / (9 + 34)) x 100 = (9 / 43) x 100 = 20.93%  
 
 Ki-67 Index: 20.93%
+
+===== p3_0264_3.jpg =====
+Invalid image or does not contain evaluable cells.
+
+===== p3_0264_6.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p3_0264_7.jpg =====
 Immunopositive cells: 6  
@@ -4386,6 +4461,12 @@ Ki-67 Index = (0 / (0 + 98)) x 100 = 0.00%
 
 Ki-67 Index: 0.00%
 
+===== p8_0049_9.jpg =====
+Invalid image or does not contain evaluable cells.
+
+===== p8_0050_1.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p8_0050_2.jpg =====
 Immunopositive cells: 3  
 Immunonegative cells: 29  
@@ -4399,6 +4480,9 @@ Immunonegative cells: 26
 Ki-67 Index = (0 / (0 + 26)) × 100 = 0.00%  
 
 Ki-67 Index: 0.00%
+
+===== p8_0051_1.jpg =====
+Invalid image or does not contain evaluable cells.
 
 ===== p8_0054_11.jpg =====
 Immunopositive cells: 16  

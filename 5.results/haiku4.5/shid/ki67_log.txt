@@ -1,3 +1,4 @@
+image:p10_0035_9.jpg, predicted:0.00, true:33.33
 image:p10_0036_3.jpg, predicted:35.00, true:55.45
 image:p10_0042_7.jpg, predicted:28.00, true:46.00
 image:p10_0044_7.jpg, predicted:35.00, true:43.80
@@ -19,6 +20,7 @@ image:p10_0075_6.jpg, predicted:36.67, true:62.50
 image:p10_0078_3.jpg, predicted:21.67, true:46.15
 image:p10_0086_2.jpg, predicted:40.00, true:46.32
 image:p10_0090_6.jpg, predicted:45.71, true:51.13
+image:p10_0094_1.jpg, predicted:0.00, true:80.00
 image:p10_0098_5.jpg, predicted:9.68, true:12.50
 image:p10_0101_10.jpg, predicted:16.00, true:43.24
 image:p10_0102_10.jpg, predicted:24.00, true:48.72
@@ -211,6 +213,7 @@ image:p16_0361_7.jpg, predicted:30.00, true:70.97
 image:p16_0363_2.jpg, predicted:10.67, true:38.71
 image:p16_0366_10.jpg, predicted:14.55, true:6.67
 image:p16_0369_3.jpg, predicted:22.50, true:25.00
+image:p16_0373_11.jpg, predicted:0.00, true:21.88
 image:p16_0375_3.jpg, predicted:10.67, true:12.00
 image:p16_0376_11.jpg, predicted:17.14, true:36.11
 image:p16_0376_7.jpg, predicted:28.00, true:27.70
@@ -434,6 +437,7 @@ image:p22_0025_3.jpg, predicted:8.00, true:13.79
 image:p22_0026_8.jpg, predicted:16.00, true:60.00
 image:p22_0027_10.jpg, predicted:13.64, true:50.00
 image:p22_0027_6.jpg, predicted:38.00, true:67.69
+image:p22_0028_9.jpg, predicted:0.00, true:0.00
 image:p22_0030_6.jpg, predicted:45.71, true:75.93
 image:p23_0274_2.jpg, predicted:18.00, true:16.67
 image:p23_0275_10.jpg, predicted:12.00, true:12.50
@@ -492,6 +496,7 @@ image:p3_0224_1.jpg, predicted:16.00, true:17.65
 image:p3_0227_2.jpg, predicted:15.00, true:12.33
 image:p3_0235_5.jpg, predicted:5.56, true:37.50
 image:p3_0241_10.jpg, predicted:6.00, true:9.88
+image:p3_0242_1.jpg, predicted:0.00, true:0.00
 image:p3_0242_10.jpg, predicted:16.00, true:7.14
 image:p3_0242_6.jpg, predicted:3.33, true:0.69
 image:p3_0242_9.jpg, predicted:2.86, true:3.03
@@ -500,8 +505,11 @@ image:p3_0245_3.jpg, predicted:12.50, true:8.33
 image:p3_0247_8.jpg, predicted:10.67, true:7.62
 image:p3_0253_6.jpg, predicted:14.55, true:20.00
 image:p3_0258_3.jpg, predicted:12.00, true:35.29
+image:p3_0259_9.jpg, predicted:0.00, true:0.00
+image:p3_0260_1.jpg, predicted:0.00, true:0.00
 image:p3_0261_6.jpg, predicted:9.28, true:4.71
 image:p3_0262_5.jpg, predicted:26.15, true:20.00
+image:p3_0264_6.jpg, predicted:0.00, true:0.00
 image:p3_0264_7.jpg, predicted:8.00, true:15.91
 image:p3_0268_10.jpg, predicted:24.00, true:20.25
 image:p3_0270_7.jpg, predicted:14.55, true:12.50
@@ -642,11 +650,13 @@ image:p8_0040_7.jpg, predicted:30.00, true:38.00
 image:p8_0043_7.jpg, predicted:16.00, true:36.36
 image:p8_0045_10.jpg, predicted:27.69, true:63.04
 image:p8_0045_2.jpg, predicted:35.00, true:44.12
+image:p8_0049_6.jpg, predicted:0.00, true:0.00
 image:p8_0049_9.jpg, predicted:18.00, true:0.00
 image:p8_0050_1.jpg, predicted:9.68, true:0.00
 image:p8_0050_2.jpg, predicted:18.00, true:15.00
 image:p8_0050_3.jpg, predicted:12.50, true:0.00
 image:p8_0050_5.jpg, predicted:18.00, true:0.00
+image:p8_0051_1.jpg, predicted:0.00, true:0.00
 image:p8_0054_11.jpg, predicted:22.50, true:39.24
 image:p8_0054_7.jpg, predicted:22.50, true:26.32
 image:p8_0055_2.jpg, predicted:27.69, true:58.06
@@ -686,4 +696,5 @@ image:p9_0245_6.jpg, predicted:19.15, true:20.51
 image:p3_0264_1.jpg, predicted:11.11, true:0.00
 image:p3_0264_3.jpg, predicted:25.00, true:0.00
 image:p12_0130_10.jpg, predicted:39.13, true:0.00
+image:p12_0130_11.jpg, predicted:26.53, true:30.00
 image:p12_0168_11.jpg, predicted:24.32, true:0.00

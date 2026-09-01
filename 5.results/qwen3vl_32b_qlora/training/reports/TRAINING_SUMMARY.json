@@ -1,0 +1,56 @@
+{
+  "experiment_name": "qwen3vl_32b_qlora_bcdata_shid_3epochs",
+  "state": "completed",
+  "train_samples": 2128,
+  "validation_samples": 464,
+  "epochs": 3.0,
+  "seed": 64,
+  "training_metrics": {
+    "train_runtime": 32782.5575,
+    "train_samples_per_second": 0.195,
+    "train_steps_per_second": 0.049,
+    "train_loss": 0.08202527417686947,
+    "epoch": 3.0
+  },
+  "validation_history": [
+    {
+      "timestamp_utc": "2026-08-24T20:56:09.494411+00:00",
+      "epoch": 1.0,
+      "optimizer_step": 532,
+      "eval_loss": 0.08289382606744766,
+      "eval_runtime": 819.4541,
+      "eval_samples_per_second": 0.566,
+      "eval_steps_per_second": 0.566
+    },
+    {
+      "timestamp_utc": "2026-08-24T23:58:14.279407+00:00",
+      "epoch": 2.0,
+      "optimizer_step": 1064,
+      "eval_loss": 0.08019299060106277,
+      "eval_runtime": 822.2107,
+      "eval_samples_per_second": 0.564,
+      "eval_steps_per_second": 0.564
+    },
+    {
+      "timestamp_utc": "2026-08-25T03:00:16.054351+00:00",
+      "epoch": 3.0,
+      "optimizer_step": 1596,
+      "eval_loss": 0.07888355106115341,
+      "eval_runtime": 820.6907,
+      "eval_samples_per_second": 0.565,
+      "eval_steps_per_second": 0.565
+    }
+  ],
+  "best_validation": {
+    "epoch": 3.0,
+    "optimizer_step": 1596,
+    "eval_loss": 0.07888355106115341
+  },
+  "checkpoints": [
+    "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs/checkpoint-1064",
+    "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs/checkpoint-1596",
+    "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs/checkpoint-532"
+  ],
+  "final_adapter": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs/final_adapter",
+  "runtime_seconds": 32782.96046756208
+}

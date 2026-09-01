@@ -8809,6 +8809,9 @@ Immunonegative cells: 11
 
 Ki-67 Index: 68.57%
 
+===== p22_0028_9.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p23_0280_11.jpg =====
 Based on the visual analysis of the provided histopathological image of breast tissue stained for Ki-67, here is the evaluation:
 
@@ -11211,6 +11214,9 @@ Immunonegative cells: 74
 
 Ki-67 Index: 1.33%
 
+===== p3_0242_1.jpg =====
+Invalid image or does not contain evaluable cells.
+
 ===== p3_0242_10.jpg =====
 Based on the visual analysis of the provided histopathological image of breast tissue stained for Ki-67:
 
@@ -11403,6 +11409,44 @@ Immunonegative cells: 60
 (10 / (10 + 60)) x 100 = 14.29%
 
 Ki-67 Index: 14.29%
+
+===== p3_0259_9.jpg =====
+Based on the visual analysis of the provided histopathological image of breast tissue stained for Ki-67, here is the evaluation:
+
+**1. Image Verification**
+The image displays a histological field of breast tissue with visible cellular structures. The staining quality allows for the differentiation of nuclear structures. The background is relatively clear, and nuclei are stained with hematoxylin (blue/purple). There are no distinct brown nuclei characteristic of Ki-67 positivity observed in this specific field of view. The image is valid for evaluation.
+
+**2. Cell Counting**
+After viewing the image three times to ensure accuracy and accounting for overlapping structures:
+*   **Immunopositive cells:** I scanned the entire field for nuclei exhibiting the characteristic brown DAB staining. No cells in this field display definitive brown nuclear immunoreactivity.
+*   **Immunonegative cells:** I counted the nuclei stained only with the blue/purple counterstain. These are scattered throughout the fibrous stroma.
+
+**3. Results**
+
+Immunopositive cells: 0
+Immunonegative cells: 12
+Ki-67 Index = (0 / (0 + 12)) x 100
+
+Ki-67 Index: 0.00%
+
+===== p3_0260_1.jpg =====
+Based on the visual analysis of the provided histopathological image of breast tissue stained for Ki-67, here is the evaluation:
+
+**1. Image Verification**
+The image displays a histological field of breast tissue with visible cellular structures. The staining quality allows for the differentiation of nuclear structures. The background is relatively clear, and nuclei are stained with hematoxylin (blue/purple). There are no distinct brown nuclei characteristic of Ki-67 positivity observed in this specific field of view. The image is valid for evaluation.
+
+**2. Cell Counting**
+After viewing the image three times to ensure accuracy and accounting for overlapping structures:
+*   **Immunopositive cells:** I scanned the entire field for nuclei exhibiting the characteristic brown DAB staining. No cells in this field display definitive brown nuclear immunoreactivity.
+*   **Immunonegative cells:** I counted the nuclei stained only with the blue/purple counterstain. These are scattered throughout the fibrous stroma.
+
+**3. Results**
+
+Immunopositive cells: 0
+Immunonegative cells: 14
+Ki-67 Index = (0 / (0 + 14)) x 100
+
+Ki-67 Index: 0.00%
 
 ===== p3_0261_6.jpg =====
 Based on the visual analysis of the provided histopathological image of breast tissue stained for Ki-67, here is the evaluation:

@@ -1,0 +1,12 @@
+{
+  "state": "completed",
+  "updated_utc": "2026-08-25T07:18:07.170062+00:00",
+  "dataset": "bcdata",
+  "completed": 402,
+  "expected": 402,
+  "progress_percent": 100.0,
+  "seconds_per_image_this_run": 17.566638086605074,
+  "eta_seconds": 0.0,
+  "fallback_count": 0,
+  "batch_size_requested": 1
+}

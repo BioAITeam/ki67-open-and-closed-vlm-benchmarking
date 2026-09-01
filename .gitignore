@@ -138,6 +138,7 @@ celerybeat.pid
 .env
 .envrc
 .venv
+.venv*/
 env/
 venv/
 ENV/
@@ -175,10 +176,6 @@ cython_debug/
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
 
-# Abstra
-# Abstra is an AI-powered process automation framework.
-# Ignore directories containing user credentials, local state, and settings.
-# Learn more at https://abstra.io/docs
 .abstra/
 
 # Visual Studio Code
@@ -194,10 +191,6 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 
-# Cursor
-#  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
-#  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
-#  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
 
@@ -206,5 +199,16 @@ marimo/_static/
 marimo/_lsp/
 __marimo__/
 
-1.data_access/data_full_BCData/
-1.data_access/data_full_SHIDC-B-Ki-67/
+/1.data_access/data_full_BCData/
+/1.data_access/data_full_SHIDC-B-Ki-67/
+/Temp/
+
+# Per-image responses preserved in the corresponding experiment ZIP archives
+/5.results/preprocessing/**/responses/
+/5.results/qwen3vl_32b_few_shot/*/responses/
+/5.results/qwen3vl_32b_prompt_sensitivity/**/responses/
+/5.results/qwen3vl_32b_qlora/*/responses/
+
+# Local repository archives
+/repo_full.zip
+/repo_github.zip

@@ -1,10 +1,11 @@
-import os, re, csv, json, time, base64, argparse, sys
+import os, csv, json, time, base64, argparse, sys
 from datetime import datetime
 from pathlib import Path
 from typing import Tuple
 import matplotlib.pyplot as plt
 import requests
 from dotenv import load_dotenv
+from prediction_parser import Ki67Prediction, extract_predicted_index, format_prediction_log
 
 load_dotenv()
 XAI_API_KEY = os.getenv("XAI_API_KEY")
@@ -14,19 +15,8 @@ API_URL   = "https://api.x.ai/v1/chat/completions"
 MODEL_NAME = "grok-4-0709"
 
 THIS_DIR    = Path(__file__).parent
-SYSTEM_PROMPT = (THIS_DIR / "system_prompt.txt").read_text(encoding="utf-8")
-USER_PROMPT   = (THIS_DIR / "user_prompt.txt").read_text(encoding="utf-8")
-
-_KI67 = re.compile(r"Ki[\s-]?67[^%]*?([0-9]+(?:\.[0-9]+)?)\s*%", re.I | re.S)
-
-def extract_predicted_index(text: str) -> float:
-    m = _KI67.search(text)
-    if m:
-        return float(m.group(1))
-    vals = re.findall(r"([0-9]+(?:\.[0-9]+)?)\s*%", text)
-    if vals:
-        return float(vals[-1])
-    raise ValueError("Ki-67 value not found.")
+SYSTEM_PROMPT = (THIS_DIR / "system_instruction1.txt").read_text(encoding="utf-8")
+USER_PROMPT   = (THIS_DIR / "user_instruction1.txt").read_text(encoding="utf-8")
 
 def calculate_true_index(json_path: Path) -> float:
     with json_path.open(encoding="utf-8") as f:
@@ -39,7 +29,7 @@ def _encode_image(img: Path) -> Tuple[str,str]:
     mime = "jpeg" if img.suffix.lower() in {".jpg",".jpeg"} else "png"
     return mime, base64.b64encode(img.read_bytes()).decode()
 
-def predict_with_grok(img: Path) -> Tuple[float,str]:
+def predict_with_grok(img: Path) -> Tuple[Ki67Prediction,str]:
     mime, b64 = _encode_image(img)
     payload = {
         "model": MODEL_NAME,
@@ -58,7 +48,7 @@ def predict_with_grok(img: Path) -> Tuple[float,str]:
     r = requests.post(API_URL, json=payload, headers=headers, timeout=3600)
     if not r.ok:
         raise RuntimeError(f"xAI error {r.status_code}: {r.text}")
-    txt = r.json()["choices"][0]["message"]["content"]
+    txt = r.json()["choices"][0]["message"]["content"] or ""
     return extract_predicted_index(txt), txt
 
 def main(dataset: Path,
@@ -76,6 +66,7 @@ def main(dataset: Path,
         out_dir.mkdir(parents=True, exist_ok=True)
 
     log_path  = out_dir / "ki67_log.txt"
+    prediction_log_path = out_dir / "ki67_log_prediction.txt"
     csv_path  = out_dir / "ki67_results.csv"
     llm_path  = out_dir / "llm_responses.txt"
     plot_path = out_dir / "ki67_pred_vs_true.png"
@@ -91,6 +82,7 @@ def main(dataset: Path,
     pending = [p for p in images if p.name.lower() not in processed]
 
     with log_path.open("a",encoding="utf-8") as logf, \
+         prediction_log_path.open("a",encoding="utf-8") as prediction_logf, \
          csv_path.open("a",newline="",encoding="utf-8") as csvf:
 
         writer = csv.writer(csvf)
@@ -107,10 +99,18 @@ def main(dataset: Path,
                 continue
             try:
                 true_val = calculate_true_index(json_path)
-                pred_val, resp = predict_with_grok(img)
+                prediction, resp = predict_with_grok(img)
+                pred_val = prediction.value
 
                 with llm_path.open("a",encoding="utf-8") as rf:
-                    rf.write(f"\n===== {fname} =====\n{resp.strip()}\n")
+                    rf.write(f"\n===== {fname} =====\n")
+                    rf.write(resp)
+                    rf.write("\n")
+
+                prediction_log = format_prediction_log(fname, prediction)
+                if prediction_log is not None:
+                    prediction_logf.write(prediction_log + "\n")
+                    prediction_logf.flush()
 
                 logf.write(f"image:{fname}, predicted:{pred_val:.2f}, true:{true_val:.2f}\n")
                 logf.flush()

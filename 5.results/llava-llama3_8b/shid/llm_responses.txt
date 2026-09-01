@@ -5890,6 +5890,20 @@ Proliferation Index = 60.20%
 
 Therefore, the Ki-67 index for this image is 60.20%. This indicates that approximately 60.2% of cells are in a proliferating state, as indicated by the brown nuclear staining.
 
+===== p21_0254_6.jpg =====
+The image you provided appears to be a close-up of breast tissue stained with Ki-67, an immunohistochemical marker used in breast cancer management. The tissue is composed of cells exhibiting brown nuclear staining (Ki-67 positive) and those without such staining (Ki-67 negative). 
+
+Based on the image, there are approximately 15 Ki-67 positive cells and 85 Ki-67 negative cells. Using the formula for calculating the Ki-67 index, which is the percentage of positive cells in relation to total cells, we get:
+
+Ki-67 Index = (Number of positive cells / (Number of positive cells + Number of negative cells)) x 100
+= (15 / (15 + 85)) x 100
+= 0.176470588 x 100
+= 17.46%
+
+Therefore, the Ki-67 index for this breast tissue is approximately 17.46%. This value can be used to guide therapeutic decisions in breast cancer management.
+
+Please note that this calculation is based on a single image and may not accurately reflect the true Ki-67 index of the entire tissue sample. It's important to consider interobserver variability and use multiple images for more accurate results.
+
 ===== p21_0254_9.jpg =====
 The image presents a microscopic view of a histological section, with immunohistochemistry staining highlighting cellular structures. The background is white, providing a stark contrast to the stained cells.
 
@@ -6008,6 +6022,15 @@ Ki-67 Index = (Positive cells / Total cells) x 100
 Where "Total cells" refers to the total number of cells in the image, including both positive and negative cells.
 
 If you have a clear image or description of the image, I'd be happy to help with counting the cells and calculating the Ki-67 index.
+
+===== p21_0260_5.jpg =====
+The image presents a close-up view of breast tissue stained with Ki-67, a protein that is overexpressed in cancer cells. The tissue exhibits a white background speckled with small black dots, indicative of cell nuclei. 
+
+Upon closer inspection, the tissue reveals clusters of cells exhibiting brown nuclear staining, signifying Ki-67 expression. These cells are scattered throughout the image, their number too great to count accurately by hand.
+
+To calculate the Ki-67 index, we need to divide the number of Ki-67 positive cells by the total number of cells present in the tissue and multiply it by 100. However, due to the limitations of manual counting, this calculation is not possible from the image alone.
+
+The image does not provide enough detail for accurate cell counting or a precise determination of the Ki-67 index. Therefore, I am unable to provide a definitive result based on the image provided.
 
 ===== p21_0260_6.jpg =====
 The image presents a microscopic view of a histological section, with immunohistochemistry staining highlighting cellular structures. The background is a light purple color, providing a contrast to the darker purple and brown cells that are scattered throughout the image.

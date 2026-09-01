@@ -1,10 +1,11 @@
-import os, re, csv, json, time, base64, argparse, sys
+import os, csv, json, time, base64, argparse, sys
 from datetime import datetime
 from pathlib import Path
 from typing import Tuple, List
 import matplotlib.pyplot as plt
 from dotenv import load_dotenv
 import anthropic
+from prediction_parser import Ki67Prediction, extract_predicted_index, format_prediction_log
 
 load_dotenv()
 api_key = os.getenv("ANTHROPIC_API_KEY")
@@ -13,21 +14,10 @@ if api_key is None:
 client = anthropic.Anthropic(api_key=api_key)
 
 THIS_DIR      = Path(__file__).parent
-SYSTEM_PROMPT = (THIS_DIR / "system_prompt.txt").read_text(encoding="utf-8")
-USER_PROMPT   = (THIS_DIR / "user_prompt.txt").read_text(encoding="utf-8")
+SYSTEM_PROMPT = (THIS_DIR / "system_instruction1.txt").read_text(encoding="utf-8")
+USER_PROMPT   = (THIS_DIR / "user_instruction1.txt").read_text(encoding="utf-8")
 
 MODEL_NAME = "claude-haiku-4-5-20251001"
-
-_KI67 = re.compile(r"Ki[\s-]?67[^%]*?([0-9]+(?:\.[0-9]+)?)\s*%", re.I | re.S)
-
-def extract_predicted_index(txt: str) -> float:
-    m = _KI67.search(txt)
-    if m:
-        return float(m.group(1))
-    vals = re.findall(r"([0-9]+(?:\.[0-9]+)?)\s*%", txt)
-    if vals:
-        return float(vals[-1])
-    raise ValueError("Ki-67 value not found.")
 
 def calculate_true_index(json_path: Path) -> float:
     with json_path.open(encoding="utf-8") as f:
@@ -40,7 +30,7 @@ def encode_image(img: Path) -> Tuple[str,str]:
     mime = "jpeg" if img.suffix.lower() in {".jpg",".jpeg"} else "png"
     return mime, base64.b64encode(img.read_bytes()).decode()
 
-def predict_with_claude(img: Path) -> Tuple[float | None, str]:
+def predict_with_claude(img: Path) -> Tuple[Ki67Prediction, str]:
     mime, b64 = encode_image(img)
     rsp = client.messages.create(
         model=MODEL_NAME,
@@ -56,12 +46,8 @@ def predict_with_claude(img: Path) -> Tuple[float | None, str]:
             ]
         }]
     )
-    txt = rsp.content[0].text.strip()
-    try:
-        pred = extract_predicted_index(txt)
-        return pred, txt
-    except Exception:
-        return None, txt
+    txt = rsp.content[0].text or ""
+    return extract_predicted_index(txt), txt
 
 def main(dataset: Path,
          parent_out: Path|None = None,
@@ -78,10 +64,10 @@ def main(dataset: Path,
         out_dir.mkdir(parents=True, exist_ok=True)
 
     log_path  = out_dir / "ki67_log.txt"
+    prediction_log_path = out_dir / "ki67_log_prediction.txt"
     csv_path  = out_dir / "ki67_results.csv"
     llm_path  = out_dir / "llm_responses.txt"
     plot_path = out_dir / "ki67_pred_vs_true.png"
-    failed_path = out_dir / "failed_responses.txt"
 
     processed:set[str] = set()
     if csv_path.exists():
@@ -94,6 +80,7 @@ def main(dataset: Path,
     pending = [p for p in images if p.name.lower() not in processed]
 
     with log_path.open("a",encoding="utf-8") as logf, \
+         prediction_log_path.open("a",encoding="utf-8") as prediction_logf, \
          csv_path.open("a",newline="",encoding="utf-8") as csvf:
 
         writer = csv.writer(csvf)
@@ -110,18 +97,18 @@ def main(dataset: Path,
                 continue
             try:
                 true_val = calculate_true_index(json_path)
-                pred_val, resp = predict_with_claude(img)
-
-                if pred_val is None:
-                    with failed_path.open("a", encoding="utf-8") as ff:
-                        ff.write(f"\n===== {fname} =====\n{resp}\n")
-                    logf.write(f"image:{fname}, predicted:NA, true:{true_val:.2f}, error:Ki-67 not found\n")
-                    logf.flush()
-                    print(f"[FAIL] {idx}/{len(pending)} {fname}: Ki-67 not found (saved to failed_responses.txt)")
-                    continue
+                prediction, resp = predict_with_claude(img)
+                pred_val = prediction.value
 
                 with llm_path.open("a",encoding="utf-8") as rf:
-                    rf.write(f"\n===== {fname} =====\n{resp}\n")
+                    rf.write(f"\n===== {fname} =====\n")
+                    rf.write(resp)
+                    rf.write("\n")
+
+                prediction_log = format_prediction_log(fname, prediction)
+                if prediction_log is not None:
+                    prediction_logf.write(prediction_log + "\n")
+                    prediction_logf.flush()
 
                 logf.write(f"image:{fname}, predicted:{pred_val:.2f}, true:{true_val:.2f}\n")
                 logf.flush()

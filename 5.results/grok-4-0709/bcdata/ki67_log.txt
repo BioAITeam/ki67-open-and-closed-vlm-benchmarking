@@ -14,6 +14,7 @@ image:114.jpg, predicted:70.00, true:41.80
 image:115.jpg, predicted:58.00, true:50.00
 image:116.jpg, predicted:70.00, true:37.10
 image:117.jpg, predicted:70.00, true:31.55
+image:118.jpg, predicted:20.87, true:30.46
 image:119.jpg, predicted:28.00, true:34.94
 image:12.jpg, predicted:57.50, true:46.05
 image:121.jpg, predicted:28.00, true:25.15
@@ -104,6 +105,7 @@ image:174.jpg, predicted:12.00, true:26.13
 image:175.jpg, predicted:9.84, true:13.33
 image:185.jpg, predicted:15.00, true:11.69
 image:189.jpg, predicted:28.00, true:26.77
+image:197.jpg, predicted:37.00, true:28.81
 image:2.jpg, predicted:78.05, true:70.97
 image:20.jpg, predicted:46.67, true:59.63
 image:200.jpg, predicted:12.50, true:17.19
@@ -113,6 +115,7 @@ image:204.jpg, predicted:71.00, true:70.97
 image:205.jpg, predicted:72.00, true:70.21
 image:206.jpg, predicted:14.00, true:17.63
 image:207.jpg, predicted:44.00, true:36.00
+image:209.jpg, predicted:76.67, true:82.39
 image:21.jpg, predicted:30.00, true:24.39
 image:210.jpg, predicted:44.00, true:42.61
 image:211.jpg, predicted:14.63, true:48.33
@@ -155,6 +158,7 @@ image:251.jpg, predicted:32.50, true:36.24
 image:252.jpg, predicted:28.00, true:36.43
 image:253.jpg, predicted:34.00, true:46.79
 image:254.jpg, predicted:71.00, true:45.84
+image:256.jpg, predicted:62.22, true:55.84
 image:257.jpg, predicted:31.25, true:72.87
 image:258.jpg, predicted:42.00, true:73.47
 image:259.jpg, predicted:35.00, true:40.16
@@ -165,6 +169,7 @@ image:263.jpg, predicted:12.00, true:14.74
 image:264.jpg, predicted:17.07, true:14.15
 image:265.jpg, predicted:24.00, true:15.83
 image:266.jpg, predicted:13.75, true:12.84
+image:268.jpg, predicted:13.00, true:18.52
 image:269.jpg, predicted:15.69, true:23.86
 image:27.jpg, predicted:66.67, true:33.33
 image:270.jpg, predicted:26.47, true:15.12
@@ -206,9 +211,11 @@ image:309.jpg, predicted:11.25, true:11.57
 image:312.jpg, predicted:46.00, true:36.75
 image:313.jpg, predicted:28.00, true:47.52
 image:314.jpg, predicted:28.00, true:33.12
+image:315.jpg, predicted:18.33, true:24.83
 image:316.jpg, predicted:30.00, true:24.40
 image:32.jpg, predicted:66.25, true:33.69
 image:321.jpg, predicted:24.24, true:24.29
+image:323.jpg, predicted:21.00, true:21.13
 image:324.jpg, predicted:25.00, true:19.19
 image:325.jpg, predicted:25.58, true:32.14
 image:328.jpg, predicted:35.00, true:46.31
@@ -244,6 +251,7 @@ image:363.jpg, predicted:15.00, true:12.82
 image:364.jpg, predicted:16.00, true:15.13
 image:365.jpg, predicted:16.00, true:16.96
 image:366.jpg, predicted:20.00, true:26.03
+image:367.jpg, predicted:0.00, true:0.00
 image:37.jpg, predicted:32.00, true:23.17
 image:371.jpg, predicted:5.38, true:6.57
 image:372.jpg, predicted:3.85, true:1.53
@@ -251,6 +259,7 @@ image:373.jpg, predicted:15.71, true:13.03
 image:375.jpg, predicted:10.00, true:9.57
 image:376.jpg, predicted:12.50, true:6.48
 image:377.jpg, predicted:14.00, true:6.58
+image:379.jpg, predicted:0.00, true:0.00
 image:38.jpg, predicted:23.33, true:24.37
 image:380.jpg, predicted:1.33, true:1.05
 image:381.jpg, predicted:1.79, true:0.91
@@ -263,7 +272,6 @@ image:39.jpg, predicted:24.00, true:20.19
 image:390.jpg, predicted:21.43, true:20.35
 image:394.jpg, predicted:8.00, true:6.48
 image:396.jpg, predicted:28.00, true:15.26
-image:1.jpg, predicted:20.00, true:17.43
 image:15.jpg, predicted:18.00, true:46.04
 image:183.jpg, predicted:15.56, true:18.04
 image:192.jpg, predicted:16.83, true:45.54
@@ -353,6 +361,7 @@ image:60.jpg, predicted:28.00, true:55.10
 image:61.jpg, predicted:85.00, true:58.38
 image:62.jpg, predicted:76.67, true:52.74
 image:63.jpg, predicted:40.59, true:58.72
+image:64.jpg, predicted:48.00, true:28.04
 image:65.jpg, predicted:16.47, true:23.89
 image:66.jpg, predicted:15.00, true:21.47
 image:67.jpg, predicted:28.00, true:26.34
@@ -380,6 +389,8 @@ image:86.jpg, predicted:16.00, true:23.72
 image:87.jpg, predicted:36.00, true:38.33
 image:88.jpg, predicted:70.00, true:85.29
 image:89.jpg, predicted:40.00, true:73.40
+image:9.jpg, predicted:40.00, true:34.25
+image:90.jpg, predicted:70.00, true:79.12
 image:91.jpg, predicted:45.00, true:47.95
 image:92.jpg, predicted:73.33, true:49.65
 image:93.jpg, predicted:45.00, true:53.90

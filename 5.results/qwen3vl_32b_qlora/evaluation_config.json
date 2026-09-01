@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-08-25T05:20:25.280235+00:00",
+  "training_config": "/data/home/rtabares/HA/a004-Ki67-2-open-closed/OpenVsClosed/v2/repo/Temp/qwen3vl_32b_qlora_bcdata_shid_3epochs/config/experiment.json",
+  "model_dir": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/models/Qwen3-VL-32B-Instruct",
+  "adapter_dir": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs/final_adapter",
+  "physical_gpu": 3,
+  "visible_gpu": 0,
+  "seed": 64,
+  "temperature": 0.0,
+  "do_sample": false,
+  "max_new_tokens": 128,
+  "batch_size_requested": 1,
+  "datasets": [
+    "bcdata",
+    "shid"
+  ],
+  "limit": null
+}

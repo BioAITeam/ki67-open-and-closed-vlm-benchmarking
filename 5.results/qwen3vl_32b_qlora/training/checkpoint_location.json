@@ -1,0 +1,4 @@
+{
+  "checkpoint_dir": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs",
+  "final_adapter": "/data/home/rtabares/HA/a000-venvs/venv_qwen3vl_32b_qlora/checkpoints/ki67_bcdata_shid_3epochs/final_adapter"
+}
